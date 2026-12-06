@@ -20,8 +20,8 @@ export const site = {
   shortDescription:
     "Same-day flower delivery in New York City and Los Angeles. Orders open May 1, 2027.",
   address: {
-    /** En dash avoids some SEO tools truncating hyphenated house numbers (37-68 → 68). */
-    streetAddress: "37–68 74th Street",
+    /** Keep ASCII hyphen for NAP consistency (GBP, citations, schema). */
+    streetAddress: "37-68 74th Street",
     addressLocality: "Jackson Heights",
     addressRegion: "NY",
     postalCode: "11372",

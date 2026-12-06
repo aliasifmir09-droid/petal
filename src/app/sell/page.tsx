@@ -3,6 +3,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
 import {
+  FOUNDING_FREE_ORDER_CREDITS,
+  FOUNDING_PARTNER_SLOTS,
+} from "@/lib/founding-partners";
+import {
   PLATFORM_COMMISSION_PERCENT,
   getLiveSellers,
 } from "@/lib/sellers";
@@ -12,7 +16,7 @@ import { breadcrumbSchema } from "@/lib/structured-data";
 export const metadata: Metadata = {
   title: "Shop Owner Accounts",
   description:
-    "Shop owners and NYC florists: open a Petalswift seller account, list bouquets, and sell across the five-borough marketplace. Transparent commission, same-day capable shops welcome.",
+    "Shop owners and NYC florists: join Petalswift with white-glove onboarding for the first 20 partners, or apply online. Transparent commission, same-day capable shops welcome.",
   alternates: {
     canonical: "/sell",
     languages: { "en-US": "/sell", "x-default": "/sell" },
@@ -21,8 +25,8 @@ export const metadata: Metadata = {
 
 const steps = [
   {
-    title: "1. Create your shop account",
-    body: "Tell us your studio, borough, specialties, and same-day capacity. Approval is reviewed by Petalswift ops.",
+    title: "1. White-glove or apply",
+    body: `Founding partners (first ${FOUNDING_PARTNER_SLOTS}): we pre-build your profile and send a magic invite link. Everyone else can still apply online in minutes.`,
   },
   {
     title: "2. List your products",
@@ -30,7 +34,7 @@ const steps = [
   },
   {
     title: "3. Sell on the marketplace",
-    body: `Customers buy on Petalswift. You fulfill. Platform fee is ${PLATFORM_COMMISSION_PERCENT}%—you keep the rest.`,
+    body: `Customers buy on Petalswift. You fulfill. Standard fee ${PLATFORM_COMMISSION_PERCENT}%—founding partners get ${FOUNDING_FREE_ORDER_CREDITS} orders at 0%.`,
   },
 ];
 
@@ -62,14 +66,14 @@ export default function SellLandingPage() {
             from {site.ordersStartDate}.
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link href="/sell/apply" className="btn-spark">
-              Create shop owner account
+            <Link href="/sell/white-glove" className="btn-spark">
+              White-glove founding setup
             </Link>
-            <Link href="/sell/account" className="btn-brand">
+            <Link href="/sell/apply" className="btn-brand">
+              Standard application
+            </Link>
+            <Link href="/sell/account" className="inline-flex border border-ink/15 px-7 py-3.5 text-sm font-semibold text-ink hover:border-leaf hover:text-leaf">
               Seller dashboard
-            </Link>
-            <Link href="/sell/shops" className="inline-flex border border-ink/15 px-7 py-3.5 text-sm font-semibold text-ink hover:border-leaf hover:text-leaf">
-              Browse partner shops
             </Link>
           </div>
         </div>
@@ -108,6 +112,10 @@ export default function SellLandingPage() {
                 Transparent {PLATFORM_COMMISSION_PERCENT}% marketplace fee—no
                 surprise listing charges to start
               </li>
+              <li>
+                Founding partners: {FOUNDING_FREE_ORDER_CREDITS} orders at 0% +
+                featured borough placement
+              </li>
               <li>Seller dashboard to draft and manage listings</li>
             </ul>
           </div>
@@ -139,12 +147,21 @@ export default function SellLandingPage() {
           Ready to take your shop onboard?
         </h2>
         <p className="mt-5 max-w-2xl text-ink-soft">
-          Open a seller account in minutes. We review for quality, freshness
-          standards, and NYC delivery coverage before products go public.
+          Prefer concierge onboarding? Ask for white-glove—we draft your profile
+          from Instagram or your site, then send a magic claim link. Or apply
+          online; we still review for quality and NYC delivery coverage.
         </p>
-        <Link href="/sell/apply" className="btn-spark mt-8 inline-flex">
-          Start shop owner application
-        </Link>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link href="/sell/white-glove" className="btn-spark inline-flex">
+            See white-glove setup
+          </Link>
+          <Link href="/sell/apply" className="btn-brand inline-flex">
+            Standard application
+          </Link>
+          <Link href="/sell/shops" className="inline-flex border border-ink/15 px-7 py-3.5 text-sm font-semibold text-ink hover:border-leaf hover:text-leaf">
+            Browse partner shops
+          </Link>
+        </div>
       </section>
     </div>
   );

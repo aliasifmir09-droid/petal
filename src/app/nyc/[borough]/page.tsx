@@ -13,6 +13,7 @@ import {
 } from "@/lib/neighborhoods";
 import { deliveryFeeForBorough } from "@/lib/ops";
 import { qaByBorough } from "@/lib/qa";
+import { getFeaturedSellersForBorough } from "@/lib/sellers";
 import { boroughs, getBorough, site } from "@/lib/site";
 import { breadcrumbSchema } from "@/lib/structured-data";
 
@@ -48,6 +49,7 @@ export default async function BoroughPage({ params }: Props) {
   if (!borough) notFound();
   const zone = deliveryFeeForBorough(slug);
   const featured = products.filter((p) => p.bestseller).slice(0, 4);
+  const featuredShops = getFeaturedSellersForBorough(slug);
   const relatedPosts = postsByBorough(slug).slice(0, 3);
   const relatedQa = qaByBorough(slug).slice(0, 4);
 
@@ -188,6 +190,39 @@ export default async function BoroughPage({ params }: Props) {
           </div>
         </div>
       </section>
+
+      {featuredShops.length > 0 ? (
+        <section className="site-shell border-b border-line py-14">
+          <p className="text-[0.7rem] uppercase tracking-[0.18em] text-leaf">
+            Founding partner florists
+          </p>
+          <h2 className="font-display mt-3 text-3xl tracking-[-0.03em] text-ink md:text-4xl">
+            Featured shops for {borough.name}
+          </h2>
+          <p className="mt-3 max-w-2xl text-sm text-ink-soft md:text-base">
+            Early Petalswift partners appear here first—local makers with same-day
+            capacity in this borough.
+          </p>
+          <ul className="mt-8 grid gap-4 sm:grid-cols-2">
+            {featuredShops.map((shop) => (
+              <li key={shop.slug} className="border border-line bg-porcelain/70 p-5">
+                <Link
+                  href={`/sell/shops/${shop.slug}`}
+                  className="font-display text-2xl tracking-[-0.02em] text-ink hover:text-leaf"
+                >
+                  {shop.name}
+                </Link>
+                <p className="mt-2 text-sm text-ink-soft">
+                  {shop.neighborhood}
+                  {shop.foundingPartner ? " · Founding partner" : ""}
+                  {shop.sameDay ? " · Same-day" : ""}
+                </p>
+                <p className="mt-2 text-sm text-ink-soft">{shop.blurb}</p>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ) : null}
 
       <section className="site-shell py-16">
         <h2 className="font-display text-3xl tracking-[-0.03em] text-ink md:text-4xl">

@@ -42,8 +42,15 @@ export default function SellApplyPage() {
             <li>· Public shop page once approved</li>
             <li>· Same-day capable shops prioritized for holiday volume</li>
           </ul>
-          <p className="mt-8 text-sm">
-            Already applied?{" "}
+          <p className="mt-8 rounded-lg border border-line bg-porcelain/80 px-4 py-3 text-sm text-ink-soft">
+            Busy shop? Skip the long form—{" "}
+            <Link href="/sell/white-glove" className="font-semibold text-leaf hover:underline">
+              ask for white-glove founding setup
+            </Link>
+            . We draft your profile and send a magic claim link.
+          </p>
+          <p className="mt-6 text-sm">
+            Already applied or claimed an invite?{" "}
             <Link href="/sell/account" className="font-semibold text-leaf hover:underline">
               Open seller dashboard →
             </Link>

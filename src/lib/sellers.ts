@@ -20,6 +20,17 @@ export type SellerShop = {
   joined: string;
   image: string;
   imageAlt: string;
+  /** White-glove founding partner (first 20 shops). */
+  foundingPartner?: boolean;
+  /** Pin to top of borough / neighborhood landing modules. */
+  featured?: boolean;
+  /** Remaining 0% commission marketplace orders. */
+  freeOrderCredits?: number;
+  deliveryZips?: string[];
+  hours?: string;
+  payoutMethod?: "paypal" | "bank" | "unset";
+  payoutHandle?: string;
+  inviteToken?: string;
 };
 
 export type SellerListingDraft = {
@@ -39,6 +50,14 @@ export type SellerAccount = {
     joined: string;
     image?: string;
     imageAlt?: string;
+    foundingPartner?: boolean;
+    featured?: boolean;
+    freeOrderCredits?: number;
+    deliveryZips?: string[];
+    hours?: string;
+    payoutMethod?: "paypal" | "bank" | "unset";
+    payoutHandle?: string;
+    inviteToken?: string;
   };
   listings: SellerListingDraft[];
 };
@@ -82,11 +101,17 @@ export const partnerShops: SellerShop[] = [
     specialties: ["Garden style", "Lily-free", "Weekend host gifts"],
     sameDay: true,
     status: "live",
-    commissionPercent: PLATFORM_COMMISSION_PERCENT,
+    commissionPercent: 0,
     joined: "2026-11-18",
     image:
       "https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Garden-style bouquet from Greenpoint Stem Co.",
+    foundingPartner: true,
+    featured: true,
+    freeOrderCredits: 10,
+    deliveryZips: ["11222", "11211", "11249", "11205"],
+    hours: "Tue–Sun 9:00am–6:00pm ET",
+    inviteToken: "ps-wg-greenpoint-stem",
   },
   {
     slug: "chelsea-cut-flowers",
@@ -102,11 +127,17 @@ export const partnerShops: SellerShop[] = [
     specialties: ["Corporate", "Hotel arrivals", "White architectural"],
     sameDay: true,
     status: "live",
-    commissionPercent: PLATFORM_COMMISSION_PERCENT,
+    commissionPercent: 0,
     joined: "2026-11-20",
     image:
       "https://images.unsplash.com/photo-1606041008023-472dfb5e530f?auto=format&fit=crop&w=1200&q=80",
     imageAlt: "Architectural white arrangement from Chelsea Cut Flowers",
+    foundingPartner: true,
+    featured: true,
+    freeOrderCredits: 10,
+    deliveryZips: ["10001", "10011", "10018", "10036"],
+    hours: "Mon–Sat 8:00am–7:00pm ET",
+    inviteToken: "ps-wg-chelsea-cut",
   },
 ];
 
@@ -116,6 +147,12 @@ export function getSeller(slug: string) {
 
 export function getLiveSellers() {
   return partnerShops.filter((s) => s.status === "live");
+}
+
+export function getFeaturedSellersForBorough(boroughSlug: string) {
+  return getLiveSellers()
+    .filter((s) => s.featured && s.borough === boroughSlug)
+    .sort((a, b) => Number(Boolean(b.foundingPartner)) - Number(Boolean(a.foundingPartner)));
 }
 
 export function productsForSeller(sellerSlug: string): Product[] {

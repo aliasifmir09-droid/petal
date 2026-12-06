@@ -181,6 +181,34 @@ export default function ReadinessPage() {
         </article>
       </section>
 
+      <section className="site-shell pb-16">
+        <h2 className="font-display text-3xl tracking-[-0.03em] text-ink md:text-4xl">
+          SEOptimer follow-ups
+        </h2>
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ink-soft md:text-base">
+          On-page and GEO already score well. Remaining gaps are mostly off-page
+          and DNS—not more neighborhood pages.
+        </p>
+        <ul className="mt-6 max-w-2xl space-y-3 text-sm text-ink">
+          <li className="border-t border-line pt-3">
+            <strong>High:</strong> link building — local citations, press, and
+            directory NAP matches (see{" "}
+            <Link href="/press" className="text-leaf hover:underline">
+              /press
+            </Link>
+            ).
+          </li>
+          <li className="border-t border-line pt-3">
+            <strong>Medium:</strong> homepage title / H1 / meta now share
+            “same-day flower delivery” + “New York City”.
+          </li>
+          <li className="border-t border-line pt-3">
+            <strong>Ops:</strong> GA4 env on Vercel, SPF/DMARC DNS, real social
+            profiles before filling <code className="text-ink-soft">sameAs</code>.
+          </li>
+        </ul>
+      </section>
+
       <section className="site-shell border border-line bg-leaf px-6 py-10 text-porcelain md:px-10 mb-24">
         <h2 className="font-display text-3xl tracking-[-0.03em] md:text-4xl">
           Direct conclusion

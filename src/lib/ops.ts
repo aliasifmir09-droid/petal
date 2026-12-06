@@ -194,7 +194,7 @@ export const policies: PolicySection[] = [
     summary:
       "If something goes wrong with freshness, delivery, or composition, we make it right.",
     points: [
-      "Contact us within 24 hours of delivery with photos at (917) 460-5550 or hello@petalswift.com.",
+      "Contact us within 24 hours of delivery with photos at (917) 460-5550 or via the contact form on petalswift.com/contact.",
       "Approved quality issues receive a full refund, a remake, or store credit—your choice.",
       "Taste preferences (color mood within the described palette) are not automatic refunds; we will still work with you on a fair remake when possible.",
       "Addon items (chocolates, candles, plants, Champagne) follow the same 24-hour quality window if damaged in transit.",
@@ -249,7 +249,7 @@ export const policies: PolicySection[] = [
     title: "Damaged-flower policy",
     summary: "Photo within 24 hours → remake or resolution.",
     points: [
-      "Email hello@petalswift.com or call (917) 460-5550 with clear photos of the issue.",
+      "Call (917) 460-5550 or use petalswift.com/contact with clear photos of the issue.",
       "Approved damage cases receive a remake, refund, or store credit—your choice when inventory allows.",
       "Minor natural variation in bloom opening is normal; crushed stems, broken vessels, or wilt-on-arrival are covered.",
     ],

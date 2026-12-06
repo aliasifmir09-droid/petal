@@ -272,6 +272,21 @@ export const opsChecklist = [
     due: "Mar 2027",
   },
   {
+    item: "DNS: SPF + DMARC for petalswift.com (email deliverability / SEOptimer)",
+    owner: "Ops",
+    due: "Jan 2027",
+  },
+  {
+    item: "Link building: 20 local citations + 5 editorial/press mentions (SEOptimer high priority)",
+    owner: "Brand",
+    due: "Mar 2027",
+  },
+  {
+    item: "Set NEXT_PUBLIC_GA_MEASUREMENT_ID (and optional FB pixel) in Vercel production",
+    owner: "Web",
+    due: "Dec 2026",
+  },
+  {
     item: "Mother’s Day 2027 collection + ads creatives ready",
     owner: "Merch",
     due: "Apr 15, 2027",

@@ -4,57 +4,60 @@ import { site } from "@/lib/site";
 
 const promos = [
   {
-    href: "/mothers-day",
-    badge: `Orders from ${site.ordersStartShort}`,
-    title: "Mother’s Day flowers for NYC & LA",
-    cta: "Shop Mother’s Day",
+    href: "/arrangements",
+    badge: "New York City · Los Angeles",
+    title: "Same-day flower delivery in New York City",
+    support: "Bouquets composed to order. Los Angeles same-day via a local partner.",
+    cta: "Shop arrangements",
     tone: "light" as const,
     image:
-      "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=80",
-    imageAlt: "Petalswift Mother’s Day flower bouquet",
+      "https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Petalswift same-day flower delivery bouquet in New York City",
+    featured: true,
   },
   {
-    href: "/arrangements",
-    badge: "Marketplace",
-    title: "Fashion stems & beyond: every style",
-    cta: "Shop all flowers",
+    href: "/mothers-day",
+    badge: `Mother’s Day ${site.mothersDayShort}`,
+    title: "Mother’s Day flowers for New York City",
+    cta: "Shop Mother’s Day",
     tone: "blue" as const,
     image:
-      "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=900&q=80",
-    imageAlt: "Assorted luxury bouquets",
+      "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=900&q=80",
+    imageAlt: "Petalswift Mother’s Day flower bouquet for New York City",
   },
   {
     href: "/styles/hatbox",
     badge: "Gift ready",
-    title: "Hatboxes & gift sets up to wow",
+    title: "Hatbox flower gifts across NYC",
     cta: "Shop hatboxes",
     tone: "blue" as const,
     image:
       "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=900&q=80",
-    imageAlt: "Hatbox flower gift",
+    imageAlt: "Hatbox flower gift for New York City delivery",
   },
   {
     href: "/delivery",
-    badge: "New York City",
-    title: "Same-day across five boroughs",
-    cta: "See fees & windows",
+    badge: "Five boroughs",
+    title: "NYC fees & same-day windows",
+    cta: "See delivery fees",
     tone: "blue" as const,
     image:
       "https://images.unsplash.com/photo-1591886960571-74d43a9d4166?auto=format&fit=crop&w=900&q=80",
-    imageAlt: "Same-day bouquet delivery",
+    imageAlt: "Same-day bouquet delivery across New York City boroughs",
   },
 ];
 
 export function Hero() {
-  const [featured, ...rest] = promos;
+  const featured = promos.find((p) => p.featured)!;
+  const rest = promos.filter((p) => !p.featured);
 
   return (
     <section className="bg-canvas pb-6 pt-4 md:pb-8 md:pt-5">
       <div className="site-shell">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3 md:mb-5">
           <p className="text-sm text-ink-soft">
-            <span className="font-semibold text-ink">{site.name}</span> ·{" "}
-            {site.officialLine}
+            <span className="font-semibold text-ink">{site.name}</span> · Orders
+            open {site.ordersStartDate} · New York City &amp; Los Angeles
           </p>
           <Link
             href="/order"
@@ -87,6 +90,11 @@ export function Hero() {
               <h1 className="mt-4 max-w-sm text-3xl font-bold leading-tight tracking-[-0.02em] text-porcelain md:text-4xl">
                 {featured.title}
               </h1>
+              {featured.support ? (
+                <p className="mt-3 max-w-sm text-sm text-porcelain/85">
+                  {featured.support}
+                </p>
+              ) : null}
               <span className="mt-4 text-sm font-semibold text-porcelain underline underline-offset-4">
                 {featured.cta}
               </span>

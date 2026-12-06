@@ -1,3 +1,4 @@
+import { losAngeles } from "@/lib/los-angeles";
 import { site } from "@/lib/site";
 
 export type LocalPlace = {
@@ -231,8 +232,12 @@ export const laCampuses: LocalPlace[] = [
 export const laFaqs: CityDeliveryFaq[] = [
   {
     question: "What time do I order for same-day flower delivery in Los Angeles?",
+    answer: `Order by ${losAngeles.orderCutoff} for same-day delivery inside the City of Los Angeles. ${site.officialLine}`,
+  },
+  {
+    question: "Are Los Angeles same-day flowers shipped from New York?",
     answer:
-      "Order by 4:00pm PT for same-day delivery inside the City of Los Angeles. Orders open May 1, 2027.",
+      "No. Same-day Los Angeles orders are fulfilled by a local Los Angeles florist partner. The Jackson Heights address is the company office, not overnight shipping for LA same-day.",
   },
   {
     question: "Which Los Angeles neighborhoods does Petalswift serve?",

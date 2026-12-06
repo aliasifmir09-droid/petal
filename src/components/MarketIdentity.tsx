@@ -93,10 +93,10 @@ export function MarketIdentity() {
             Los Angeles Neighborhood Delivery
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-ink-soft md:text-base">
-            We also deliver in the City of Los Angeles. Same-day delivery when
-            ordered by {losAngeles.orderCutoff} in{" "}
-            <LinkedPlaces places={losAngelesPlaces} />. Separate cities such as
-            Beverly Hills and Santa Monica come later.
+            We also deliver in the City of Los Angeles via a local LA florist
+            partner. Same-day delivery when ordered by {losAngeles.orderCutoff}{" "}
+            in <LinkedPlaces places={losAngelesPlaces} />. Separate cities such
+            as Beverly Hills and Santa Monica come later.
           </p>
         </div>
         <div>
@@ -104,11 +104,11 @@ export function MarketIdentity() {
             About {site.name}
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-ink-soft md:text-base">
-            {site.name} is a brand of {site.legalName}, a US florist starting
-            in New York City and Los Angeles on {site.ordersStartDate}. Office:{" "}
-            {site.address.streetAddress}, {site.address.addressLocality},{" "}
-            {site.address.addressRegion} {site.address.postalCode}. Same-day in New York City by {site.orderCutoff},
-            and in Los Angeles by {losAngeles.orderCutoff}. Phone:{" "}
+            {site.name} is a brand of {site.legalName}. {site.officialLine}{" "}
+            Office: {site.address.streetAddress}, {site.address.addressLocality},{" "}
+            {site.address.addressRegion} {site.address.postalCode}. Los Angeles
+            same-day is fulfilled locally in the City of Los Angeles—not shipped
+            overnight from Queens. Phone:{" "}
             <a className="font-semibold text-leaf hover:underline" href={`tel:${site.phone}`}>
               {site.phoneDisplay}
             </a>
@@ -116,7 +116,7 @@ export function MarketIdentity() {
             <a className="font-semibold text-leaf hover:underline" href={`mailto:${site.email}`}>
               {site.email}
             </a>
-            . More cities, then nationwide delivery, follow these two.
+            . Nationwide delivery is not available yet.
           </p>
           <p className="mt-4 text-sm">
             <Link href="/nyc" className="font-semibold text-leaf hover:underline">

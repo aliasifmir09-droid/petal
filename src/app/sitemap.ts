@@ -18,6 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/mothers-day", priority: 1, changeFrequency: "daily" as const },
     { path: "/categories", priority: 0.95, changeFrequency: "weekly" as const },
     { path: "/google-business", priority: 0.8, changeFrequency: "monthly" as const },
+    { path: "/readiness", priority: 0.75, changeFrequency: "weekly" as const },
     { path: "/christmas", priority: 0.7, changeFrequency: "weekly" as const },
     { path: "/launch", priority: 0.85, changeFrequency: "weekly" as const },
     { path: "/order", priority: 0.9, changeFrequency: "daily" as const },

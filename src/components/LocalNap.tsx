@@ -71,7 +71,7 @@ export function LocalNap({ className = "", compact = false }: LocalNapProps) {
             Find Petalswift on Google Maps
           </a>
           {" · "}
-          Taking orders from {site.ordersStartDate}
+          {site.officialLine}
         </p>
       </div>
     </section>

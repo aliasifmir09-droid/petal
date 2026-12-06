@@ -42,10 +42,10 @@ export default function LaunchPage() {
           Orders open {launch.ordersOpen}. Ranking work runs until then.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Petalswift ({site.url}) stays public for indexation and local SEO.
-          Checkout unlocks on {launch.ordersOpen}, eight days before
-          Mother&apos;s Day {launch.mothersDay}. These are the real numbers we
-          track until the first paid orders.
+          {site.officialLine} Petalswift ({site.url}) stays public for
+          indexation and local SEO. Checkout unlocks on {launch.ordersOpen},
+          eight days before Mother&apos;s Day {launch.mothersDay}. These are the
+          real numbers we track until the first paid orders.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link
@@ -53,6 +53,12 @@ export default function LaunchPage() {
             className="inline-flex bg-leaf px-7 py-3.5 text-sm text-porcelain transition-colors hover:bg-leaf-deep"
           >
             Mother&apos;s Day hub
+          </Link>
+          <Link
+            href="/readiness"
+            className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-leaf hover:text-leaf"
+          >
+            Market readiness
           </Link>
           <Link
             href="/order"

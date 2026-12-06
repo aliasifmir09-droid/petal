@@ -6,11 +6,9 @@ export function HolidayOpsBanner() {
     <section className="border-b border-line bg-petal text-ink">
       <div className="site-shell flex flex-col gap-3 py-3 md:flex-row md:items-center md:justify-between md:py-3.5">
         <p className="text-sm leading-relaxed md:text-base">
-          <span className="font-semibold">
-            Taking orders from {site.ordersStartDate}.
-          </span>{" "}
-          Same-day New York City &amp; Los Angeles · Mother&apos;s Day{" "}
-          {site.mothersDayDate}. Ranking live now until checkout opens.
+          <span className="font-semibold">{site.officialLine}</span>{" "}
+          Mother&apos;s Day {site.mothersDayDate}. Browse now; checkout opens
+          on launch day.
         </p>
         <div className="flex flex-wrap gap-2">
           <Link

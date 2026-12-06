@@ -46,6 +46,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/corporate", priority: 0.75, changeFrequency: "weekly" as const },
     { path: "/sell", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/sell/apply", priority: 0.85, changeFrequency: "weekly" as const },
+    { path: "/sell/white-glove", priority: 0.88, changeFrequency: "weekly" as const },
     { path: "/sell/shops", priority: 0.8, changeFrequency: "weekly" as const },
     { path: "/qa", priority: 0.95, changeFrequency: "weekly" as const },
     { path: "/blog", priority: 0.95, changeFrequency: "daily" as const },

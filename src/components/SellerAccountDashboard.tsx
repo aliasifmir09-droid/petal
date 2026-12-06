@@ -143,13 +143,18 @@ export function SellerAccountDashboard() {
       <div className="rounded-xl border border-line bg-porcelain p-8">
         <h2 className="font-display text-3xl text-ink">No shop account in this browser</h2>
         <p className="mt-4 max-w-xl text-ink-soft">
-          Create a shop owner account to list products on the Petalswift
-          marketplace. After approval, your bouquets appear alongside partner
-          florists across NYC.
+          Prefer white-glove? We pre-build your profile and send a magic invite
+          link. Or create a shop owner account online—after approval, your
+          bouquets appear alongside partner florists across NYC.
         </p>
-        <Link href="/sell/apply" className="btn-spark mt-8 inline-flex">
-          Open shop owner application
-        </Link>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link href="/sell/white-glove" className="btn-spark inline-flex">
+            White-glove founding setup
+          </Link>
+          <Link href="/sell/apply" className="btn-brand inline-flex">
+            Standard application
+          </Link>
+        </div>
       </div>
     );
   }
@@ -159,11 +164,29 @@ export function SellerAccountDashboard() {
 
   return (
     <div className="space-y-10">
+      {shop.foundingPartner ? (
+        <section className="rounded-xl border border-leaf/30 bg-petal/35 px-6 py-5">
+          <p className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-leaf">
+            Founding partner perk
+          </p>
+          <p className="mt-2 text-sm leading-relaxed text-ink md:text-base">
+            0% commission on your first {shop.freeOrderCredits ?? 10} completed
+            marketplace orders
+            {shop.featured ? ", plus featured placement on your borough pages" : ""}.
+            Payout: {shop.payoutMethod ?? "unset"}
+            {shop.payoutHandle ? ` · ${shop.payoutHandle}` : ""}.
+            {shop.deliveryZips && shop.deliveryZips.length > 0
+              ? ` Delivery ZIPs: ${shop.deliveryZips.join(", ")}.`
+              : ""}
+          </p>
+        </section>
+      ) : null}
       <section className="rounded-xl border border-line bg-porcelain p-6 md:p-8">
         <div className="flex flex-wrap items-start justify-between gap-4">
           <div>
             <p className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-leaf">
               Shop owner account · {shop.status}
+              {shop.foundingPartner ? " · founding" : ""}
             </p>
             <h1 className="font-display mt-3 text-4xl tracking-[-0.03em] text-ink md:text-5xl">
               {shop.name}

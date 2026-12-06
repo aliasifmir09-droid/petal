@@ -267,6 +267,11 @@ export const opsChecklist = [
     due: "Mar 2027",
   },
   {
+    item: "White-glove: pre-build + magic-invite first 20 NYC florists (0% on first 10 orders)",
+    owner: "Ops",
+    due: "Feb 2027",
+  },
+  {
     item: "Instagram + Facebook live; fill site.sameAs",
     owner: "Brand",
     due: "Mar 2027",

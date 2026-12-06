@@ -101,6 +101,11 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/sell/white-glove" className="hover:text-porcelain">
+                White-glove founding setup
+              </Link>
+            </li>
+            <li>
               <Link href="/sell/apply" className="hover:text-porcelain">
                 Shop owner account
               </Link>

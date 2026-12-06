@@ -28,11 +28,11 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         heading: "One marketplace, five boroughs",
-        body: "People in New York City search for same-day flower delivery when they need reliable handoffs—not a generic catalog. Petalswift delivers across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island with published fees from $12 and a 4:00pm ET same-day cutoff most days.",
+        body: "People in New York City search for same-day flower delivery when they need reliable handoffs—not a generic catalog. Petalswift delivers across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island with $15 under $100, FREE at $100+, and Express +$20 until 6:30pm local.",
       },
       {
         heading: "What “same-day” means here",
-        body: "Enter a NYC ZIP before you pay to see the borough fee and window. Same-day is available when you order by 4:00pm ET. Christmas Eve uses an 11:00am ET cutoff. Taking orders from May 1, 2027 for holiday volume.",
+        body: "Same-day is available when you order by 2:00pm local for hand delivery by 7:00pm. Missed the cutoff? Choose Express / Evening Rush until 6:30pm local. Christmas Eve uses an 11:00am ET cutoff. Taking orders from May 1, 2027 for holiday volume.",
       },
       {
         heading: "How to order fast",
@@ -59,7 +59,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Cutoff and fees",
-        body: "Order by 4:00pm ET for same-day Manhattan delivery. Borough fees show after ZIP entry. Corporate and hotel lists can email the atelier for multi-address sends starting May 1, 2027.",
+        body: "Order by 2:00pm local for same-day Manhattan delivery (Express until 6:30pm local). Delivery is $15 under $100 or FREE at $100+. Corporate and hotel lists can email the atelier for multi-address sends starting May 1, 2027.",
       },
       {
         heading: "What to send",

@@ -2,6 +2,7 @@ import type { MetadataRoute } from "next";
 import { blogPosts } from "@/lib/blog";
 import { careGuides } from "@/lib/care-guides";
 import { blooms, colors, occasions, products, recipients, styles } from "@/lib/catalog";
+import { localGuides } from "@/lib/hyperlocal-seo";
 import { laAreas, laNeighborhoodPath, laNeighborhoods } from "@/lib/los-angeles";
 import { marketLandingPath, marketLandings } from "@/lib/market-landings";
 import { neighborhoodPath, neighborhoods } from "@/lib/neighborhoods";
@@ -48,9 +49,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/sell", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/sell/apply", priority: 0.85, changeFrequency: "weekly" as const },
     { path: "/sell/white-glove", priority: 0.88, changeFrequency: "weekly" as const },
+    { path: "/sell/partner-badge", priority: 0.8, changeFrequency: "weekly" as const },
     { path: "/sell/shops", priority: 0.8, changeFrequency: "weekly" as const },
     { path: "/qa", priority: 0.95, changeFrequency: "weekly" as const },
     { path: "/blog", priority: 0.95, changeFrequency: "daily" as const },
+    { path: "/guides", priority: 0.92, changeFrequency: "weekly" as const },
+    { path: "/local-seo", priority: 0.85, changeFrequency: "weekly" as const },
     { path: "/faq", priority: 0.8, changeFrequency: "weekly" as const },
     { path: "/press", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/subscribe", priority: 0.6, changeFrequency: "monthly" as const },
@@ -166,6 +170,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }));
 
+  const guideRoutes = localGuides.map((guide) => ({
+    url: `${base}/guides/${guide.slug}`,
+    lastModified,
+    changeFrequency: "weekly" as const,
+    priority: 0.9,
+  }));
+
+  const priorityNeighborhoodBoost = neighborhoods
+    .filter((n) => n.seoPhase === 1)
+    .map((n) => ({
+      url: `${base}${neighborhoodPath(n)}`,
+      lastModified,
+      changeFrequency: "daily" as const,
+      priority: 0.95,
+    }));
+
   return [
     ...staticRoutes,
     ...productRoutes,
@@ -176,11 +196,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...recipientRoutes,
     ...boroughRoutes,
     ...neighborhoodRoutes,
+    ...priorityNeighborhoodBoost,
     ...laAreaRoutes,
     ...laNeighborhoodRoutes,
     ...marketRoutes,
     ...sellerRoutes,
     ...blogRoutes,
+    ...guideRoutes,
     ...qaRoutes,
     ...careRoutes,
   ];

@@ -10,6 +10,12 @@ export type NeighborhoodGuide = {
   tips: string[];
   landmarks: string[];
   keywords: string[];
+  /** Hyper-local SEO priority (1 = Phase 1, 2 = Phase 2). */
+  seoPhase?: 1 | 2;
+  hospitals?: string[];
+  offices?: string[];
+  /** Extra unique paragraphs — keeps pages out of doorway territory. */
+  localDetail?: string;
 };
 
 /** High-intent NYC neighborhood pages — unique copy per area (not doorway spam). */
@@ -18,31 +24,105 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "midtown",
     name: "Midtown",
     boroughSlug: "manhattan",
-    headline: "Same-day flower delivery in Midtown Manhattan.",
+    seoPhase: 1,
+    headline: "Free same-day flower delivery in Midtown Manhattan ($100+).",
     blurb:
-      "Hotel desks, corporate lobbies, and timed Midtown handoffs—Petalswift delivers vase-ready bouquets with clear recipient notes for doormen and concierges.",
+      "Hotel desks, corporate lobbies, and timed Midtown handoffs—Petalswift delivers vase-ready bouquets with clear recipient notes for doormen and concierges. Under $100: flat $15. $100+: FREE same-day. Express until 6:30pm local.",
+    localDetail:
+      "Midtown buyers are often executive assistants ordering for client meetings near Grand Central, Rockefeller Center, or Times Square hotels. We text a pre-delivery bouquet photo before the courier leaves so you can approve the look before it hits the desk.",
     tips: [
       "Add lobby, suite, and recipient mobile number for faster Midtown handoffs.",
-      "Order by 4:00pm ET for same-day Midtown delivery most days.",
+      "Order by 2:00pm local for hand delivery by 7:00pm; Express / Evening Rush until 6:30pm local.",
       "Corporate and hotel amenity sends are common—ask for note cards at checkout.",
+      "For after-5pm arrivals, select 2-Hour Express / After-Hours Rush (+$20).",
     ],
     landmarks: ["Times Square hotels", "Grand Central offices", "Bryant Park area", "Rockefeller Center"],
-    keywords: ["Midtown flower delivery", "same-day flowers Midtown NYC", "hotel flower delivery Midtown"],
+    hospitals: ["NYU Langone (Midtown East / East 30s)", "Mount Sinai (UES — nearby hospital sends)"],
+    offices: ["Grand Central corridor", "Bryant Park towers", "Rockefeller Center"],
+    keywords: [
+      "free same day flower delivery Midtown",
+      "late evening flower delivery Midtown",
+      "2 hour rush flower delivery Midtown Manhattan",
+      "same day birthday flowers Midtown",
+    ],
   },
   {
     slug: "upper-east-side",
     name: "Upper East Side",
     boroughSlug: "manhattan",
-    headline: "Upper East Side same-day florist delivery.",
+    seoPhase: 1,
+    headline: "Upper East Side same-day florist delivery—free at $100+.",
     blurb:
-      "Doorman buildings from Midtown to the park—UES deliveries need accurate buzzers and building notes. Same-day when ordered by 4:00pm ET.",
+      "Doorman buildings from Midtown to the park—UES deliveries need accurate buzzers and building notes. Flat $15 under $100, FREE at $100+, Express until 6:30pm local.",
+    localDetail:
+      "Upper East Side orders skew anniversary, sympathy, and hospital-adjacent gifts near Museum Mile. Couriers log concierge handoffs in water—never a dry box left on a freezing stoop.",
     tips: [
       "Include doorman desk instructions and apartment number.",
-      "Anniversary and sympathy sends are frequent on the UES—lily-free options available.",
-      "Confirm ZIP at checkout for Manhattan fee and window.",
+      "Anniversary and sympathy sends are frequent—lily-free options available.",
+      "Hospital desks (e.g. Mount Sinai): confirm unit flower policy before ordering.",
+      "Order by 2:00pm local for standard same-day; Express until 6:30pm local.",
     ],
     landmarks: ["Museum Mile", "Doorman residences", "Park Avenue apartments"],
-    keywords: ["Upper East Side flower delivery", "UES florist same-day"],
+    hospitals: ["Mount Sinai Hospital", "Lenox Hill Hospital"],
+    offices: ["Park Avenue professional suites", "Madison Avenue offices"],
+    keywords: [
+      "free same day flower delivery Upper East Side",
+      "same day birthday flowers Upper East Side",
+      "late evening flower delivery UES",
+      "sympathy flowers same day Upper East Side",
+    ],
+  },
+  {
+    slug: "soho",
+    name: "SoHo",
+    boroughSlug: "manhattan",
+    seoPhase: 1,
+    headline: "SoHo same-day flower delivery for lofts and boutiques.",
+    blurb:
+      "Cast-iron lofts, boutique hotels, and gallery dinners in SoHo—Petalswift delivers garden-style and architectural bouquets with walk-up and freight-elevator notes. $15 under $100 · FREE at $100+ · Express +$20.",
+    localDetail:
+      "SoHo and nearby West Village share last-minute dinner-party demand. We prioritize handoffs that clear loft freight elevators and boutique hotel desks before evening seatings.",
+    tips: [
+      "Lofts: add floor, freight elevator hours, and buzzer code.",
+      "Boutique hotels: guest name as registered + “hold at front desk.”",
+      "Order by 2:00pm local for standard; Express until 6:30pm for late evenings.",
+      "Hand-tied and hatbox styles photograph well for SoHo entertaining.",
+    ],
+    landmarks: ["Broadway loft buildings", "Prince Street boutiques", "Cast-iron district"],
+    hospitals: ["Nearby downtown urgent care — confirm before hospital sends"],
+    offices: ["Creative agencies", "Showroom floors"],
+    keywords: [
+      "free same day flower delivery SoHo",
+      "late night flower delivery SoHo",
+      "same day birthday flowers SoHo",
+      "2 hour rush flower delivery SoHo NYC",
+    ],
+  },
+  {
+    slug: "financial-district",
+    name: "Financial District",
+    boroughSlug: "manhattan",
+    seoPhase: 1,
+    headline: "Financial District same-day & after-work rush flower delivery.",
+    blurb:
+      "Office towers and FiDi residences—Petalswift handles timed lobby handoffs for assistants and after-5pm apology or celebration sends. Flat $15 under $100, FREE at $100+, Express until 6:30pm local.",
+    localDetail:
+      "Financial District buyers often need 2-hour rush when a meeting runs late. Security desks want recipient company name and photo ID notes—add both in delivery instructions.",
+    tips: [
+      "Name the lobby security desk and company / suite.",
+      "For after-5pm Manhattan arrivals, choose Express / Evening Rush.",
+      "Order by 2:00pm local for standard hand delivery by 7:00pm.",
+      "Compact Signature sizes clear turnstiles and elevator lobbies cleanly.",
+    ],
+    landmarks: ["Wall Street offices", "Battery Park residences", "Water Street towers"],
+    hospitals: ["NewYork-Presbyterian Lower Manhattan vicinity"],
+    offices: ["Wall Street", "World Trade area offices", "Battery Park City"],
+    keywords: [
+      "late evening flower delivery Financial District",
+      "same day flowers after 5pm FiDi",
+      "2 hour rush flower delivery Financial District",
+      "free same day flower delivery FiDi",
+    ],
   },
   {
     slug: "upper-west-side",
@@ -54,7 +134,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Walk-ups: add floor and buzzer code in delivery notes.",
       "Weekend host gifts and birthday sends are popular—Signature size fits most UWS tables.",
-      "Same-day cutoff is 4:00pm ET most days.",
+      "Same-day cutoff is 2:00pm local most days.",
     ],
     landmarks: ["Amsterdam Ave residences", "Lincoln Center area", "Central Park West"],
     keywords: ["Upper West Side flower delivery", "UWS same-day florist"],
@@ -63,16 +143,27 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "west-village",
     name: "West Village",
     boroughSlug: "manhattan",
-    headline: "West Village same-day flower delivery.",
+    seoPhase: 1,
+    headline: "West Village same-day flower delivery—free at $100+.",
     blurb:
-      "Townhouses and walk-ups in the West Village need careful handoff notes. Petalswift delivers garden-style and lily-free options same day across downtown Manhattan.",
+      "Townhouses and walk-ups in the West Village need careful handoff notes. Petalswift delivers garden-style and lily-free options same day across downtown Manhattan with $15 / FREE $100+ / Express pricing.",
+    localDetail:
+      "West Village romance and thank-you sends spike Thursday–Saturday. Couriers call walk-ups; arrangements leave in water so stems stay fresh on narrow stoops.",
     tips: [
       "Add stoop vs. doorman preference and intercom details.",
       "Romance and thank-you bouquets are frequent—hand-tied styles travel well.",
-      "Order early on Fridays for weekend Village deliveries.",
+      "Order by 2:00pm local for standard; Express until 6:30pm local for late evenings.",
+      "Pair with SoHo loft deliveries when sending to nearby dinner parties.",
     ],
     landmarks: ["Bleecker Street", "Hudson Street townhouses", "Washington Square vicinity"],
-    keywords: ["West Village flower delivery", "downtown NYC florist same-day"],
+    hospitals: ["Lenox Health Greenwich Village vicinity"],
+    offices: ["Hudson Square studios", "Village professional offices"],
+    keywords: [
+      "free same day flower delivery West Village",
+      "late night flower delivery West Village",
+      "same day birthday flowers West Village",
+      "anniversary bouquet delivery West Village",
+    ],
   },
   {
     slug: "chelsea",
@@ -93,16 +184,21 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "williamsburg",
     name: "Williamsburg",
     boroughSlug: "brooklyn",
-    headline: "Williamsburg same-day flower delivery.",
+    seoPhase: 2,
+    headline: "Williamsburg same-day flower delivery—free at $100+.",
     blurb:
-      "Lofts, walk-ups, and waterfront buildings—Petalswift delivers same-day flowers across Williamsburg with published Brooklyn fees and windows.",
+      "Lofts, walk-ups, and waterfront buildings—Petalswift delivers same-day flowers across Williamsburg. Citywide: $15 under $100, FREE at $100+, Express +$20 until 6:30pm local.",
     tips: [
       "Many buildings need courier codes—add them in notes.",
       "Garden-style and lily-free bouquets are popular for weekend hosts.",
-      "Order by 4:00pm ET for same-day Williamsburg delivery.",
+      "Order by 2:00pm local for standard; Express until 6:30pm local.",
     ],
     landmarks: ["Bedford Ave", "Waterfront towers", "McCarren vicinity"],
-    keywords: ["Williamsburg flower delivery", "same-day florist Williamsburg Brooklyn"],
+    keywords: [
+      "free same day flower delivery Williamsburg",
+      "late night flower delivery Williamsburg",
+      "same-day florist Williamsburg Brooklyn",
+    ],
   },
   {
     slug: "park-slope",
@@ -138,46 +234,61 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "dumbo",
     name: "DUMBO",
     boroughSlug: "brooklyn",
+    seoPhase: 2,
     headline: "DUMBO flower delivery for lofts and offices.",
     blurb:
-      "Waterfront lofts and tech offices in DUMBO—Petalswift delivers presentation-ready bouquets with timed handoff notes.",
+      "Waterfront lofts and tech offices in DUMBO—Petalswift delivers presentation-ready bouquets with timed handoff notes. $15 under $100 · FREE at $100+.",
     tips: [
       "Office floors need suite numbers and reception contacts.",
       "Architectural arrangements photograph well for loft entertaining.",
-      "Order by 4:00pm ET for same-day DUMBO delivery.",
+      "Order by 2:00pm local for standard; Express until 6:30pm local.",
     ],
     landmarks: ["Waterfront towers", "Bridge views apartments", "Jay Street offices"],
-    keywords: ["DUMBO flower delivery", "Brooklyn loft florist"],
+    keywords: [
+      "free same day flower delivery DUMBO",
+      "2 hour rush flower delivery DUMBO",
+      "Brooklyn loft florist",
+    ],
   },
   {
     slug: "astoria",
     name: "Astoria",
     boroughSlug: "queens",
-    headline: "Astoria same-day flower delivery.",
+    seoPhase: 2,
+    headline: "Astoria same-day flower delivery—free at $100+.",
     blurb:
-      "Close to our Queens atelier—Astoria gets some of Petalswift’s fastest same-day windows and the Queens delivery fee from $12.",
+      "Close to our Queens atelier—Astoria gets some of Petalswift’s fastest same-day windows. Citywide delivery: $15 under $100, FREE at $100+, Express +$20.",
     tips: [
-      "Queens fee starts at $12—confirm ZIP at checkout.",
       "Walk-ups: add buzzer and floor details.",
+      "Order by 2:00pm local for hand delivery by 7:00pm.",
       "Taking orders from May 1, 2027.",
     ],
     landmarks: ["Ditmars residences", "Steinway corridor", "Astoria Park area"],
-    keywords: ["Astoria flower delivery", "Queens florist Astoria same-day"],
+    keywords: [
+      "free same day flower delivery Astoria",
+      "late night flower delivery Astoria",
+      "Queens florist Astoria same-day",
+    ],
   },
   {
     slug: "long-island-city",
     name: "Long Island City",
     boroughSlug: "queens",
+    seoPhase: 2,
     headline: "Long Island City same-day florist delivery.",
     blurb:
-      "High-rises and waterfront towers in LIC—Petalswift delivers same-day bouquets with lobby-friendly packaging.",
+      "High-rises and waterfront towers in LIC—Petalswift delivers same-day bouquets with lobby-friendly packaging and $15 / free $100+ citywide pricing.",
     tips: [
       "Tower lobbies: include building name and package room instructions.",
       "Corporate studio gifts are common—Signature size recommended.",
-      "Queens same-day windows often run 4:00–8:00pm ET.",
+      "Order by 2:00pm local; Express until 6:30pm local.",
     ],
     landmarks: ["Waterfront towers", "Court Square offices", "Vernon Blvd residences"],
-    keywords: ["LIC flower delivery", "Long Island City florist same-day"],
+    keywords: [
+      "free same day flower delivery Long Island City",
+      "2 hour rush flower delivery LIC",
+      "Long Island City florist same-day",
+    ],
   },
   {
     slug: "forest-hills",
@@ -189,7 +300,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Co-op desks: list resident name exactly as on file.",
       "Holiday centerpieces and sympathy sprays available—order early for Christmas.",
-      "Same-day cutoff 4:00pm ET most days.",
+      "Same-day cutoff 2:00pm local most days.",
     ],
     landmarks: ["Austin Street area", "Forest Hills Gardens vicinity", "Queens Blvd residences"],
     keywords: ["Forest Hills flower delivery", "Queens florist Forest Hills"],
@@ -219,7 +330,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Gate and buzzer details help couriers on first attempt.",
       "Sympathy and congratulations are common—lily-free on request.",
-      "Bronx same-day when ordered by 4:00pm ET.",
+      "Bronx same-day when ordered by 2:00pm local.",
     ],
     landmarks: ["Riverdale residences", "Family homes", "Campus-area gifts"],
     keywords: ["Riverdale flower delivery", "Bronx florist Riverdale"],
@@ -234,7 +345,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "New buildings often need package-room instructions.",
       "Architectural styles suit loft entertaining.",
-      "Order by 4:00pm ET for same-day Bronx delivery.",
+      "Order by 2:00pm local for same-day Bronx delivery.",
     ],
     landmarks: ["Waterfront lofts", "Residential developments", "Local studios"],
     keywords: ["Mott Haven flower delivery", "South Bronx florist same-day"],
@@ -264,7 +375,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Many Bushwick buildings need a buzzer code—add it in delivery notes.",
       "Garden-style and lily-free bouquets travel well for weekend hosts.",
-      "Order by 4:00pm ET for same-day Bushwick delivery.",
+      "Order by 2:00pm local for same-day Bushwick delivery.",
     ],
     landmarks: ["Myrtle-Broadway area", "Warehouse lofts", "Residential walk-ups"],
     keywords: ["Bushwick flower delivery", "same-day florist Bushwick Brooklyn"],
@@ -275,7 +386,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     boroughSlug: "manhattan",
     headline: "Harlem same-day flower delivery.",
     blurb:
-      "Brownstones and residences across Harlem—Petalswift delivers same-day bouquets with Manhattan fees, doorman notes, and a 4:00pm ET order cutoff most days.",
+      "Brownstones and residences across Harlem—Petalswift delivers same-day bouquets with Manhattan fees, doorman notes, and a 2:00pm local order cutoff most days.",
     tips: [
       "Include buzzer or doorman instructions for the first handoff.",
       "Celebrations and sympathy sends are common—lily-free on request.",

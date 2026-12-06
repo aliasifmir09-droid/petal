@@ -38,7 +38,7 @@ export default function LocalSeoPage() {
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
           Petalswift targets hyper-local neighborhood + high-intent modifiers
           (“free same day flower delivery [Neighborhood]”, “late night flower
-          delivery [Neighborhood]”) instead of fighting 1-800-Flowers on broad
+          delivery [Neighborhood]”) instead of competing on broad national
           “flower delivery” queries. {site.officialLine}
         </p>
       </section>

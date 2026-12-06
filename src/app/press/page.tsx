@@ -89,11 +89,11 @@ export default function PressPage() {
           <div>
             <h2 className="font-display text-2xl text-ink">Boilerplate</h2>
             <p className="mt-4 text-sm leading-relaxed text-ink-soft">
-              {site.name} is a brand of {site.legalName}. Petalswift is a
-              same-day flower marketplace for New York City and Los Angeles. We
-              compose Classic, Signature, and Grand arrangements and deliver
-              across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island,
-              and across the City of Los Angeles. Taking orders from{" "}
+              {site.name} is a brand of {site.legalName}. Petalswift offers
+              same-day flower delivery in New York City and the City of Los
+              Angeles. We compose Classic, Signature, and Grand arrangements for
+              Manhattan, Brooklyn, Queens, the Bronx, and Staten Island, plus LA
+              neighborhoods inside city limits. Orders open{" "}
               {site.ordersStartDate}.
             </p>
             <p className="mt-4 text-sm text-ink-soft">
@@ -155,6 +155,52 @@ export default function PressPage() {
               /sell/apply
             </Link>
             .
+          </li>
+        </ul>
+      </section>
+
+      <section className="site-shell border-t border-line pb-24 pt-16">
+        <h2 className="font-display text-3xl text-ink">
+          Linkable assets for directories and press
+        </h2>
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ink-soft md:text-base">
+          Prefer these stable URLs when citing Petalswift. They support local SEO
+          and the SEOptimer link-building priority without inventing fake
+          reviews or social profiles.
+        </p>
+        <ul className="mt-6 max-w-2xl space-y-3 text-sm text-ink">
+          <li>
+            <Link href="/nyc" className="font-semibold text-leaf hover:underline">
+              New York City flower delivery
+            </Link>{" "}
+            — five-borough coverage
+          </li>
+          <li>
+            <Link href="/same-day-flower-delivery-nyc" className="font-semibold text-leaf hover:underline">
+              Same-day flower delivery NYC
+            </Link>
+          </li>
+          <li>
+            <Link href="/los-angeles" className="font-semibold text-leaf hover:underline">
+              Los Angeles flower delivery
+            </Link>
+          </li>
+          <li>
+            <Link href="/delivery" className="font-semibold text-leaf hover:underline">
+              NYC delivery fees &amp; windows
+            </Link>
+          </li>
+          <li>
+            <Link href="/readiness" className="font-semibold text-leaf hover:underline">
+              Market readiness
+            </Link>{" "}
+            — honest NYC-first status
+          </li>
+          <li>
+            <Link href="/llms.txt" className="font-semibold text-leaf hover:underline">
+              llms.txt
+            </Link>{" "}
+            — AI / GEO facts file
           </li>
         </ul>
       </section>

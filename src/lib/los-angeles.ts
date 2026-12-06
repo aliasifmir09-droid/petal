@@ -362,7 +362,7 @@ export const laMarketLandings: MarketLanding[] = [
     cityName: "Los Angeles",
     lead: "Los Angeles is the second launch city after New York City. Same-day LA sends use a local Los Angeles florist partner inside city limits—not overnight shipping from the Queens office.",
     details: [
-      "Phone (917) 460-5550. Email hello@petalswift.com.",
+      "Phone (917) 460-5550. Contact form: petalswift.com/contact.",
       "Company office: 37-68 74th Street, Jackson Heights, NY 11372 (not an LA walk-in shop).",
       "Nationwide delivery is not available yet. Win NYC first, then real LA ops.",
     ],

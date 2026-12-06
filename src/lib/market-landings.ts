@@ -127,7 +127,7 @@ export const marketLandings: MarketLanding[] = [
     details: [
       "Astoria, Long Island City, Forest Hills, and Flushing each have a delivery guide.",
       "Walk-ups need a floor and buzzer. Towers need the package room or desk name.",
-      "Local questions: (917) 460-5550 or hello@petalswift.com.",
+      "Local questions: (917) 460-5550 or petalswift.com/contact.",
     ],
   },
   {

@@ -1,6 +1,6 @@
-/** SEO title target: 50–60 characters (audit). */
+/** SEO title target: 50–60 characters (SEOptimer / audit). */
 export const defaultTitle =
-  "Petalswift | Flower Bouquets, New York City and LA";
+  "Same-Day Flower Delivery New York City | Petalswift";
 
 export const site = {
   name: "Petalswift",
@@ -16,11 +16,12 @@ export const site = {
   tagline: "Flowers for New York City and Los Angeles.",
   /** Meta description target: 120–160 characters (audit). */
   description:
-    "Same-day flower bouquets in New York City and Los Angeles from May 1, 2027. NYC cutoff 4:00pm ET; LA 4:00pm PT. Fees shown before you pay.",
+    "Same-day flower delivery in New York City and Los Angeles from May 1, 2027. NYC by 4:00pm ET; LA by 4:00pm PT. Fees shown before you pay.",
   shortDescription:
-    "Same-day flower delivery in New York City and Los Angeles. Orders open May 1, 2027. Cutoffs 4:00pm ET / 4:00pm PT.",
+    "Same-day flower delivery in New York City and Los Angeles. Orders open May 1, 2027.",
   address: {
-    streetAddress: "37-68 74th Street",
+    /** En dash avoids some SEO tools truncating hyphenated house numbers (37-68 → 68). */
+    streetAddress: "37–68 74th Street",
     addressLocality: "Jackson Heights",
     addressRegion: "NY",
     postalCode: "11372",
@@ -256,7 +257,7 @@ export const faqs = [
   {
     question: "How do I start an order for Mother’s Day?",
     answer:
-      "From May 1, 2027, choose an arrangement at petalswift.com/mothers-day or petalswift.com/arrangements, add it to cart, or call (917) 460-5550 with the ZIP, delivery date, and a short note. Corporate and bulk gifts can email hello@petalswift.com.",
+      "From May 1, 2027, choose an arrangement at petalswift.com/mothers-day or petalswift.com/arrangements, add it to cart, or call (917) 460-5550 with the ZIP, delivery date, and a short note. Corporate and bulk gifts can use the contact form or call the atelier.",
   },
   {
     question: "Which boroughs does Petalswift deliver to?",
@@ -286,7 +287,7 @@ export const faqs = [
   {
     question: "Do you deliver for corporate and holiday office gifts?",
     answer:
-      "Yes. Petalswift handles corporate Christmas gifting, hotel arrivals, and timed event deliveries across NYC. Email hello@petalswift.com for larger or timed holiday orders.",
+      "Yes. Petalswift handles corporate Christmas gifting, hotel arrivals, and timed event deliveries across New York City. Call (917) 460-5550 or use the contact form for larger or timed holiday orders.",
   },
   {
     question: "Is Petalswift a real local NYC florist?",

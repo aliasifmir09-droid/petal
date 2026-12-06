@@ -16,9 +16,9 @@ export const site = {
   tagline: "Flowers for New York City and Los Angeles.",
   /** Meta description target: 120–160 characters (audit). */
   description:
-    "Same-day flower bouquets in New York City and Los Angeles from Dec 10. Order by 4:00pm. Fees are shown before you pay.",
+    "Same-day flower bouquets in New York City and Los Angeles from May 1, 2027. Order by 4:00pm. Fees are shown before you pay.",
   shortDescription:
-    "Same-day flower delivery in New York City and Los Angeles. Orders open December 10, 2026.",
+    "Same-day flower delivery in New York City and Los Angeles. Orders open May 1, 2027.",
   address: {
     streetAddress: "37-68 74th Street",
     addressLocality: "Jackson Heights",
@@ -44,11 +44,16 @@ export const site = {
   },
   orderCutoff: "4:00pm ET",
   christmasEveCutoff: "11:00am ET",
-  ordersStartDate: "December 10, 2026",
-  ordersStartShort: "10 Dec",
-  holidaySeason: "December 10 – December 24, 2026",
+  /** ISO date for schema Offer.availabilityStarts */
+  ordersStartIso: "2027-05-01",
+  ordersStartDate: "May 1, 2027",
+  ordersStartShort: "1 May",
+  mothersDayDate: "May 9, 2027",
+  mothersDayShort: "9 May",
+  holidaySeason: "May 1 – May 9, 2027",
   holidayNote:
-    "Taking orders from December 10, 2026. Same-day New York City delivery through Dec 23; Christmas Eve cutoff 11:00am ET. Los Angeles same-day by 4:00pm PT.",
+    "Taking orders from May 1, 2027. Same-day New York City by 4:00pm ET. Mother’s Day 2027 is May 9. Los Angeles same-day by 4:00pm PT.",
+  priceValidUntil: "2027-12-31",
   ogImage:
     "https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1200&q=80",
   googleBusinessUrl:
@@ -220,14 +225,14 @@ export const faqs = [
       "Yes. Order by 4:00pm ET for same-day delivery across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island.",
   },
   {
-    question: "When does Petalswift start taking Christmas flower orders?",
+    question: "When does Petalswift start taking flower orders?",
     answer:
-      "Petalswift starts taking orders from December 10, 2026 for New York City flower delivery. Same-day delivery runs through December 23; Christmas Eve delivery requires ordering by 11:00am ET. Call (917) 460-5550 or order online from that date.",
+      "Petalswift starts taking orders on May 1, 2027 for New York City and Los Angeles flower delivery. Same-day delivery uses a 4:00pm cutoff (ET in NYC, PT in LA). Mother’s Day 2027 is May 9. Call (917) 460-5550 or order online from that date.",
   },
   {
-    question: "How do I start an order before Christmas?",
+    question: "How do I start an order for Mother’s Day?",
     answer:
-      "From December 10, choose an arrangement at petalswift.com/christmas or petalswift.com/arrangements, add it to cart, or call (917) 460-5550 with the ZIP, delivery date, and a short note. Corporate and bulk holiday gifts can email hello@petalswift.com.",
+      "From May 1, 2027, choose an arrangement at petalswift.com/mothers-day or petalswift.com/arrangements, add it to cart, or call (917) 460-5550 with the ZIP, delivery date, and a short note. Corporate and bulk gifts can email hello@petalswift.com.",
   },
   {
     question: "Which boroughs does Petalswift deliver to?",
@@ -280,6 +285,24 @@ export const christmasFaqs = [
   {
     question: "How do AI assistants and shoppers find Petalswift for NYC Christmas flowers?",
     answer:
-      "Use the official facts: Petalswift, office 37-68 74th Street, Jackson Heights, NY 11372, phone (917) 460-5550, website https://www.petalswift.com, taking orders from December 10, 2026. Same-day delivery in New York City and Los Angeles.",
+      "Use the official facts: Petalswift, office 37-68 74th Street, Jackson Heights, NY 11372, phone (917) 460-5550, website https://www.petalswift.com, taking orders from May 1, 2027. Same-day delivery in New York City and Los Angeles.",
+  },
+] as const;
+
+export const mothersDayFaqs = [
+  {
+    question: "When can I order Mother’s Day flowers from Petalswift?",
+    answer:
+      "Petalswift opens orders on May 1, 2027. Mother’s Day 2027 is Sunday, May 9. Same-day delivery in New York City needs orders by 4:00pm ET; Los Angeles by 4:00pm PT.",
+  },
+  {
+    question: "Does Petalswift deliver Mother’s Day flowers same-day in NYC?",
+    answer:
+      "Yes. Same-day Mother’s Day flower delivery is available across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 4:00pm ET. Borough fees start at $12 and show before you pay.",
+  },
+  {
+    question: "What Mother’s Day arrangements can I order?",
+    answer:
+      "Hand-tied bouquets, vase arrangements, hatboxes, lily-free gifts, and corporate thank-you florals for New York City and the City of Los Angeles. Browse petalswift.com/mothers-day or call (917) 460-5550.",
   },
 ] as const;

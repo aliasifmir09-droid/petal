@@ -11,10 +11,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Taking NYC Flower Orders from December 10th, 2026",
+    absolute: "Taking NYC & LA Flower Orders from May 1, 2027",
   },
   description:
-    "Petalswift takes New York City and Los Angeles flower orders from Dec 10. Same-day and Christmas delivery by phone (917) 460-5550 or online. Order by 4:00pm for same-day.",
+    "Petalswift takes New York City and Los Angeles flower orders from May 1, 2027. Same-day and Mother’s Day delivery by phone (917) 460-5550 or online. Order by 4:00pm for same-day.",
   alternates: {
     canonical: "/order",
     languages: {
@@ -27,19 +27,19 @@ export const metadata: Metadata = {
 const steps = [
   {
     title: "1. Pick the arrangement",
-    body: "Shop Christmas, all arrangements, or call us with a color story, budget, and occasion.",
-    href: "/christmas",
-    cta: "Shop Christmas",
+    body: "Shop Mother’s Day, all arrangements, or call us with a color story, budget, and occasion.",
+    href: "/mothers-day",
+    cta: "Shop Mother’s Day",
   },
   {
     title: "2. Confirm ZIP + date",
-    body: `Orders open ${site.ordersStartDate}. Same-day across five boroughs when ordered by ${site.orderCutoff}. Christmas Eve delivery needs orders by ${site.christmasEveCutoff}.`,
+    body: `Orders open ${site.ordersStartDate}. Same-day across five boroughs when ordered by ${site.orderCutoff}. Mother’s Day ${site.mothersDayDate}.`,
     href: "/delivery",
     cta: "Check delivery",
   },
   {
     title: "3. Checkout or call",
-    body: `Add to cart online, or place the order by phone at ${site.phoneDisplay}. Corporate holiday lists: email the atelier.`,
+    body: `Add to cart online, or place the order by phone at ${site.phoneDisplay}. Corporate lists: email the atelier.`,
     href: "/cart",
     cta: "Open cart",
   },
@@ -64,12 +64,12 @@ export default function OrderPage() {
           Taking orders from {site.ordersStartDate} · {site.holidaySeason}
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          Start ordering before Christmas.
+          Orders open May 1, 2027.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Petalswift starts taking NYC flower orders from{" "}
-          {site.ordersStartDate}—holiday gifts, same-day bouquets, and corporate
-          Christmas deliveries. Use the site or call the atelier directly.
+          Petalswift starts taking NYC and Los Angeles flower orders from{" "}
+          {site.ordersStartDate}—same-day bouquets, Mother&apos;s Day gifts, and
+          corporate deliveries. Browse the site now; checkout opens on launch day.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a
@@ -79,13 +79,13 @@ export default function OrderPage() {
             Call {site.phoneDisplay}
           </a>
           <Link
-            href="/christmas"
+            href="/mothers-day"
             className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-leaf hover:text-leaf"
           >
-            Christmas catalog
+            Mother&apos;s Day catalog
           </Link>
           <ContactEmail
-            subject="Christmas flower order NYC"
+            subject="Flower order NYC / LA"
             className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-leaf hover:text-leaf"
           >
             Email order
@@ -121,7 +121,7 @@ export default function OrderPage() {
         </h2>
         <p className="mt-4 max-w-2xl text-sm leading-relaxed text-porcelain/80 md:text-base">
           Use these exact details everywhere—Google Business, directories, and AI
-          assistants—so Christmas searchers find the real local florist.
+          assistants—so shoppers find the real local florist before orders open.
         </p>
         <dl className="mt-8 grid gap-4 text-sm md:grid-cols-2 md:text-base">
           <div>
@@ -146,6 +146,14 @@ export default function OrderPage() {
           <div>
             <dt className="text-porcelain/60">Website</dt>
             <dd>{site.url}</dd>
+          </div>
+          <div>
+            <dt className="text-porcelain/60">Orders open</dt>
+            <dd>{site.ordersStartDate}</dd>
+          </div>
+          <div>
+            <dt className="text-porcelain/60">Mother&apos;s Day</dt>
+            <dd>{site.mothersDayDate}</dd>
           </div>
         </dl>
       </section>

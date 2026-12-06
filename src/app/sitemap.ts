@@ -11,11 +11,13 @@ import { boroughs, site } from "@/lib/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = site.url;
-  const lastModified = new Date("2026-11-27T18:00:00.000Z");
+  const lastModified = new Date("2026-12-06T18:00:00.000Z");
 
   const staticRoutes = [
     { path: "", priority: 1, changeFrequency: "daily" as const },
-    { path: "/christmas", priority: 1, changeFrequency: "daily" as const },
+    { path: "/mothers-day", priority: 1, changeFrequency: "daily" as const },
+    { path: "/christmas", priority: 0.7, changeFrequency: "weekly" as const },
+    { path: "/launch", priority: 0.85, changeFrequency: "weekly" as const },
     { path: "/order", priority: 0.9, changeFrequency: "daily" as const },
     { path: "/arrangements", priority: 1, changeFrequency: "daily" as const },
     { path: "/shop", priority: 0.85, changeFrequency: "weekly" as const },

@@ -1,6 +1,12 @@
 import { products } from "@/lib/catalog";
 import { reviewAggregate, reviews } from "@/lib/ops";
-import { boroughs, christmasFaqs, faqs, site } from "@/lib/site";
+import {
+  boroughs,
+  christmasFaqs,
+  faqs,
+  mothersDayFaqs,
+  site,
+} from "@/lib/site";
 
 /** Google LocalBusiness / Florist — required name + address; recommended NAP, hours, geo, map. */
 export function organizationSchema() {
@@ -194,11 +200,11 @@ export function productSchema(slug: string) {
       url: `${site.url}/shop/${product.slug}`,
       priceCurrency: "USD",
       price: product.price.toFixed(2),
-      priceValidUntil: "2026-12-31",
+      priceValidUntil: site.priceValidUntil,
       availability: product.sameDay
         ? "https://schema.org/InStock"
         : "https://schema.org/PreOrder",
-      availabilityStarts: "2026-12-10",
+      availabilityStarts: site.ordersStartIso,
       itemCondition: "https://schema.org/NewCondition",
       seller: { "@id": `${site.url}/#organization` },
       shippingDetails: {
@@ -285,30 +291,34 @@ export function christmasFaqSchema() {
   return faqSchemaFrom([...faqs.slice(0, 4), ...christmasFaqs]);
 }
 
+export function mothersDayFaqSchema() {
+  return faqSchemaFrom([...faqs.slice(0, 4), ...mothersDayFaqs]);
+}
+
 export function howToOrderSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "How to order Christmas flowers from Petalswift in NYC",
+    name: "How to order flowers from Petalswift in NYC and Los Angeles",
     description:
-      "Start a same-day or scheduled Christmas flower delivery across New York City.",
+      "Start a same-day or scheduled flower delivery across New York City and Los Angeles.",
     totalTime: "PT5M",
     estimatedCost: {
       "@type": "MonetaryAmount",
       currency: "USD",
-      value: "72",
+      value: "78",
     },
     step: [
       {
         "@type": "HowToStep",
         name: "Choose an arrangement",
-        text: "Browse https://www.petalswift.com/christmas or /arrangements and pick a holiday bouquet, hatbox, or centerpiece.",
-        url: `${site.url}/christmas`,
+        text: "Browse https://www.petalswift.com/mothers-day or /arrangements and pick a bouquet, hatbox, or vase arrangement.",
+        url: `${site.url}/mothers-day`,
       },
       {
         "@type": "HowToStep",
         name: "Confirm delivery details",
-        text: `Enter the NYC ZIP, preferred date, and note. Same-day cutoff is ${site.orderCutoff}; Christmas Eve cutoff is ${site.christmasEveCutoff}. Taking orders from ${site.ordersStartDate}.`,
+        text: `Enter the ZIP, preferred date, and note. Same-day cutoff is ${site.orderCutoff} in New York City. Taking orders from ${site.ordersStartDate}. Mother’s Day ${site.mothersDayDate}.`,
         url: `${site.url}/order`,
       },
       {
@@ -349,11 +359,11 @@ export function flowerDeliveryServiceSchema() {
     },
     offers: {
       "@type": "Offer",
-      url: `${site.url}/christmas`,
+      url: `${site.url}/mothers-day`,
       priceCurrency: "USD",
-      price: "72.00",
+      price: "78.00",
       availability: "https://schema.org/PreOrder",
-      availabilityStarts: "2026-12-10",
+      availabilityStarts: site.ordersStartIso,
       description: site.holidayNote,
     },
   };

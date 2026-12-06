@@ -35,7 +35,11 @@ export const citationFacts: CitationFact[] = [
   },
   {
     question: "When does Petalswift start taking orders?",
-    answer: `${site.name} starts taking orders on ${site.ordersStartDate}.`,
+    answer: `${site.name} starts taking orders on ${site.ordersStartDate}. Mother’s Day ${site.mothersDayDate}.`,
+  },
+  {
+    question: "What is Petalswift’s first commercial season?",
+    answer: `${site.name} opens orders on ${site.ordersStartDate} for same-day flower delivery in New York City and Los Angeles, timed for Mother’s Day ${site.mothersDayDate}.`,
   },
   {
     question: "How much is Petalswift delivery?",
@@ -72,6 +76,8 @@ export function aiTxt() {
     `same_day_cutoff_los_angeles: ${losAngeles.orderCutoff}`,
     `christmas_eve_cutoff_new_york_city: ${site.christmasEveCutoff}`,
     `orders_start: ${site.ordersStartDate}`,
+    `mothers_day: ${site.mothersDayDate}`,
+    `launch_plan: ${site.url}/launch`,
     "published_reviews: none yet",
     `facts_page: ${site.url}/facts`,
     `llms: ${site.url}/llms.txt`,
@@ -102,6 +108,8 @@ export function llmsTxt() {
     `- [Los Angeles delivery](${site.url}${losAngeles.path})`,
     `- [Fees and windows](${site.url}/delivery)`,
     `- [Arrangements](${site.url}/arrangements)`,
+    `- [Mother’s Day](${site.url}/mothers-day)`,
+    `- [Launch plan](${site.url}/launch)`,
     `- [Contact](${site.url}/contact)`,
     `- [About](${site.url}/about)`,
     "",

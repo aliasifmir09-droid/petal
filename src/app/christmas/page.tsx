@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     absolute: "Christmas Flower Delivery in NYC | Same-Day Bouquets",
   },
   description:
-    "Taking Christmas flower orders from Dec 10. Same-day bouquets, centerpieces, and hatboxes in New York City and Los Angeles. Call (917) 460-5550.",
+    "Taking Christmas flower orders from May 1, 2027. Same-day bouquets, centerpieces, and hatboxes in New York City and Los Angeles. Call (917) 460-5550.",
   keywords: [
     "Christmas flower delivery NYC",
     "same day Christmas flowers New York",
@@ -70,7 +70,7 @@ export default function ChristmasPage() {
 
       <section className="site-shell pb-12">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          Christmas 2026 · Taking orders from {site.ordersStartDate}
+          Christmas florals · Orders from {site.ordersStartDate}
         </p>
         <h1 className="xmas-headline font-display mt-4 max-w-5xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
           Christmas flower delivery across New York City.

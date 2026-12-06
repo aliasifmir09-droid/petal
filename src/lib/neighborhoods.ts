@@ -159,7 +159,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Queens fee starts at $12—confirm ZIP at checkout.",
       "Walk-ups: add buzzer and floor details.",
-      "Taking orders from December 10, 2026.",
+      "Taking orders from May 1, 2027.",
     ],
     landmarks: ["Ditmars residences", "Steinway corridor", "Astoria Park area"],
     keywords: ["Astoria flower delivery", "Queens florist Astoria same-day"],

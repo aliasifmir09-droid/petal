@@ -8,7 +8,7 @@ import { useCart } from "@/lib/cart";
 import { site } from "@/lib/site";
 
 const departments = [
-  { href: "/christmas", label: "Christmas" },
+  { href: "/mothers-day", label: "Mother’s Day" },
   { href: "/arrangements", label: "All flowers" },
   { href: "/occasions/birthday", label: "Birthday" },
   { href: "/occasions/anniversary", label: "Anniversary" },
@@ -69,7 +69,7 @@ export function SiteHeader() {
                 id="site-search"
                 value={query}
                 onChange={(e) => setQuery(e.target.value)}
-                placeholder="Search Christmas flowers, roses, hatbox, birthday…"
+                placeholder="Search Mother’s Day, roses, hatbox, birthday…"
                 className="w-full border-0 bg-transparent px-5 py-3 text-sm text-ink outline-none placeholder:text-ink-soft/70"
               />
               <button

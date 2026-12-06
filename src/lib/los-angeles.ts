@@ -1,4 +1,5 @@
 import type { MarketLanding } from "@/lib/market-landings";
+import { site } from "@/lib/site";
 
 export const losAngeles = {
   name: "Los Angeles",
@@ -344,7 +345,7 @@ export const laMarketLandings: MarketLanding[] = [
     h1: "Same-day flower delivery in Los Angeles.",
     kicker: "City of Los Angeles · order by 4:00pm PT",
     cityName: "Los Angeles",
-    lead: "Petalswift starts same-day flower delivery in the City of Los Angeles on December 10, 2026. Order by 4:00pm PT. Fees are published by area before you pay.",
+    lead: `Petalswift starts same-day flower delivery in the City of Los Angeles on ${site.ordersStartDate}. Order by 4:00pm PT. Fees are published by area before you pay.`,
     details: [
       "Central Los Angeles and the Eastside are $16, window 4:00–8:00pm PT.",
       "The Westside and San Fernando Valley neighborhoods in the city are $18, window 5:00–9:00pm PT.",

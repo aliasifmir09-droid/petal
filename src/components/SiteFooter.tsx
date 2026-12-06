@@ -21,13 +21,18 @@ export function SiteFooter() {
           </p>
           <ul className="mt-4 space-y-2.5 text-sm text-porcelain/85">
             <li>
-              <Link href="/christmas" className="hover:text-porcelain">
-                Christmas flowers
+              <Link href="/mothers-day" className="hover:text-porcelain">
+                Mother&apos;s Day flowers
+              </Link>
+            </li>
+            <li>
+              <Link href="/launch" className="hover:text-porcelain">
+                Launch &amp; ranking plan
               </Link>
             </li>
             <li>
               <Link href="/order" className="hover:text-porcelain">
-                Start an order
+                How to order
               </Link>
             </li>
             <li>
@@ -252,7 +257,7 @@ export function SiteFooter() {
           </p>
           <p className="mt-3 text-sm text-porcelain/60">
             Instagram, Facebook, X, LinkedIn, and YouTube profiles launch with
-            holiday orders from {site.ordersStartShort}. Link them in schema{" "}
+            orders from {site.ordersStartShort}. Link them in schema{" "}
             <code className="text-porcelain/80">sameAs</code> once live.
           </p>
         </div>

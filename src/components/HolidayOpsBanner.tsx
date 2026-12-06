@@ -9,21 +9,21 @@ export function HolidayOpsBanner() {
           <span className="font-semibold">
             Taking orders from {site.ordersStartDate}.
           </span>{" "}
-          Same-day in New York City through Dec 23 · Eve cutoff{" "}
-          {site.christmasEveCutoff}. Los Angeles same-day by 4:00pm PT.
+          Same-day New York City &amp; Los Angeles · Mother&apos;s Day{" "}
+          {site.mothersDayDate}. Ranking live now until checkout opens.
         </p>
         <div className="flex flex-wrap gap-2">
           <Link
-            href="/christmas"
+            href="/mothers-day"
             className="inline-flex rounded-full bg-leaf px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-porcelain transition-colors hover:bg-leaf-deep"
           >
-            Shop Christmas
+            Mother&apos;s Day
           </Link>
           <Link
             href="/order"
             className="inline-flex rounded-full border border-ink/25 px-4 py-2 text-xs font-semibold uppercase tracking-[0.12em] text-ink transition-colors hover:border-ink hover:bg-ink/5"
           >
-            Start order
+            How orders work
           </Link>
         </div>
       </div>

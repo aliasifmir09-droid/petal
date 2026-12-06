@@ -11,6 +11,10 @@ import {
   neighborhoodPath,
   neighborhoodsInBorough,
 } from "@/lib/neighborhoods";
+import {
+  FREE_DELIVERY_THRESHOLD,
+  STANDARD_DELIVERY_FEE,
+} from "@/lib/checkout-delivery";
 import { deliveryFeeForBorough } from "@/lib/ops";
 import { qaByBorough } from "@/lib/qa";
 import { getFeaturedSellersForBorough } from "@/lib/sellers";
@@ -32,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const zone = deliveryFeeForBorough(slug);
   return {
     title: `Same-Day Flower Delivery in ${borough.name} | Fees & Windows`,
-    description: `${borough.blurb} ${borough.seoExtra} Delivery from $${zone?.fee ?? 12}. Order by ${site.orderCutoff}.`,
+    description: `${borough.blurb} ${borough.seoExtra} Delivery $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}.`,
     alternates: { canonical: `/nyc/${borough.slug}` },
     openGraph: {
       title: `Same-Day Flower Delivery in ${borough.name} | Petalswift`,
@@ -73,14 +77,12 @@ export default async function BoroughPage({ params }: Props) {
             },
             description: `${borough.blurb} ${borough.seoExtra}`,
             url: `${site.url}/nyc/${borough.slug}`,
-            offers: zone
-              ? {
-                  "@type": "Offer",
-                  priceCurrency: "USD",
-                  price: zone.fee.toFixed(2),
-                  description: `Flat ${borough.name} delivery fee. Same-day window ${zone.sameDayWindow}.`,
-                }
-              : undefined,
+            offers: {
+              "@type": "Offer",
+              priceCurrency: "USD",
+              price: STANDARD_DELIVERY_FEE.toFixed(2),
+              description: `$${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD}; FREE at $${FREE_DELIVERY_THRESHOLD}+. Same-day window ${zone?.sameDayWindow ?? "by 7:00pm"}.`,
+            },
           },
         ]}
       />
@@ -99,22 +101,26 @@ export default async function BoroughPage({ params }: Props) {
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ink-soft md:text-base">
             {borough.seoExtra}
           </p>
-          {zone ? (
-            <dl className="mt-8 grid gap-3 border border-line bg-porcelain/70 p-5 text-sm sm:grid-cols-3">
-              <div>
-                <dt className="text-ink-soft/70">Delivery fee</dt>
-                <dd className="mt-1 text-lg text-ink">${zone.fee}</dd>
-              </div>
-              <div>
-                <dt className="text-ink-soft/70">Same-day window</dt>
-                <dd className="mt-1 text-ink">{zone.sameDayWindow}</dd>
-              </div>
-              <div>
-                <dt className="text-ink-soft/70">Next-day window</dt>
-                <dd className="mt-1 text-ink">{zone.nextDayWindow}</dd>
-              </div>
-            </dl>
-          ) : null}
+          <dl className="mt-8 grid gap-3 border border-line bg-porcelain/70 p-5 text-sm sm:grid-cols-3">
+            <div>
+              <dt className="text-ink-soft/70">Delivery</dt>
+              <dd className="mt-1 text-lg text-ink">
+                ${STANDARD_DELIVERY_FEE} / FREE ${FREE_DELIVERY_THRESHOLD}+
+              </dd>
+            </div>
+            <div>
+              <dt className="text-ink-soft/70">Same-day window</dt>
+              <dd className="mt-1 text-ink">
+                {zone?.sameDayWindow ?? "Hand delivery by 7:00pm"}
+              </dd>
+            </div>
+            <div>
+              <dt className="text-ink-soft/70">Next-day window</dt>
+              <dd className="mt-1 text-ink">
+                {zone?.nextDayWindow ?? "Scheduled next day"}
+              </dd>
+            </div>
+          </dl>
           <p className="mt-4 text-sm text-ink-soft">
             Order by {site.orderCutoff} · Call{" "}
             <a href={`tel:${site.phone}`} className="text-leaf hover:underline">

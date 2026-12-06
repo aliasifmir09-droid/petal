@@ -5,7 +5,10 @@ import { useMemo, useState } from "react";
 import { AddToCartButton } from "@/components/AddToCartButton";
 import { PaymentTrust } from "@/components/PaymentTrust";
 import type { Product } from "@/lib/catalog";
-import { deliveryZones } from "@/lib/ops";
+import {
+  FREE_DELIVERY_THRESHOLD,
+  STANDARD_DELIVERY_FEE,
+} from "@/lib/checkout-delivery";
 import { detailsForSize, sizeOptions } from "@/lib/product-details";
 import { sellerForProduct } from "@/lib/sellers";
 import { site } from "@/lib/site";
@@ -13,7 +16,6 @@ import { site } from "@/lib/site";
 export function ProductBuyBox({ product }: { product: Product }) {
   const [size, setSize] = useState<(typeof sizeOptions)[number]>(product.size);
   const details = useMemo(() => detailsForSize(product, size), [product, size]);
-  const feeFrom = Math.min(...deliveryZones.map((z) => z.fee));
   const seller = sellerForProduct(product);
 
   return (
@@ -42,9 +44,10 @@ export function ProductBuyBox({ product }: { product: Product }) {
       ) : null}
       <p className="mt-5 text-2xl text-ink">${details.price}</p>
       <p className="mt-2 text-sm text-ink-soft">
-        Delivery from ${feeFrom} · Final fee + window after ZIP confirmation ·{" "}
+        Delivery ${STANDARD_DELIVERY_FEE} under ${FREE_DELIVERY_THRESHOLD} · FREE
+        at ${FREE_DELIVERY_THRESHOLD}+ · Express +$20 ·{" "}
         <Link href="/delivery" className="text-leaf hover:underline">
-          See all borough fees
+          Delivery &amp; pricing
         </Link>
       </p>
       <p className="mt-6 max-w-md text-base leading-relaxed text-ink-soft md:text-lg">

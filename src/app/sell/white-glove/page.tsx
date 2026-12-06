@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
+import { floristPayoutRules } from "@/lib/checkout-delivery";
 import {
   FOUNDING_FREE_ORDER_CREDITS,
   FOUNDING_PARTNER_SLOTS,
@@ -130,9 +131,22 @@ export default function WhiteGlovePage() {
           </ul>
           <p className="mt-6 text-sm text-ink-soft">
             After founding credits: standard {PLATFORM_COMMISSION_PERCENT}%
-            marketplace fee. House atelier stays at 0%.
+            marketplace fee (you keep 75%–80%). House atelier stays at 0%.
           </p>
         </div>
+      </section>
+
+      <section className="site-shell py-16">
+        <h2 className="font-display max-w-3xl text-3xl text-ink md:text-4xl">
+          {floristPayoutRules.title}
+        </h2>
+        <ul className="mt-6 max-w-3xl space-y-3 text-sm leading-relaxed text-ink-soft md:text-base">
+          {floristPayoutRules.points.map((point) => (
+            <li key={point} className="border-t border-line pt-3">
+              {point}
+            </li>
+          ))}
+        </ul>
       </section>
 
       <section className="site-shell py-16 md:py-20">

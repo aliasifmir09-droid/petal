@@ -26,17 +26,17 @@ export const nycEdge = {
       problem:
         "Carts jump $30–$40 at checkout from vague “service” or “relay” fees; Wirecutter called out holiday surge markups on major wire brands.",
       promise:
-        "No relay or vague “service” fees. Each product shows bouquet price + flat borough delivery before pay. Queens all-in examples fold the $12 delivery into the tier floor. Arrangement prices do not get quiet holiday surges. Tax is shown before pay.",
-      buyerSees: "Bouquet + flat borough fee before pay — never a surprise relay line",
+        "No relay or vague “service” fees. Under $100: flat $15 Standard Same-Day Hand Delivery. $100+: Free Same-Day Hand Delivery auto-selected. Express / After-Hours Rush +$20 ($35 total under $100). Arrangement prices do not get quiet holiday surges. Tax is shown before pay.",
+      buyerSees: "$15 under $100 · FREE at $100+ · never a surprise relay line",
       sellerMust: "No add-on “service” fees — platform fee stays on the partner side",
     },
     {
       slug: "after-work-rush",
-      title: "After-Work Rush — until 6:30pm ET",
+      title: "2-Hour Express / After-Hours Rush — until 6:30pm local",
       problem:
         "Most NYC florists cut online same-day by 1–2pm. Dinner parties, apologies, and forgotten anniversaries happen after work.",
-      promise: `Standard same-day still closes at ${site.orderCutoff}. After-Work Rush: order by ${site.rushCutoff} for 2-hour delivery when a late-open partner has evening capacity (Manhattan, Brooklyn, Queens first). Any rush add-on is a published line item—never a hidden service fee.`,
-      buyerSees: `2-hour rush when capacity allows · order by ${site.rushCutoff}`,
+      promise: `Standard same-day: order by ${site.orderCutoff} for hand delivery by 7:00pm. Missed the cutoff? Choose Express / Evening Rush up to ${site.rushCutoff} for same-night delivery (+$20). Published line item—never a hidden service fee.`,
+      buyerSees: `Express / Evening Rush until ${site.rushCutoff} · +$20`,
       sellerMust: "Late-closing shops (open to 8–9pm) opt into rush capacity by evening",
     },
     {

@@ -116,7 +116,7 @@ export const sizeTiers: SizeTier[] = [
     priceTo: 98,
     allInFrom: 84,
     details:
-      "A composed hand-tied or compact arrangement with a clear color story—enough presence for a table without overwhelming a small room. All-in from $84 includes Queens delivery; other boroughs show the flat fee before pay. No relay fees.",
+      "A composed hand-tied or compact arrangement with a clear color story—enough presence for a table without overwhelming a small room. Arrangement from $72; citywide delivery is $15 under $100 or FREE at $100+. No relay fees.",
   },
   {
     name: "Signature",
@@ -126,7 +126,7 @@ export const sizeTiers: SizeTier[] = [
     priceTo: 138,
     allInFrom: 110,
     details:
-      "Our most-ordered tier: fuller volume, richer texture, and a vase-ready silhouette that reads as intentional the moment it arrives. All-in from $110 includes Queens delivery—zero surprise service fees.",
+      "Our most-ordered tier: fuller volume, richer texture, and a vase-ready silhouette that reads as intentional the moment it arrives. Most Signature carts unlock FREE same-day delivery at $100+—zero surprise service fees.",
   },
   {
     name: "Grand",
@@ -136,7 +136,7 @@ export const sizeTiers: SizeTier[] = [
     priceTo: 188,
     allInFrom: 150,
     details:
-      "Statement scale—taller greens, denser blooms, or centerpiece construction designed for dining tables, hotel suites, and client gifting. All-in from $150 includes Queens delivery; holiday arrangement prices stay honest (no wire-style surge).",
+      "Statement scale—taller greens, denser blooms, or centerpiece construction designed for dining tables, hotel suites, and client gifting. FREE same-day delivery included at $100+; holiday arrangement prices stay honest (no wire-style surge).",
   },
 ];
 
@@ -210,7 +210,7 @@ export const policies: PolicySection[] = [
     title: "Cancellation policy",
     summary: "Cancel free before the arrangement is composed.",
     points: [
-      "Full cancellation is free until 2 hours before your delivery window opens. For same-day orders, cancel by 11:00am local market time (ET in NYC, PT in LA)—this is a cancellation deadline, not the 4:00pm same-day order cutoff.",
+      "Full cancellation is free until 2 hours before your delivery window opens. For same-day orders, cancel by 11:00am local market time (ET in NYC, PT in LA)—this is a cancellation deadline, not the 2:00pm same-day order cutoff.",
       "Once composition has started, we can reschedule to another NYC address/date when capacity allows.",
       "Christmas Eve and peak holiday slots may require earlier notice—call us as soon as plans change.",
       "No-shows with incorrect address or blocked building access are not refundable after a completed courier attempt; we will hold for a short redelivery window when possible.",
@@ -242,23 +242,23 @@ export const policies: PolicySection[] = [
   {
     slug: "pricing",
     title: "All-in pricing — zero service fees",
-    summary: "No relay fees. No holiday arrangement surges.",
+    summary: "$15 under $100 · FREE at $100+ · Express +$20.",
     points: [
-      "Every checkout shows bouquet price + flat borough delivery before pay—never a vague relay or “service” line.",
-      "Queens guide floors on /nyc-edge fold the $12 delivery into the example total; Manhattan–SI add their published flat fee.",
-      "Arrangement prices stay honest year-round—no quiet holiday surges on the same design.",
-      "Sales tax is calculated and shown before payment.",
+      "Orders under $100: flat $15 Standard Same-Day Hand Delivery.",
+      "Orders $100+: Free Same-Day Hand Delivery auto-selected.",
+      "Express / After-Hours Rush: +$20 ($35 total under $100, or $20 when free delivery is unlocked).",
+      "Never any surprise “service,” “relay,” or holiday surge fees. Tax shown before pay.",
     ],
   },
   {
     slug: "rush",
-    title: "After-Work Rush delivery",
-    summary: "2-hour rush for orders placed by 6:30pm ET.",
+    title: "2-Hour Express / After-Hours Rush",
+    summary: "Available until 6:30pm local time.",
     points: [
-      "Standard same-day closes at 4:00pm ET across five boroughs.",
-      "After-Work Rush: order by 6:30pm ET for 2-hour delivery when a late-open partner has capacity (Manhattan, Brooklyn, Queens first).",
-      "Any rush add-on is a published line item shown before pay—never a hidden “service” fee.",
-      "If rush capacity is full, we offer the next available window or a free upgrade to next-day morning when possible.",
+      "Standard same-day: order by 2:00pm local for hand delivery by 7:00pm.",
+      "Missed 2:00pm? Choose Express / Evening Rush up to 6:30pm local for same-night delivery.",
+      "Rush is a published +$20 upgrade—never a hidden service fee.",
+      "If rush capacity is full, we offer the next available window when possible.",
     ],
   },
   {

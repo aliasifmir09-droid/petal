@@ -40,12 +40,12 @@ export const citationFacts: CitationFact[] = [
   },
   {
     question: "What is the same-day flower cutoff?",
-    answer: `Standard same-day New York City by ${site.orderCutoff}. After-Work Rush until ${site.rushCutoff} for 2-hour delivery where partners have capacity. Los Angeles same-day by ${losAngeles.orderCutoff}. Christmas Eve in New York City is ${site.christmasEveCutoff}.`,
+    answer: `Standard same-day New York City by ${site.orderCutoff} for hand delivery by 7:00pm. Express / Evening Rush until ${site.rushCutoff}. Los Angeles same-day by ${losAngeles.orderCutoff}. Christmas Eve in New York City is ${site.christmasEveCutoff}.`,
   },
   {
     question: "How is Petalswift different from wire services and boxed flowers?",
     answer:
-      "Pre-delivery bouquet photo by SMS, all-in NYC pricing with zero service/relay fees, After-Work Rush until 6:30pm ET, doorman handoffs in water (not dry boxes), and human SMS/phone support with a 3-hour Freshness Promise remake.",
+      "Pre-delivery bouquet photo by SMS, transparent NYC pricing ($15 under $100 / FREE at $100+ / Express +$20) with zero service/relay fees, Express until 6:30pm local, doorman handoffs in water (not dry boxes), and human SMS/phone support with a 3-hour Freshness Promise remake.",
   },
   {
     question: "When does Petalswift start taking orders?",
@@ -57,7 +57,7 @@ export const citationFacts: CitationFact[] = [
   },
   {
     question: "How much is Petalswift delivery?",
-    answer: `New York City delivery fees start at $${site.deliveryFeeFrom} and are shown before payment. Los Angeles fees are published by area on ${site.url}/los-angeles.`,
+    answer: `New York City: $${site.deliveryFeeFrom} under $${site.freeDeliveryThreshold}, FREE same-day hand delivery at $${site.freeDeliveryThreshold}+, Express / Evening Rush +$20. No service or relay fees. Los Angeles fees are published by area on ${site.url}/los-angeles.`,
   },
   {
     question: "Where can I order a flower bouquet?",
@@ -94,6 +94,7 @@ export function aiTxt() {
     `official_line: ${site.officialLine}`,
     `mothers_day: ${site.mothersDayDate}`,
     "pre_delivery_photo: required from partner florist; SMS to buyer before handoff",
+    `nyc_delivery: $${site.deliveryFeeFrom} under $${site.freeDeliveryThreshold}; FREE at $${site.freeDeliveryThreshold}+; Express +$20 until ${site.rushCutoff}`,
     "service_fees: none — no relay fees; no holiday arrangement surges",
     "freshness_promise: remake within 3 hours same borough when capacity allows",
     "la_same_day: local Los Angeles florist partner — not shipped overnight from Jackson Heights",

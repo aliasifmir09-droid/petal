@@ -1,4 +1,8 @@
 import Link from "next/link";
+import {
+  FREE_DELIVERY_THRESHOLD,
+  STANDARD_DELIVERY_FEE,
+} from "@/lib/checkout-delivery";
 import { site } from "@/lib/site";
 
 const items = [
@@ -8,14 +12,14 @@ const items = [
     href: "/nyc-edge#pre-delivery-photo",
   },
   {
-    title: "All-in pricing",
-    body: "Zero relay fees. Bouquet + flat borough fee before pay. No holiday surges.",
-    href: "/nyc-edge#all-in-pricing",
+    title: "Clear delivery pricing",
+    body: `$${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD}. FREE at $${FREE_DELIVERY_THRESHOLD}+. No relay fees.`,
+    href: "/delivery",
   },
   {
-    title: "After-Work Rush",
-    body: `Order by ${site.rushCutoff} for 2-hour rush when evening partners have capacity.`,
-    href: "/nyc-edge#after-work-rush",
+    title: "Express until 6:30pm",
+    body: `Order by ${site.orderCutoff} standard · Express / Evening Rush until ${site.rushCutoff}.`,
+    href: "/delivery",
   },
   {
     title: "Human SMS support",

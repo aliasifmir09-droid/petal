@@ -2,26 +2,38 @@
 
 import Image from "next/image";
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { OrderRequestForm } from "@/components/OrderRequestForm";
 import { DeliveryChecker } from "@/components/DeliveryChecker";
 import { FreshnessGuarantee } from "@/components/FreshnessGuarantee";
 import { GiftAddons } from "@/components/GiftAddons";
 import { OrderUpdatesForm } from "@/components/OrderUpdatesForm";
 import { PaymentTrust } from "@/components/PaymentTrust";
+import {
+  ShippingSelector,
+  syncDeliverySelection,
+} from "@/components/ShippingSelector";
+import {
+  CHECKOUT_TRUST_LINE,
+  type DeliveryOptionId,
+  deliveryOptionById,
+} from "@/lib/checkout-delivery";
 import { useCart } from "@/lib/cart";
-import { deliveryZones } from "@/lib/ops";
 import { site } from "@/lib/site";
 
 export default function CartPage() {
   const { lines, subtotal, setQuantity, removeItem, count } = useCart();
-  const [boroughSlug, setBoroughSlug] = useState("queens");
+  const [deliveryId, setDeliveryId] = useState<DeliveryOptionId>("standard");
 
-  const zone = useMemo(
-    () => deliveryZones.find((z) => z.slug === boroughSlug) ?? deliveryZones[0],
-    [boroughSlug],
+  useEffect(() => {
+    setDeliveryId((current) => syncDeliverySelection(subtotal, current));
+  }, [subtotal]);
+
+  const delivery = useMemo(
+    () => deliveryOptionById(subtotal, deliveryId),
+    [subtotal, deliveryId],
   );
-  const total = subtotal + zone.fee;
+  const total = subtotal + delivery.price;
 
   return (
     <div className="pt-8 md:pt-10">
@@ -35,16 +47,13 @@ export default function CartPage() {
         <p className="mt-4 text-ink-soft">
           {count === 0
             ? "Your cart is empty."
-            : `${count} item${count === 1 ? "" : "s"} · Same-day across NYC when ordered by ${site.orderCutoff}`}
+            : `${count} item${count === 1 ? "" : "s"} · Same-day hand delivery by ${site.orderCutoff}; Express until ${site.rushCutoff}`}
         </p>
       </section>
 
       {count === 0 ? (
         <section className="site-shell space-y-10 pb-28">
-          <Link
-            href="/arrangements"
-            className="btn-spark"
-          >
+          <Link href="/arrangements" className="btn-spark">
             Browse arrangements
           </Link>
           <GiftAddons />
@@ -121,32 +130,25 @@ export default function CartPage() {
               <p className="text-[0.7rem] uppercase tracking-[0.2em] text-ink-soft/75">
                 Summary
               </p>
-              <label className="mt-4 block text-sm text-ink-soft">
-                Delivery borough
-                <select
-                  value={boroughSlug}
-                  onChange={(e) => setBoroughSlug(e.target.value)}
-                  className="mt-1.5 w-full border border-ink/15 bg-white px-3 py-2.5 text-sm text-ink outline-none focus:border-leaf"
-                >
-                  {deliveryZones.map((z) => (
-                    <option key={z.slug} value={z.slug}>
-                      {z.borough} — ${z.fee}
-                    </option>
-                  ))}
-                </select>
-              </label>
-              <p className="mt-3 text-xs text-ink-soft">
-                Same-day window {zone.sameDayWindow} · Next-day{" "}
-                {zone.nextDayWindow}
-              </p>
+
+              <div className="mt-5">
+                <ShippingSelector
+                  subtotal={subtotal}
+                  selectedId={delivery.id}
+                  onChange={setDeliveryId}
+                />
+              </div>
+
               <div className="mt-5 space-y-2 text-sm text-ink">
                 <div className="flex justify-between">
                   <span>Subtotal</span>
                   <span>${subtotal}</span>
                 </div>
-                <div className="flex justify-between">
-                  <span>Delivery ({zone.borough})</span>
-                  <span>${zone.fee}</span>
+                <div className="flex justify-between gap-4">
+                  <span className="max-w-[70%]">Delivery</span>
+                  <span className="text-right">
+                    {delivery.price === 0 ? "FREE" : `$${delivery.price}`}
+                  </span>
                 </div>
                 <div className="flex items-center justify-between border-t border-line pt-3">
                   <span>Estimated total</span>
@@ -155,6 +157,7 @@ export default function CartPage() {
                   </span>
                 </div>
               </div>
+
               <p className="mt-3 text-sm text-ink-soft">
                 Policies:{" "}
                 <Link href="/policies" className="text-leaf hover:underline">
@@ -164,18 +167,23 @@ export default function CartPage() {
                 <a href={`tel:${site.phone}`} className="text-leaf hover:underline">
                   {site.phoneDisplay}
                 </a>{" "}
-                or email us to complete checkout.
+                or request below to complete checkout.
               </p>
+
               <OrderRequestForm
                 summary={[
                   ...lines.map((l) => `${l.quantity}x ${l.name} ($${l.lineTotal})`),
                   "",
-                  `Delivery: ${zone.borough} ($${zone.fee})`,
-                  `Window preference: same-day ${zone.sameDayWindow}`,
+                  `Delivery option: ${delivery.title}`,
+                  `Delivery price: $${delivery.price}`,
                   `Subtotal: $${subtotal}`,
                   `Estimated total: $${total}`,
                 ].join("\n")}
               />
+
+              <p className="mt-4 border-t border-line pt-4 text-xs leading-relaxed text-ink-soft">
+                {CHECKOUT_TRUST_LINE}
+              </p>
             </div>
             <PaymentTrust />
             <FreshnessGuarantee compact />

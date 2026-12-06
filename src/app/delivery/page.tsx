@@ -2,60 +2,114 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { DeliveryChecker } from "@/components/DeliveryChecker";
 import { JsonLd } from "@/components/JsonLd";
+import {
+  FREE_DELIVERY_THRESHOLD,
+  RUSH_UPGRADE_FEE,
+  STANDARD_DELIVERY_FEE,
+  deliveryPricingFaqs,
+  getCheckoutDeliveryOptions,
+} from "@/lib/checkout-delivery";
 import { deliveryZones } from "@/lib/ops";
 import { boroughs, site } from "@/lib/site";
-import { breadcrumbSchema } from "@/lib/structured-data";
+import { breadcrumbSchema, faqSchemaFrom } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "New York City Flower Delivery Fees",
+  title: "Same-Day Flower Delivery Fees & Cutoffs",
   description:
-    "Petalswift same-day flower delivery fees and time windows for New York City: Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 4:00pm ET. Orders open May 1, 2027.",
+    "Petalswift delivery: FREE on orders $100+, $15 under $100, Express +$20 until 6:30pm. Order by 2:00pm local for hand delivery by 7:00pm. No service fees.",
   alternates: { canonical: "/delivery" },
 };
 
 export default function DeliveryPage() {
+  const optionExamples = getCheckoutDeliveryOptions(80);
+
   return (
     <div className="pt-8 md:pt-10">
       <JsonLd
-        data={breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "New York City delivery", path: "/delivery" },
-        ])}
+        data={[
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "New York City delivery", path: "/delivery" },
+          ]),
+          faqSchemaFrom(deliveryPricingFaqs),
+        ]}
       />
 
       <section className="site-shell pb-12">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          New York City delivery
+          Delivery &amp; pricing
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          New York City fees and windows—shown upfront.
+          Simple delivery—$15, free at ${FREE_DELIVERY_THRESHOLD}+, or Express.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          {site.officialLine} Christmas Eve cutoff {site.christmasEveCutoff}.
-          Flat borough fees—zero relay/service fees. After-Work Rush: order by{" "}
-          {site.rushCutoff} for 2-hour delivery where partners have capacity.{" "}
-          <Link href="/nyc-edge" className="font-semibold text-leaf hover:underline">
-            NYC edge
-          </Link>
-          {" · "}
-          <Link href="/policies#substitution" className="font-semibold text-leaf hover:underline">
-            substitutions
-          </Link>
-          . Los Angeles uses its own area fees;{" "}
-          <Link href="/los-angeles" className="font-semibold text-leaf hover:underline">
-            see Los Angeles
+          {site.officialLine} Zero relay or “service” fees. Pre-delivery bouquet
+          photo via SMS on every hand delivery.{" "}
+          <Link href="/cart" className="font-semibold text-leaf hover:underline">
+            See options in checkout
           </Link>
           .
         </p>
       </section>
 
+      <section className="site-shell grid gap-4 pb-16 md:grid-cols-3">
+        {[
+          {
+            title: "Standard Same-Day Hand Delivery",
+            price: `$${STANDARD_DELIVERY_FEE}.00`,
+            body: "Orders under $100. Order by 2:00 PM local time for hand delivery by 7:00 PM. Includes pre-delivery bouquet photo via SMS.",
+          },
+          {
+            title: "Free Same-Day Hand Delivery",
+            price: "$0.00 (FREE)",
+            body: `Unlocked automatically on orders $${FREE_DELIVERY_THRESHOLD}+. Same 2:00 PM → 7:00 PM window and pre-delivery photo.`,
+          },
+          {
+            title: "2-Hour Express / After-Hours Rush",
+            price: `+$${RUSH_UPGRADE_FEE}.00`,
+            body: `Priority 2-hour or late-evening delivery for orders placed up to 6:30 PM local time. Total $${STANDARD_DELIVERY_FEE + RUSH_UPGRADE_FEE} under $100, or $${RUSH_UPGRADE_FEE} on orders $100+.`,
+          },
+        ].map((card) => (
+          <article key={card.title} className="border border-line bg-porcelain/70 p-5">
+            <h2 className="font-display text-2xl text-ink">{card.title}</h2>
+            <p className="mt-3 text-2xl font-semibold text-ink">{card.price}</p>
+            <p className="mt-3 text-sm leading-relaxed text-ink-soft">{card.body}</p>
+          </article>
+        ))}
+      </section>
+
+      <section className="site-shell max-w-3xl space-y-8 pb-16">
+        <h2 className="font-display text-3xl tracking-[-0.03em] text-ink md:text-4xl">
+          Delivery &amp; pricing FAQ
+        </h2>
+        {deliveryPricingFaqs.map((faq) => (
+          <article key={faq.question} className="border-b border-line pb-8">
+            <h3 className="font-display text-2xl tracking-[-0.02em] text-ink">
+              {faq.question}
+            </h3>
+            <p className="mt-4 text-base leading-relaxed text-ink-soft">{faq.answer}</p>
+          </article>
+        ))}
+        <p className="text-sm text-ink-soft">
+          Checkout also shows:{" "}
+          <span className="text-ink">{optionExamples[0].title}</span> when your
+          cart is under $100.
+        </p>
+      </section>
+
       <section className="site-shell pb-16">
-        <div className="overflow-x-auto border border-line">
+        <h2 className="font-display text-3xl tracking-[-0.03em] text-ink md:text-4xl">
+          Borough timing windows
+        </h2>
+        <p className="mt-3 max-w-2xl text-sm text-ink-soft">
+          Fees are no longer borough-based—the $15 / free $100+ / Express rules
+          above apply citywide. Windows below show typical handoff ranges.
+        </p>
+        <div className="mt-8 overflow-x-auto border border-line">
           <table className="min-w-full text-left text-sm">
             <thead className="bg-porcelain/80 text-[0.7rem] uppercase tracking-[0.14em] text-ink-soft">
               <tr>
                 <th className="px-4 py-3 font-medium">Borough</th>
-                <th className="px-4 py-3 font-medium">Delivery fee</th>
                 <th className="px-4 py-3 font-medium">Same-day window</th>
                 <th className="px-4 py-3 font-medium">Next-day window</th>
               </tr>
@@ -72,7 +126,6 @@ export default function DeliveryPage() {
                     </Link>
                     <p className="mt-1 text-xs text-ink-soft">{zone.notes}</p>
                   </td>
-                  <td className="px-4 py-4 text-ink">${zone.fee}</td>
                   <td className="px-4 py-4 text-ink-soft">{zone.sameDayWindow}</td>
                   <td className="px-4 py-4 text-ink-soft">{zone.nextDayWindow}</td>
                 </tr>
@@ -80,25 +133,6 @@ export default function DeliveryPage() {
             </tbody>
           </table>
         </div>
-        <p className="mt-4 text-sm text-ink-soft">
-          Timed corporate arrivals and hotel handoffs available—call{" "}
-          <a href={`tel:${site.phone}`} className="text-leaf hover:underline">
-            {site.phoneDisplay}
-          </a>
-          . Browse{" "}
-          <Link href="/delivery-zips" className="text-leaf hover:underline">
-            ZIP codes by borough
-          </Link>
-          , read{" "}
-          <Link href="/shipping" className="text-leaf hover:underline">
-            shipping & delivery
-          </Link>
-          , or see{" "}
-          <Link href="/policies" className="text-leaf hover:underline">
-            refund & freshness policies
-          </Link>
-          .
-        </p>
       </section>
 
       <section className="border-y border-line bg-porcelain/60 py-16">
@@ -129,16 +163,16 @@ export default function DeliveryPage() {
 
       <section className="site-shell flex flex-wrap gap-3 py-16">
         <Link
-          href="/updates"
+          href="/cart"
           className="inline-flex bg-leaf px-7 py-3.5 text-sm text-porcelain transition-colors hover:bg-leaf-deep"
         >
-          Email & SMS updates
+          Open checkout shipping step
         </Link>
         <Link
-          href="/shop"
+          href="/faq"
           className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-ink/35"
         >
-          Choose a bouquet
+          Full FAQ
         </Link>
       </section>
     </div>

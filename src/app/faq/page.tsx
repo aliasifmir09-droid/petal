@@ -2,17 +2,20 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ContactEmail } from "@/components/ContactEmail";
 import { JsonLd } from "@/components/JsonLd";
+import { deliveryPricingFaqs } from "@/lib/checkout-delivery";
 import { faqs, site } from "@/lib/site";
-import { breadcrumbSchema, faqSchema } from "@/lib/structured-data";
+import { breadcrumbSchema, faqSchemaFrom } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: "FAQ — Same-Day NYC Flower Delivery",
   description:
-    "Answers about Petalswift same-day flower delivery in New York City and Los Angeles, freshness, notes, and corporate orders.",
+    "Petalswift FAQ: free delivery at $100+, $15 under $100, Express until 6:30pm, no service fees, pre-delivery photos, and same-day NYC hand delivery.",
   alternates: { canonical: "/faq" },
 };
 
 export default function FaqPage() {
+  const combined = [...deliveryPricingFaqs, ...faqs];
+
   return (
     <div className="pt-8 md:pt-10">
       <JsonLd
@@ -21,7 +24,7 @@ export default function FaqPage() {
             { name: "Home", path: "/" },
             { name: "FAQ", path: "/faq" },
           ]),
-          faqSchema(),
+          faqSchemaFrom(combined),
         ]}
       />
 
@@ -50,12 +53,31 @@ export default function FaqPage() {
         </p>
       </section>
 
+      <section className="site-shell max-w-3xl space-y-8 pb-12">
+        <h2 className="font-display text-3xl tracking-[-0.03em] text-ink">
+          Delivery &amp; pricing
+        </h2>
+        {deliveryPricingFaqs.map((faq) => (
+          <article key={faq.question} className="border-b border-line pb-8">
+            <h3 className="font-display text-2xl tracking-[-0.025em] text-ink md:text-3xl">
+              {faq.question}
+            </h3>
+            <p className="mt-4 text-base leading-relaxed text-ink-soft">
+              {faq.answer}
+            </p>
+          </article>
+        ))}
+      </section>
+
       <section className="site-shell max-w-3xl space-y-8 pb-28">
+        <h2 className="font-display text-3xl tracking-[-0.03em] text-ink">
+          More questions
+        </h2>
         {faqs.map((faq) => (
           <article key={faq.question} className="border-b border-line pb-8">
-            <h2 className="font-display text-2xl tracking-[-0.025em] text-ink md:text-3xl">
+            <h3 className="font-display text-2xl tracking-[-0.025em] text-ink md:text-3xl">
               {faq.question}
-            </h2>
+            </h3>
             <p className="mt-4 text-base leading-relaxed text-ink-soft">
               {faq.answer}
             </p>

@@ -3,24 +3,24 @@ import { site } from "@/lib/site";
 
 const items = [
   {
-    title: "Freshness guarantee",
-    body: "Damaged or below standard? Photo within 24 hours → remake or resolution.",
-    href: "/policies#freshness",
+    title: "Pre-delivery photo",
+    body: site.preDeliveryPhoto,
+    href: "/nyc-edge#pre-delivery-photo",
   },
   {
-    title: "Delivery fees upfront",
-    body: `From $${site.deliveryFeeFrom} by borough—shown before you pay.`,
-    href: "/delivery",
+    title: "All-in pricing",
+    body: "Zero relay fees. Bouquet + flat borough fee before pay. No holiday surges.",
+    href: "/nyc-edge#all-in-pricing",
   },
   {
-    title: "Email & SMS updates",
-    body: "Confirmation, out-for-delivery, and handoff messages.",
-    href: "/updates",
+    title: "After-Work Rush",
+    body: `Order by ${site.rushCutoff} for 2-hour rush when evening partners have capacity.`,
+    href: "/nyc-edge#after-work-rush",
   },
   {
-    title: "Secure checkout",
-    body: site.paymentMethods.join(" · "),
-    href: "/order",
+    title: "Human SMS support",
+    body: `Text ${site.phoneDisplay} · 3-hour Freshness Promise remake.`,
+    href: "/nyc-edge#human-support",
   },
 ];
 

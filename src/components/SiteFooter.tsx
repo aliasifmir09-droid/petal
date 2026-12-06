@@ -51,6 +51,11 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/nyc-edge" className="hover:text-porcelain">
+                NYC edge (why we win)
+              </Link>
+            </li>
+            <li>
               <Link href="/nyc" className="hover:text-porcelain">
                 NYC delivery guide
               </Link>

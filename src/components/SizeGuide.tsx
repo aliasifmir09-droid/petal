@@ -23,9 +23,9 @@ export function SizeGuide({ compact = false }: { compact?: boolean }) {
         </h2>
         {!compact ? (
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-soft">
-            Price reflects stem count, vessel complexity, and presence in the
-            room—not markup theater. Choose the tier that fits the space and the
-            moment.
+            All-in floors include Queens delivery—zero relay or “service” fees.
+            Other boroughs show a flat fee before you pay. No holiday surge on
+            the arrangement price.
           </p>
         ) : null}
         <div
@@ -40,7 +40,10 @@ export function SizeGuide({ compact = false }: { compact?: boolean }) {
                 {tier.name}
               </h3>
               <p className="mt-2 text-sm text-leaf">
-                ${tier.priceFrom}–${tier.priceTo}
+                All-in from ${tier.allInFrom}
+              </p>
+              <p className="text-xs text-ink-soft">
+                Bouquet ${tier.priceFrom}–${tier.priceTo} + delivery in floor
               </p>
               <p className="mt-3 text-xs uppercase tracking-[0.14em] text-ink-soft/70">
                 {tier.stemGuide}

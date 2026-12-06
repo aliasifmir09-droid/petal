@@ -1,20 +1,6 @@
 import Link from "next/link";
+import { nycEdge } from "@/lib/nyc-edge";
 import { boroughs, site } from "@/lib/site";
-
-const points = [
-  {
-    title: "Same-day, five boroughs",
-    body: `Order by ${site.orderCutoff} for delivery across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island.`,
-  },
-  {
-    title: "Fresh this morning",
-    body: "We arrange to order—no tired overnight inventory staged for tomorrow’s photo.",
-  },
-  {
-    title: "Quiet, reliable handoff",
-    body: "Clear tracking, careful packaging, and delivery instructions for doormen, lobbies, and offices.",
-  },
-];
 
 export function NycPromise() {
   return (
@@ -29,24 +15,23 @@ export function NycPromise() {
             Built for New York City
           </p>
           <h2 className="font-display mt-5 text-4xl leading-[1.02] tracking-[-0.035em] md:text-6xl">
-            Trust, earned in hours—not ads.
+            Not another wire-service gatherer.
           </h2>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-porcelain/72 md:text-lg">
-            New York City and Los Angeles customers judge florists on
-            punctuality, freshness, and presence. Petalswift is designed around
-            those three—across New York City and across
-            Los Angeles.
+            Pre-delivery photos, all-in prices, After-Work Rush until{" "}
+            {site.rushCutoff}, doorman handoffs in water, and humans on SMS—not
+            chatbots.
           </p>
         </div>
 
-        <div className="mt-16 grid gap-12 md:grid-cols-3">
-          {points.map((point) => (
-            <div key={point.title}>
-              <h3 className="font-display text-2xl tracking-[-0.025em] md:text-3xl">
-                {point.title}
+        <div className="mt-16 grid gap-10 md:grid-cols-3 lg:grid-cols-5">
+          {nycEdge.pillars.map((pillar) => (
+            <div key={pillar.slug}>
+              <h3 className="font-display text-xl tracking-[-0.025em] md:text-2xl">
+                {pillar.title}
               </h3>
-              <p className="mt-4 text-sm leading-relaxed text-porcelain/70 md:text-base">
-                {point.body}
+              <p className="mt-3 text-sm leading-relaxed text-porcelain/70">
+                {pillar.buyerSees}
               </p>
             </div>
           ))}
@@ -64,12 +49,18 @@ export function NycPromise() {
           ))}
         </div>
 
-        <div className="mt-10">
+        <div className="mt-10 flex flex-wrap gap-3">
           <Link
-            href="/delivery"
+            href="/nyc-edge"
             className="inline-flex bg-porcelain px-7 py-3.5 text-sm text-leaf transition-colors hover:bg-white"
           >
-            See delivery windows
+            See the NYC edge
+          </Link>
+          <Link
+            href="/delivery"
+            className="inline-flex border border-porcelain/40 px-7 py-3.5 text-sm text-porcelain transition-colors hover:border-porcelain"
+          >
+            Fees &amp; windows
           </Link>
         </div>
       </div>

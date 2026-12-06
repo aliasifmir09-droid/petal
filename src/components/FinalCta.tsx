@@ -18,13 +18,13 @@ export function FinalCta() {
             Taking orders from {site.ordersStartDate}.
           </p>
           <p className="relative mt-6 max-w-xl text-base leading-relaxed text-ink-soft md:text-lg">
-            Holiday gifts and same-day NYC flower delivery open{" "}
-            {site.ordersStartDate}. Shop Christmas, place an order online, or
-            call the atelier.
+            Same-day NYC and Los Angeles flower delivery opens{" "}
+            {site.ordersStartDate}. Shop Mother&apos;s Day early, browse
+            arrangements now, or call the atelier when orders go live.
           </p>
           <div className="relative mt-11 flex flex-wrap gap-4">
-            <Link href="/christmas" className="btn-spark">
-              Shop Christmas
+            <Link href="/mothers-day" className="btn-spark">
+              Mother&apos;s Day flowers
             </Link>
             <Link href="/order" className="btn-brand">
               How to order

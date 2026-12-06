@@ -70,7 +70,7 @@ export const marketLandings: MarketLanding[] = [
     details: [
       `Phone ${site.phoneDisplay}. Email ${site.email}.`,
       "Add doorman, buzzer, or lobby notes so the first handoff sticks.",
-      "Shop arrangements online or start an order by phone from December 10, 2026.",
+      "Shop arrangements online or start an order by phone from May 1, 2027.",
     ],
   },
   {

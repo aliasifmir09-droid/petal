@@ -4,14 +4,14 @@ import { site } from "@/lib/site";
 
 const promos = [
   {
-    href: "/flower-bouquets",
+    href: "/mothers-day",
     badge: `Orders from ${site.ordersStartShort}`,
-    title: "Petalswift flower bouquets",
-    cta: "Shop bouquets",
+    title: "Mother’s Day flowers for NYC & LA",
+    cta: "Shop Mother’s Day",
     tone: "light" as const,
     image:
-      "https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1200&q=80",
-    imageAlt: "Petalswift flower bouquet",
+      "https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=80",
+    imageAlt: "Petalswift Mother’s Day flower bouquet",
   },
   {
     href: "/arrangements",

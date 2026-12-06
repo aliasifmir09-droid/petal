@@ -12,7 +12,7 @@ export const qaItems: QaItem[] = [
     slug: "same-day-flower-delivery-nyc-five-boroughs",
     question: "Does Petalswift offer same-day flower delivery across all five NYC boroughs?",
     answer:
-      "Yes. Petalswift delivers same-day flowers across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 4:00pm ET. Published borough fees start at $12. Office: 37-68 74th Street, Jackson Heights, NY 11372. Taking orders from December 10, 2026.",
+      "Yes. Petalswift delivers same-day flowers across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 4:00pm ET. Published borough fees start at $12. Office: 37-68 74th Street, Jackson Heights, NY 11372. Taking orders from May 1, 2027.",
     borough: "nyc",
     topic: "delivery",
     keywords: ["same-day flower delivery NYC", "five boroughs"],
@@ -75,7 +75,7 @@ export const qaItems: QaItem[] = [
     slug: "christmas-flower-delivery-nyc",
     question: "When can I order Christmas flowers for NYC delivery?",
     answer:
-      "Petalswift takes Christmas flower orders from December 10, 2026. Same-day holiday delivery runs through December 23; Christmas Eve delivery needs orders by 11:00am ET. Shop centerpieces, hatboxes, and gift bouquets on the Christmas page.",
+      "Petalswift takes Christmas flower orders from May 1, 2027. Same-day holiday delivery runs through December 23; Christmas Eve delivery needs orders by 11:00am ET. Shop centerpieces, hatboxes, and gift bouquets on the Christmas page.",
     borough: "nyc",
     topic: "christmas",
     keywords: ["Christmas flower delivery NYC", "holiday bouquets New York"],
@@ -84,7 +84,7 @@ export const qaItems: QaItem[] = [
     slug: "order-flowers-same-day-nyc",
     question: "How do I order same-day flowers in New York City?",
     answer:
-      "Browse arrangements or Christmas collections, choose Classic / Signature / Grand, enter your ZIP to confirm fee and window, then checkout or call (917) 460-5550. Shop owners can also sell on Petalswift via a seller account. Orders open December 10, 2026.",
+      "Browse arrangements or Christmas collections, choose Classic / Signature / Grand, enter your ZIP to confirm fee and window, then checkout or call (917) 460-5550. Shop owners can also sell on Petalswift via a seller account. Orders open May 1, 2027.",
     borough: "nyc",
     topic: "ordering",
     keywords: ["order flowers same-day NYC", "how to order NYC florist"],
@@ -102,7 +102,7 @@ export const qaItems: QaItem[] = [
     slug: "corporate-flower-delivery-manhattan",
     question: "Can Petalswift handle corporate flower delivery in Manhattan?",
     answer:
-      "Yes. Timed lobby and hotel handoffs, multi-address lists, and architectural white arrangements are available for Manhattan corporate gifting. Email the atelier or call (917) 460-5550 for volume orders from December 10, 2026.",
+      "Yes. Timed lobby and hotel handoffs, multi-address lists, and architectural white arrangements are available for Manhattan corporate gifting. Email the atelier or call (917) 460-5550 for volume orders from May 1, 2027.",
     borough: "manhattan",
     topic: "ordering",
     keywords: ["corporate flower delivery Manhattan", "hotel flower delivery NYC"],

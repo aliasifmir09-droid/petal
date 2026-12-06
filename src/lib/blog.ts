@@ -32,7 +32,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "What “same-day” means here",
-        body: "Enter a NYC ZIP before you pay to see the borough fee and window. Same-day is available when you order by 4:00pm ET. Christmas Eve uses an 11:00am ET cutoff. Taking orders from December 10, 2026 for holiday volume.",
+        body: "Enter a NYC ZIP before you pay to see the borough fee and window. Same-day is available when you order by 4:00pm ET. Christmas Eve uses an 11:00am ET cutoff. Taking orders from May 1, 2027 for holiday volume.",
       },
       {
         heading: "How to order fast",
@@ -59,7 +59,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Cutoff and fees",
-        body: "Order by 4:00pm ET for same-day Manhattan delivery. Borough fees show after ZIP entry. Corporate and hotel lists can email the atelier for multi-address sends starting December 10, 2026.",
+        body: "Order by 4:00pm ET for same-day Manhattan delivery. Borough fees show after ZIP entry. Corporate and hotel lists can email the atelier for multi-address sends starting May 1, 2027.",
       },
       {
         heading: "What to send",
@@ -90,7 +90,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Order path",
-        body: "Open the Brooklyn borough page for neighborhoods and landmarks, then shop arrangements or call (917) 460-5550. Holiday orders open December 10, 2026.",
+        body: "Open the Brooklyn borough page for neighborhoods and landmarks, then shop arrangements or call (917) 460-5550. Holiday orders open May 1, 2027.",
       },
     ],
   },
@@ -117,7 +117,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Order locally or citywide",
-        body: "Use the Queens borough guide for neighborhoods, or shop the full marketplace for Christmas and everyday sends. Taking orders from December 10, 2026.",
+        body: "Use the Queens borough guide for neighborhoods, or shop the full marketplace for Christmas and everyday sends. Taking orders from May 1, 2027.",
       },
     ],
   },
@@ -144,7 +144,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Start an order",
-        body: "Visit the Bronx delivery page, shop arrangements, or call (917) 460-5550. Christmas ordering opens December 10, 2026.",
+        body: "Visit the Bronx delivery page, shop arrangements, or call (917) 460-5550. Christmas ordering opens May 1, 2027.",
       },
     ],
   },
@@ -171,7 +171,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Order now for the holidays",
-        body: "Taking orders from December 10, 2026. Shop Christmas flowers or call (917) 460-5550 for timed Staten Island deliveries.",
+        body: "Taking orders from May 1, 2027. Shop Christmas flowers or call (917) 460-5550 for timed Staten Island deliveries.",
       },
     ],
   },
@@ -179,7 +179,7 @@ export const blogPosts: BlogPost[] = [
     slug: "christmas-flower-delivery-nyc-2026",
     title: "Christmas Flower Delivery NYC 2026: Dates & Cutoffs",
     description:
-      "Christmas flower delivery in NYC for 2026—orders from December 10, same-day through Dec 23, Eve cutoff 11:00am ET, five-borough coverage.",
+      "Christmas flower delivery in NYC—orders from May 1, 2027; holiday same-day windows and Eve cutoff 11:00am ET, five-borough coverage.",
     publishedAt: "2026-11-26",
     updatedAt: "2026-11-26",
     borough: "nyc",
@@ -190,7 +190,7 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         heading: "Key 2026 dates",
-        body: "Petalswift takes Christmas flower orders from December 10, 2026. Same-day holiday delivery runs through December 23. Christmas Eve delivery requires ordering by 11:00am ET.",
+        body: "Petalswift takes Christmas flower orders from May 1, 2027. Same-day holiday delivery runs through December 23. Christmas Eve delivery requires ordering by 11:00am ET.",
       },
       {
         heading: "What to send",
@@ -225,7 +225,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Step 3 — Checkout or call",
-        body: "Complete checkout with email/SMS updates, or call (917) 460-5550. Orders open December 10, 2026. Florists who want to sell can apply at /sell/apply.",
+        body: "Complete checkout with email/SMS updates, or call (917) 460-5550. Orders open May 1, 2027. Florists who want to sell can apply at /sell/apply.",
       },
     ],
   },

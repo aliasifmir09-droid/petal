@@ -63,7 +63,8 @@ export type SellerAccount = {
 };
 
 export const SELLER_STORAGE_KEY = "petalswift-seller-account-v1";
-export const PLATFORM_COMMISSION_PERCENT = 15;
+/** Platform keeps ~20–25%; marketing copy: florists keep 75%–80%. */
+export const PLATFORM_COMMISSION_PERCENT = 20;
 
 /** Launch partner shops already selling on the marketplace. */
 export const partnerShops: SellerShop[] = [

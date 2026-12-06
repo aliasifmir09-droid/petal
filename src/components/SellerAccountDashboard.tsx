@@ -264,7 +264,8 @@ export function SellerAccountDashboard() {
         <p className="mt-3 max-w-2xl text-sm text-ink-soft">
           Before any courier leaves: upload the finished bouquet photo so buyers
           get an SMS of the real arrangement. This is how we beat wire-service
-          bait-and-switch. After-Work Rush capacity closes at {site.rushCutoff}.
+          bait-and-switch. Express / Evening Rush capacity closes at{" "}
+          {site.rushCutoff}.
         </p>
         <ol className="mt-6 list-decimal space-y-2 pl-5 text-sm text-ink">
           {sellerDispatchChecklist.map((item) => (

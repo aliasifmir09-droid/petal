@@ -257,7 +257,7 @@ export const opsChecklist = [
     due: "Dec 2026",
   },
   {
-    item: "Official ops line locked sitewide (May 1, 2027 · 4:00pm ET / 4:00pm PT) — see /readiness",
+    item: "Official ops line locked sitewide (May 1, 2027 · 2:00pm local / Express 6:30pm) — see /readiness",
     owner: "Web",
     due: "Dec 2026",
   },

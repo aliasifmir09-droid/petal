@@ -9,7 +9,7 @@ export const metadata: Metadata = {
     absolute: "Market Readiness | Petalswift NYC First Strategy",
   },
   description:
-    "Honest Petalswift market readiness: NYC first, real LA partner required, nationwide later. Official line: orders May 1, 2027; 4:00pm ET / 4:00pm PT cutoffs.",
+    "Honest Petalswift market readiness: NYC first, real LA partner required, nationwide later. Official line: orders May 1, 2027; 2:00pm local standard / 6:30pm Express.",
   alternates: { canonical: "/readiness" },
   robots: { index: true, follow: true },
 };

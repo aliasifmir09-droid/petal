@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     absolute: "Same-Day Flower Delivery NYC | All Five Boroughs | Petalswift",
   },
   description:
-    "Same-day Petalswift flower delivery across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 4:00pm ET. Hospitals, campuses, fees from $12.",
+    "Same-day Petalswift flower delivery across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 2:00pm local. $15 under $100 · FREE at $100+.",
   alternates: { canonical: "/nyc" },
   keywords: [
     "same day flower delivery NYC",
@@ -55,8 +55,9 @@ export default function NycIndexPage() {
           Same-day flower delivery across New York City.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          {site.officialLine} {site.marketStatus.nyc} Fees start at $
-          {site.deliveryFeeFrom} and show before you pay.
+          {site.officialLine} {site.marketStatus.nyc} Delivery is $
+          {site.deliveryFeeFrom} under ${site.freeDeliveryThreshold}, FREE at $
+          {site.freeDeliveryThreshold}+, with Express +$20 until {site.rushCutoff}.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link

@@ -16,9 +16,9 @@ export const site = {
   tagline: "Flowers for New York City and Los Angeles.",
   /** Meta description target: 120–160 characters (audit). */
   description:
-    "Same-day flower delivery in New York City and Los Angeles from May 1, 2027. NYC by 4:00pm ET; LA by 4:00pm PT. Fees shown before you pay.",
+    "Same-day flower delivery in New York City and Los Angeles from May 1, 2027. Free delivery $100+. Under $100: $15. Order by 2:00pm local.",
   shortDescription:
-    "Same-day flower delivery in New York City and Los Angeles. Orders open May 1, 2027.",
+    "Same-day flower delivery NYC & LA. Free delivery on $100+. Orders open May 1, 2027.",
   address: {
     /** Keep ASCII hyphen for NAP consistency (GBP, citations, schema). */
     streetAddress: "37-68 74th Street",
@@ -43,10 +43,11 @@ export const site = {
     googleBusiness:
       "https://www.google.com/maps/search/?api=1&query=Petalswift+37-68+74th+Street+Jackson+Heights+NY+11372",
   },
-  orderCutoff: "4:00pm ET",
-  /** After-Work Rush (2-hour delivery) — partner capacity required. */
-  rushCutoff: "6:30pm ET",
-  rushWindow: "2-hour After-Work Rush",
+  /** Standard same-day: order by 2:00pm local for hand delivery by 7:00pm. */
+  orderCutoff: "2:00pm local",
+  /** Express / After-Hours Rush — partner capacity required. */
+  rushCutoff: "6:30pm local",
+  rushWindow: "2-Hour Express / After-Hours Rush",
   christmasEveCutoff: "11:00am ET",
   /** ISO date for schema Offer.availabilityStarts */
   ordersStartIso: "2027-05-01",
@@ -56,13 +57,13 @@ export const site = {
   mothersDayShort: "9 May",
   holidaySeason: "May 1 – May 9, 2027",
   holidayNote:
-    "Taking orders from May 1, 2027. Standard same-day NYC by 4:00pm ET; After-Work Rush until 6:30pm ET. Mother’s Day 2027 is May 9. Los Angeles same-day by 4:00pm PT.",
+    "Taking orders from May 1, 2027. Standard same-day by 2:00pm local (deliver by 7:00pm); Express / Evening Rush until 6:30pm local. Mother’s Day 2027 is May 9.",
   /**
    * Single official ops sentence — use everywhere (banner, ads, GBP, email).
    * Do not invent alternate launch dates or cutoffs on individual pages.
    */
   officialLine:
-    "Orders open May 1, 2027. Standard same-day NYC by 4:00pm ET; After-Work Rush until 6:30pm ET. Same-day LA by 4:00pm PT.",
+    "Orders open May 1, 2027. Standard same-day by 2:00pm local (hand delivery by 7:00pm). Express / Evening Rush until 6:30pm local. Free delivery on orders $100+.",
   /** Honest market status for trust + SEO (no overclaim). */
   marketStatus: {
     nyc: "Primary market — five-borough same-day from the Queens office once orders open.",
@@ -81,11 +82,12 @@ export const site = {
   smsSupportNote:
     "Text or call (917) 460-5550 from your order confirmation—a human answers during delivery hours. No chatbot walls for delivery issues.",
   noServiceFees:
-    "Zero relay or vague “service” fees. You always see bouquet price + flat borough delivery before pay. Queens guide floors fold in the $12 fee. No holiday surge markups on arrangement prices. Tax shown before pay.",
+    "Zero relay or vague “service” fees. Under $100: flat $15 same-day hand delivery. $100+: FREE same-day. Express / Evening Rush +$20 (total $35 under $100). Tax shown before pay. No holiday surge markups.",
   preDeliveryPhoto:
     "Partner florists upload a photo of your finished bouquet before dispatch; we SMS it to you on the way.",
   paymentMethods: ["Visa", "Mastercard", "Amex", "Apple Pay", "Google Pay"] as const,
-  deliveryFeeFrom: 12,
+  deliveryFeeFrom: 15,
+  freeDeliveryThreshold: 100,
   /** Studio / phone order hours (ET) — keep in sync with schema openingHours. */
   openingHours: {
     days: "Monday–Sunday",
@@ -93,7 +95,7 @@ export const site = {
     closes: "9:00pm",
     opens24: "08:00",
     closes24: "21:00",
-    note: "Standard same-day NYC 4:00pm ET; After-Work Rush 6:30pm ET; LA 4:00pm PT. Christmas Eve composition 11:00am local market time.",
+    note: "Standard same-day by 2:00pm local (deliver by 7:00pm); Express / Evening Rush until 6:30pm local. Christmas Eve composition 11:00am local market time.",
   },
 } as const;
 
@@ -246,7 +248,7 @@ export const faqs = [
   {
     question: "Do you offer same-day flower delivery in NYC?",
     answer:
-      "Yes. Standard same-day by 4:00pm ET across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. After-Work Rush: order by 6:30pm ET for 2-hour delivery where late-open partners have capacity.",
+      "Yes across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 2:00 PM local time for standard hand delivery by 7:00 PM. Missed the cutoff? Choose Express / Evening Rush up to 6:30 PM local time.",
   },
   {
     question: "Does Petalswift send a photo before delivery?",
@@ -256,12 +258,12 @@ export const faqs = [
   {
     question: "Are there service or relay fees?",
     answer:
-      "No. Petalswift does not charge wire-style service or relay fees. Classic, Signature, and Grand all-in floors include NYC delivery (Queens baseline); other borough flat fees show before you pay. Arrangement prices do not get quiet holiday surges.",
+      "Never. Unlike traditional flower networks that add $15–$30 in hidden handling or relay charges, the price you see on Petalswift is all-in (plus standard local sales tax).",
   },
   {
     question: "When does Petalswift start taking flower orders?",
     answer:
-      "Orders open May 1, 2027. Standard same-day NYC by 4:00pm ET; After-Work Rush until 6:30pm ET. Same-day LA by 4:00pm PT. Mother’s Day 2027 is May 9. Call or text (917) 460-5550—a human answers during delivery hours.",
+      "Orders open May 1, 2027. Standard same-day by 2:00pm local (hand delivery by 7:00pm). Express / Evening Rush until 6:30pm local. Free delivery on orders $100+. Mother’s Day 2027 is May 9. Call or text (917) 460-5550.",
   },
   {
     question: "Does Petalswift ship same-day Los Angeles flowers from New York?",
@@ -286,7 +288,7 @@ export const faqs = [
   {
     question: "What are Christmas Eve flower delivery cutoffs?",
     answer:
-      "For Christmas Eve delivery in NYC, order by 11:00am ET. For same-day delivery on other December dates, order by 4:00pm ET. Next-day and scheduled holiday deliveries can be booked earlier.",
+      "For Christmas Eve delivery in NYC, order by 11:00am ET. For same-day delivery on other December dates, order by 2:00pm local (or Express / Evening Rush until 6:30pm local). Next-day and scheduled holiday deliveries can be booked earlier.",
   },
   {
     question: "How fresh are the flowers?",
@@ -319,7 +321,7 @@ export const christmasFaqs = [
   {
     question: "Does Petalswift deliver Christmas flowers same-day in NYC?",
     answer:
-      "Yes. Same-day Christmas flower delivery is available across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 4:00pm ET (11:00am ET on Christmas Eve).",
+      "Yes. Same-day Christmas flower delivery is available across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 2:00pm local (11:00am ET on Christmas Eve). Express / Evening Rush available until 6:30pm local where partners have capacity.",
   },
   {
     question: "What Christmas arrangements can I order?",
@@ -337,12 +339,12 @@ export const mothersDayFaqs = [
   {
     question: "When can I order Mother’s Day flowers from Petalswift?",
     answer:
-      "Petalswift opens orders on May 1, 2027. Mother’s Day 2027 is Sunday, May 9. Same-day delivery in New York City needs orders by 4:00pm ET; Los Angeles by 4:00pm PT.",
+      "Petalswift opens orders on May 1, 2027. Mother’s Day 2027 is Sunday, May 9. Standard same-day by 2:00pm local; Express / Evening Rush until 6:30pm local. Free hand delivery on orders $100+.",
   },
   {
     question: "Does Petalswift deliver Mother’s Day flowers same-day in NYC?",
     answer:
-      "Yes. Same-day Mother’s Day flower delivery is available across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 4:00pm ET. Borough fees start at $12 and show before you pay.",
+      "Yes. Same-day Mother’s Day flower delivery is available across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 2:00pm local for delivery by 7:00pm. Under $100: $15 delivery. $100+: FREE. Express upgrade +$20 until 6:30pm local.",
   },
   {
     question: "What Mother’s Day arrangements can I order?",

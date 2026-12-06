@@ -49,12 +49,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "same-day-flower-delivery-nyc",
     title: "Same-Day Flower Delivery NYC",
     description:
-      "Same-day flower delivery across all five NYC boroughs. Order by 4:00pm ET. Fees from $12, shown before you pay.",
+      "Same-day flower delivery across all five NYC boroughs. Order by 2:00pm local. $15 under $100 · FREE at $100+ · Express +$20.",
     h1: "Same-day flower delivery across New York City.",
-    kicker: "Five boroughs · order by 4:00pm ET",
+    kicker: "Five boroughs · order by 2:00pm local",
     lead: `Petalswift composes bouquets to order at ${site.address.streetAddress}, ${site.address.addressLocality}, and delivers them the same day across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by ${site.orderCutoff}.`,
     details: [
-      "Queens from $12 (4:00–8:00pm ET), Brooklyn $16, Manhattan and the Bronx $18, Staten Island $24.",
+      "Delivery: $15 under $100, FREE same-day hand delivery at $100+, Express / Evening Rush +$20 until 6:30pm local.",
       "Classic, Signature, and Grand sizes, plus hatboxes and lily-free gifts.",
       `Taking orders from ${site.ordersStartDate}. Christmas Eve cutoff is ${site.christmasEveCutoff}.`,
     ],
@@ -80,7 +80,7 @@ export const marketLandings: MarketLanding[] = [
       "Order from an online New York City florist. Petalswift delivers same-day across five boroughs. Fees are shown before checkout.",
     h1: "An online florist for New York City.",
     kicker: "Order online · composed in Queens",
-    lead: "Choose a bouquet, a size, and a ZIP. Petalswift routes it across New York City with the borough fee and window printed before you pay.",
+    lead: "Choose a bouquet, a size, and a ZIP. Petalswift routes it across New York City with delivery options ($15 / free $100+ / Express) and the window printed before you pay.",
     details: [
       "Filter the catalog by occasion, style, color, and bloom.",
       "Hatboxes, hand-tied bouquets, and vase arrangements are listed with prices.",
@@ -96,7 +96,7 @@ export const marketLandings: MarketLanding[] = [
     kicker: "Local atelier · citywide delivery",
     lead: "If you are in New York City and searching for flowers nearby, Petalswift delivers. The office is not a walk-in cooler.",
     details: [
-      "Same-day in the neighborhood list below when ordered by 4:00pm ET.",
+      `Same-day in the neighborhood list below when ordered by ${site.orderCutoff}.`,
       "Enter a ZIP on the homepage to confirm we cover it.",
       "Neighborhood guides name the handoff details that matter on that block.",
     ],
@@ -112,18 +112,18 @@ export const marketLandings: MarketLanding[] = [
     details: [
       "Soft garden roses, architectural whites, and holiday color are in the catalog.",
       "A note card can go with every bouquet.",
-      "Same-day luxury delivery still follows the 4:00pm ET cutoff.",
+      `Same-day luxury delivery follows the ${site.orderCutoff} cutoff (Express until ${site.rushCutoff}).`,
     ],
   },
   {
     slug: "florist-queens-ny",
     title: "Florist in Queens, NY",
     description:
-      "Queens flower delivery from $12, window 4:00–8:00pm ET. Order by 4:00pm ET.",
+      "Queens flower delivery: $15 under $100 · FREE at $100+. Order by 2:00pm local for hand delivery by 7:00pm.",
     h1: "Flower delivery in Queens.",
-    kicker: "Queens · from $12",
+    kicker: "Queens · office in Jackson Heights",
     boroughSlug: "queens",
-    lead: "Queens deliveries are $12, with a same-day window of 4:00–8:00pm ET. Office: 37-68 74th Street, Jackson Heights, NY 11372.",
+    lead: "Queens same-day hand delivery uses citywide pricing ($15 under $100 / FREE at $100+), with a typical window of 4:00–8:00pm ET. Office: 37-68 74th Street, Jackson Heights, NY 11372.",
     details: [
       "Astoria, Long Island City, Forest Hills, and Flushing each have a delivery guide.",
       "Walk-ups need a floor and buzzer. Towers need the package room or desk name.",

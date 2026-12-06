@@ -108,8 +108,8 @@ export default function NycEdgePage() {
             All-in tier floors (NYC)
           </h2>
           <p className="mt-4 max-w-2xl text-sm text-ink-soft md:text-base">
-            {site.noServiceFees} Examples below use the tier guide price plus Queens
-            $12 delivery—individual bouquets may list lower or higher.
+            {site.noServiceFees} Tier floors below are arrangement guide prices;
+            delivery is calculated at checkout ($15 / FREE $100+ / Express +$20).
           </p>
           <div className="mt-8 grid gap-4 md:grid-cols-3">
             {sizeTiers.map((tier) => (
@@ -117,20 +117,18 @@ export default function NycEdgePage() {
                 <h3 className="font-display text-2xl text-ink">{tier.name}</h3>
                 <p className="mt-2 text-sm text-ink-soft">{tier.stemGuide}</p>
                 <p className="mt-4 text-2xl font-semibold text-ink">
-                  From ${tier.allInFrom}
+                  From ${tier.priceFrom}
                 </p>
                 <p className="mt-1 text-xs text-ink-soft">
-                  Guide ${tier.priceFrom}+$12 Queens delivery · other boroughs add
-                  their flat fee before pay
+                  Arrangement guide · delivery $15 under $100 or FREE at $100+
                 </p>
               </article>
             ))}
           </div>
           <p className="mt-6 text-sm text-ink-soft">
-            After-Work Rush: order by {site.rushCutoff} for {site.rushWindow} where
-            partners have evening capacity.{" "}
-            <Link href="/policies#rush" className="font-semibold text-leaf hover:underline">
-              Rush policy
+            {site.rushWindow}: order by {site.rushCutoff} for same-night delivery.{" "}
+            <Link href="/delivery" className="font-semibold text-leaf hover:underline">
+              Delivery &amp; pricing
             </Link>
             .
           </p>

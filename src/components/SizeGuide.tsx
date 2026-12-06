@@ -23,9 +23,9 @@ export function SizeGuide({ compact = false }: { compact?: boolean }) {
         </h2>
         {!compact ? (
           <p className="mt-4 max-w-2xl text-base leading-relaxed text-ink-soft">
-            All-in floors include Queens delivery—zero relay or “service” fees.
-            Other boroughs show a flat fee before you pay. No holiday surge on
-            the arrangement price.
+            Arrangement prices shown before delivery. Citywide: $15 under $100,
+            FREE at $100+, Express +$20. Zero relay or “service” fees. No holiday
+            surge on the arrangement price.
           </p>
         ) : null}
         <div

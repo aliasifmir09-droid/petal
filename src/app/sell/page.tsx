@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
+import { floristPayoutRules } from "@/lib/checkout-delivery";
 import {
   FOUNDING_FREE_ORDER_CREDITS,
   FOUNDING_PARTNER_SLOTS,
@@ -107,10 +108,12 @@ export default function SellLandingPage() {
             <ul className="mt-6 space-y-3 text-sm leading-relaxed text-ink-soft md:text-base">
               <li>Your shop name on every product (“Sold by …”)</li>
               <li>Same-day and scheduled fulfillment windows you control</li>
-              <li>Published borough delivery fees customers see before checkout</li>
               <li>
-                Transparent {PLATFORM_COMMISSION_PERCENT}% marketplace fee—no
-                surprise listing charges to start
+                Clear customer delivery pricing ($15 / free $100+ / Express +$20)
+              </li>
+              <li>
+                Transparent marketplace fee (you keep 75%–80%)—no monthly or
+                listing charges
               </li>
               <li>
                 Founding partners: {FOUNDING_FREE_ORDER_CREDITS} orders at 0% +
@@ -140,6 +143,24 @@ export default function SellLandingPage() {
             </ul>
           </div>
         </div>
+      </section>
+
+      <section className="site-shell border-t border-line py-16">
+        <h2 className="font-display max-w-3xl text-3xl text-ink md:text-4xl">
+          {floristPayoutRules.title}
+        </h2>
+        <ul className="mt-6 max-w-3xl space-y-3 text-sm leading-relaxed text-ink-soft md:text-base">
+          {floristPayoutRules.points.map((point) => (
+            <li key={point} className="border-t border-line pt-3">
+              {point}
+            </li>
+          ))}
+        </ul>
+        <p className="mt-4 text-sm text-ink-soft">
+          Standard platform fee after founding credits: {PLATFORM_COMMISSION_PERCENT}
+          %. Delivery fees never reduce your arrangement payout on $100+ free-delivery
+          orders—Petalswift subsidizes courier cost from the platform fee.
+        </p>
       </section>
 
       <section className="site-shell py-16 md:py-20">

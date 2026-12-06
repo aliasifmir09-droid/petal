@@ -50,7 +50,8 @@ export function MarketSeoCopy() {
               <Link href="/delivery" className="font-semibold text-leaf hover:underline">
                 NYC delivery fees &amp; windows
               </Link>{" "}
-              — from ${site.deliveryFeeFrom}, order by {site.orderCutoff}.
+              — ${site.deliveryFeeFrom} under ${site.freeDeliveryThreshold} · FREE
+              at ${site.freeDeliveryThreshold}+ · order by {site.orderCutoff}.
             </li>
             <li>
               <Link href="/los-angeles" className="font-semibold text-leaf hover:underline">

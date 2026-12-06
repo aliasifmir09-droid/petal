@@ -130,12 +130,12 @@ export const nycHospitals: LocalPlace[] = [
   {
     name: "NewYork-Presbyterian Brooklyn Methodist",
     area: "Park Slope",
-    note: "Brooklyn same-day when ordered by 4:00pm ET.",
+    note: "Brooklyn same-day when ordered by 2:00pm local (Express until 6:30pm).",
   },
   {
     name: "Mount Sinai Queens",
     area: "Astoria",
-    note: "Queens fee from $12; add floor and desk notes.",
+    note: "Queens: $15 under $100 / FREE at $100+; add floor and desk notes.",
   },
 ];
 

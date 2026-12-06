@@ -1,67 +1,134 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CityEntityGuide } from "@/components/CityEntityGuide";
 import { JsonLd } from "@/components/JsonLd";
-import { laAreas, laNeighborhoodsInArea, laNeighborhoodPath, losAngeles } from "@/lib/los-angeles";
+import { LocalNap } from "@/components/LocalNap";
+import {
+  laCampuses,
+  laFaqs,
+  laHospitals,
+  laNeighborhoodsHighlight,
+} from "@/lib/local-entities";
+import {
+  laAreas,
+  laNeighborhoodsInArea,
+  laNeighborhoodPath,
+  losAngeles,
+} from "@/lib/los-angeles";
 import { site } from "@/lib/site";
-import { breadcrumbSchema } from "@/lib/structured-data";
+import {
+  breadcrumbSchema,
+  faqSchemaFrom,
+  flowerDeliveryServiceSchema,
+} from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Flower Delivery in Los Angeles",
+  title: {
+    absolute: "Same-Day Flower Delivery Los Angeles | Petalswift",
+  },
   description:
-    "Same-day Petalswift flower delivery in the City of Los Angeles. Downtown through Studio City, with fees from $16. Order by 4:00pm PT.",
+    "Same-day Petalswift flower delivery in the City of Los Angeles. Downtown to Studio City. Order by 4:00pm PT. Fees from $16. Beverly Hills and Santa Monica not included.",
   alternates: { canonical: "/los-angeles" },
+  keywords: [
+    "same day flower delivery Los Angeles",
+    "LA florist delivery",
+    "Hollywood flower delivery",
+    "Silver Lake flowers",
+    "Los Angeles hospital flower delivery",
+  ],
 };
 
 export default function LosAngelesIndexPage() {
   return (
     <div className="pt-8 md:pt-10">
       <JsonLd
-        data={breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "Los Angeles", path: "/los-angeles" },
-        ])}
+        data={[
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Los Angeles flower delivery", path: "/los-angeles" },
+          ]),
+          flowerDeliveryServiceSchema(),
+          faqSchemaFrom(laFaqs),
+        ]}
       />
+
       <section className="site-shell pb-12">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          Los Angeles · launch city
+          City of Los Angeles · launch market
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          Same-day flowers in Los Angeles.
+          Same-day flower delivery in Los Angeles.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Petalswift starts in two cities: New York City and Los Angeles.
-          Los Angeles delivery stays inside the city. Order by {losAngeles.orderCutoff}.
-          The studio remains {site.address.streetAddress}, {site.address.addressLocality}.
-          More cities, then nationwide delivery, come after this launch.
+          Petalswift serves the City of Los Angeles with same-day windows when
+          you order by {losAngeles.orderCutoff}. Orders open {site.ordersStartDate}.
+          Beverly Hills and Santa Monica are outside this launch. Office:{" "}
+          {site.address.streetAddress}, {site.address.addressLocality}.
         </p>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link
+            href="/order"
+            className="inline-flex bg-leaf px-7 py-3.5 text-sm text-porcelain transition-colors hover:bg-leaf-deep"
+          >
+            How to order
+          </Link>
+          <Link
+            href="/same-day-flower-delivery-los-angeles"
+            className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-leaf hover:text-leaf"
+          >
+            Same-day LA guide
+          </Link>
+        </div>
       </section>
-      <section className="site-shell grid gap-8 pb-28 md:grid-cols-2">
-        {laAreas.map((area) => (
-          <div key={area.slug} className="border-t border-line pt-6">
-            <h2 className="font-display text-3xl tracking-[-0.03em] text-ink">
-              <Link href={`/los-angeles/${area.slug}`} className="hover:text-leaf">
-                {area.name}
-              </Link>
-            </h2>
-            <p className="mt-3 text-sm leading-relaxed text-ink-soft">{area.blurb}</p>
-            <p className="mt-2 text-sm font-semibold text-ink">
-              ${area.fee} · {area.sameDayWindow}
-            </p>
-            <ul className="mt-4 space-y-2 text-sm">
-              {laNeighborhoodsInArea(area.slug).map((n) => (
-                <li key={n.slug}>
-                  <Link
-                    href={laNeighborhoodPath(n)}
-                    className="font-semibold text-leaf hover:underline"
-                  >
-                    {n.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </div>
-        ))}
+
+      <section className="site-shell grid gap-8 pb-12 lg:grid-cols-[1.2fr_0.8fr]">
+        <div className="grid gap-8 md:grid-cols-2">
+          {laAreas.map((area) => (
+            <div key={area.slug} className="border border-line bg-porcelain/70 p-6">
+              <h2 className="font-display text-2xl tracking-[-0.02em] text-ink">
+                <Link href={`/los-angeles/${area.slug}`} className="hover:text-leaf">
+                  {area.name}
+                </Link>
+              </h2>
+              <p className="mt-3 text-sm leading-relaxed text-ink-soft">{area.blurb}</p>
+              <p className="mt-2 text-sm font-semibold text-ink">
+                ${area.fee} · {area.sameDayWindow}
+              </p>
+              <ul className="mt-4 space-y-2 text-sm">
+                {laNeighborhoodsInArea(area.slug).map((n) => (
+                  <li key={n.slug}>
+                    <Link
+                      href={laNeighborhoodPath(n)}
+                      className="font-semibold text-leaf hover:underline"
+                    >
+                      {n.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </div>
+        <LocalNap />
       </section>
+
+      <CityEntityGuide
+        cityLabel="Los Angeles"
+        cutoff={losAngeles.orderCutoff}
+        neighborhoods={laNeighborhoodsHighlight}
+        neighborhoodHref="/los-angeles"
+        hospitals={laHospitals}
+        campuses={laCampuses}
+        faqs={laFaqs}
+        secondaryLinks={[
+          { href: "/occasions/get-well", label: "Get well" },
+          { href: "/occasions/sympathy", label: "Sympathy" },
+          { href: "/mothers-day", label: "Mother’s Day" },
+          { href: "/google-business", label: "Google Business" },
+        ]}
+      />
+
+      <div className="site-shell pb-24" />
     </div>
   );
 }

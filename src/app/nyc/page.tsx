@@ -1,58 +1,123 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { CityEntityGuide } from "@/components/CityEntityGuide";
+import { DeliveryChecker } from "@/components/DeliveryChecker";
 import { JsonLd } from "@/components/JsonLd";
-import { boroughs } from "@/lib/site";
-import { breadcrumbSchema } from "@/lib/structured-data";
+import { LocalNap } from "@/components/LocalNap";
+import {
+  nycCampuses,
+  nycFaqs,
+  nycHospitals,
+  nycNeighborhoodsHighlight,
+} from "@/lib/local-entities";
+import { boroughs, site } from "@/lib/site";
+import {
+  breadcrumbSchema,
+  faqSchemaFrom,
+  flowerDeliveryServiceSchema,
+} from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Flower Delivery by NYC Borough",
+  title: {
+    absolute: "Same-Day Flower Delivery NYC | All Five Boroughs | Petalswift",
+  },
   description:
-    "Same-day Petalswift flower delivery across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island.",
+    "Same-day Petalswift flower delivery across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 4:00pm ET. Hospitals, campuses, fees from $12.",
   alternates: { canonical: "/nyc" },
+  keywords: [
+    "same day flower delivery NYC",
+    "flower delivery Manhattan",
+    "Brooklyn flower delivery",
+    "Queens florist",
+    "NYC hospital flower delivery",
+  ],
 };
 
 export default function NycIndexPage() {
   return (
     <div className="pt-8 md:pt-10">
       <JsonLd
-        data={breadcrumbSchema([
-          { name: "Home", path: "/" },
-          { name: "NYC Boroughs", path: "/nyc" },
-        ])}
+        data={[
+          breadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "NYC flower delivery", path: "/nyc" },
+          ]),
+          flowerDeliveryServiceSchema(),
+          faqSchemaFrom(nycFaqs),
+        ]}
       />
 
       <section className="site-shell pb-12">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          NYC coverage
+          New York City · five boroughs
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          Same-day flowers in every borough.
+          Same-day flower delivery across New York City.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Petalswift delivers luxury bouquets across every borough. Choose a
-          borough for neighborhoods and local delivery details.
+          Petalswift delivers composed bouquets to every borough when you order
+          by {site.orderCutoff}. Orders open {site.ordersStartDate}. Fees start
+          at ${site.deliveryFeeFrom} and show before you pay.
         </p>
+        <div className="mt-8 flex flex-wrap gap-3">
+          <Link
+            href="/order"
+            className="inline-flex bg-leaf px-7 py-3.5 text-sm text-porcelain transition-colors hover:bg-leaf-deep"
+          >
+            How to order
+          </Link>
+          <Link
+            href="/delivery"
+            className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-leaf hover:text-leaf"
+          >
+            Fees &amp; windows
+          </Link>
+        </div>
       </section>
 
-      <section className="site-shell grid gap-8 pb-28 md:grid-cols-2 lg:grid-cols-3">
-        {boroughs.map((borough) => (
-          <Link
-            key={borough.slug}
-            href={`/nyc/${borough.slug}`}
-            className="group border-t border-line pt-6 transition-colors hover:border-leaf"
-          >
-            <h2 className="font-display text-3xl tracking-[-0.03em] text-ink md:text-4xl">
-              {borough.name}
-            </h2>
-            <p className="mt-4 text-sm leading-relaxed text-ink-soft">
-              {borough.blurb}
-            </p>
-            <span className="mt-5 inline-flex text-sm text-leaf underline-offset-4 group-hover:underline">
-              View {borough.name} delivery
-            </span>
-          </Link>
-        ))}
+      <section className="site-shell grid gap-8 pb-12 lg:grid-cols-[1.1fr_0.9fr]">
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {boroughs.map((borough) => (
+            <Link
+              key={borough.slug}
+              href={`/nyc/${borough.slug}`}
+              className="group border border-line bg-porcelain/70 p-5 transition-colors hover:border-leaf"
+            >
+              <h2 className="font-display text-2xl tracking-[-0.02em] text-ink">
+                {borough.name}
+              </h2>
+              <p className="mt-3 text-sm leading-relaxed text-ink-soft">
+                {borough.seoExtra}
+              </p>
+              <span className="mt-4 inline-flex text-sm text-leaf underline-offset-4 group-hover:underline">
+                {borough.name} delivery →
+              </span>
+            </Link>
+          ))}
+        </div>
+        <div className="space-y-6">
+          <LocalNap />
+          <DeliveryChecker />
+        </div>
       </section>
+
+      <CityEntityGuide
+        cityLabel="New York City"
+        cutoff={site.orderCutoff}
+        neighborhoods={nycNeighborhoodsHighlight}
+        neighborhoodHref="/delivery-zips"
+        hospitals={nycHospitals}
+        campuses={nycCampuses}
+        faqs={nycFaqs}
+        secondaryLinks={[
+          { href: "/occasions/get-well", label: "Get well" },
+          { href: "/occasions/sympathy", label: "Sympathy" },
+          { href: "/mothers-day", label: "Mother’s Day" },
+          { href: "/google-business", label: "Google Business" },
+        ]}
+      />
+
+      <div className="site-shell pb-24" />
     </div>
   );
 }

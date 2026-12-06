@@ -247,8 +247,13 @@ export const opsChecklist = [
     due: "Dec 2026",
   },
   {
-    item: "Google Business Profile claimed (Jackson Heights office NAP)",
+    item: "Google Business Profile claimed — follow /google-business checklist (Jackson Heights NAP)",
     owner: "Ops",
+    due: "Dec 2026",
+  },
+  {
+    item: "NYC + LA city entity pages reviewed (hospitals, campuses, cutoffs)",
+    owner: "Web",
     due: "Dec 2026",
   },
   {

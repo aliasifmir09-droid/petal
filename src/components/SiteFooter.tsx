@@ -41,6 +41,21 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/google-business" className="hover:text-porcelain">
+                Google Business checklist
+              </Link>
+            </li>
+            <li>
+              <Link href="/nyc" className="hover:text-porcelain">
+                NYC delivery guide
+              </Link>
+            </li>
+            <li>
+              <Link href="/los-angeles" className="hover:text-porcelain">
+                Los Angeles delivery guide
+              </Link>
+            </li>
+            <li>
               <Link href="/order" className="hover:text-porcelain">
                 How to order
               </Link>

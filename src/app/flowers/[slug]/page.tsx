@@ -1,0 +1,49 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { JsonLd } from "@/components/JsonLd";
+import { ShopMarketplace } from "@/components/ShopMarketplace";
+import { blooms, getBloom } from "@/lib/catalog";
+import { site } from "@/lib/site";
+import { breadcrumbSchema } from "@/lib/structured-data";
+
+type Props = {
+  params: Promise<{ slug: string }>;
+};
+
+export async function generateStaticParams() {
+  return blooms.map((bloom) => ({ slug: bloom.slug }));
+}
+
+export async function generateMetadata({ params }: Props): Promise<Metadata> {
+  const { slug } = await params;
+  const bloom = getBloom(slug);
+  if (!bloom) return { title: "Flowers" };
+  return {
+    title: `${bloom.name} Flower Delivery NYC & LA`,
+    description: `${bloom.name} flower bouquets with same-day delivery in New York City and Los Angeles from ${site.name}. Order by 4:00pm. Fees shown before you pay.`,
+    alternates: { canonical: `/flowers/${bloom.slug}` },
+  };
+}
+
+export default async function FlowerTypePage({ params }: Props) {
+  const { slug } = await params;
+  const bloom = getBloom(slug);
+  if (!bloom) notFound();
+
+  return (
+    <div className="pt-8 md:pt-10">
+      <JsonLd
+        data={breadcrumbSchema([
+          { name: "Home", path: "/" },
+          { name: "Categories", path: "/categories" },
+          { name: bloom.name, path: `/flowers/${bloom.slug}` },
+        ])}
+      />
+      <ShopMarketplace
+        initialBloom={bloom.slug}
+        heading={`${bloom.name} for New York City and Los Angeles.`}
+        intro={`${bloom.name} composed to order for same-day delivery across NYC and LA. Orders open ${site.ordersStartDate}. Filter further by occasion, color, style, or recipient.`}
+      />
+    </div>
+  );
+}

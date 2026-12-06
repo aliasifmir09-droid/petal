@@ -26,6 +26,16 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/categories" className="hover:text-porcelain">
+                All categories
+              </Link>
+            </li>
+            <li>
+              <Link href="/flowers/roses" className="hover:text-porcelain">
+                Roses
+              </Link>
+            </li>
+            <li>
               <Link href="/launch" className="hover:text-porcelain">
                 Launch &amp; ranking plan
               </Link>

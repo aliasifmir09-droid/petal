@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 import { blogPosts } from "@/lib/blog";
 import { careGuides } from "@/lib/care-guides";
-import { occasions, products, styles } from "@/lib/catalog";
+import { blooms, colors, occasions, products, recipients, styles } from "@/lib/catalog";
 import { laAreas, laNeighborhoodPath, laNeighborhoods } from "@/lib/los-angeles";
 import { marketLandingPath, marketLandings } from "@/lib/market-landings";
 import { neighborhoodPath, neighborhoods } from "@/lib/neighborhoods";
@@ -16,6 +16,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes = [
     { path: "", priority: 1, changeFrequency: "daily" as const },
     { path: "/mothers-day", priority: 1, changeFrequency: "daily" as const },
+    { path: "/categories", priority: 0.95, changeFrequency: "weekly" as const },
     { path: "/christmas", priority: 0.7, changeFrequency: "weekly" as const },
     { path: "/launch", priority: 0.85, changeFrequency: "weekly" as const },
     { path: "/order", priority: 0.9, changeFrequency: "daily" as const },
@@ -72,6 +73,27 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const styleRoutes = styles.map((style) => ({
     url: `${base}/styles/${style.slug}`,
+    lastModified,
+    changeFrequency: "weekly" as const,
+    priority: 0.75,
+  }));
+
+  const flowerRoutes = blooms.map((bloom) => ({
+    url: `${base}/flowers/${bloom.slug}`,
+    lastModified,
+    changeFrequency: "weekly" as const,
+    priority: 0.8,
+  }));
+
+  const colorRoutes = colors.map((color) => ({
+    url: `${base}/colors/${color.slug}`,
+    lastModified,
+    changeFrequency: "weekly" as const,
+    priority: 0.7,
+  }));
+
+  const recipientRoutes = recipients.map((recipient) => ({
+    url: `${base}/for/${recipient.slug}`,
     lastModified,
     changeFrequency: "weekly" as const,
     priority: 0.75,
@@ -145,6 +167,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...productRoutes,
     ...occasionRoutes,
     ...styleRoutes,
+    ...flowerRoutes,
+    ...colorRoutes,
+    ...recipientRoutes,
     ...boroughRoutes,
     ...neighborhoodRoutes,
     ...laAreaRoutes,

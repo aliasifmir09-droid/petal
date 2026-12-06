@@ -1,8 +1,15 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ContactEmail } from "@/components/ContactEmail";
 import { JsonLd } from "@/components/JsonLd";
+import { products } from "@/lib/catalog";
+import {
+  FREE_DELIVERY_THRESHOLD,
+  STANDARD_DELIVERY_FEE,
+} from "@/lib/checkout-delivery";
+import { nycNeighborhoodFaqs } from "@/lib/hyperlocal-seo";
 import {
   getNeighborhood,
   neighborhoodDelivery,
@@ -10,8 +17,9 @@ import {
   neighborhoods,
   neighborhoodsInBorough,
 } from "@/lib/neighborhoods";
-import { boroughs, site } from "@/lib/site";
-import { breadcrumbSchema } from "@/lib/structured-data";
+import { getFeaturedSellersForBorough } from "@/lib/sellers";
+import { site } from "@/lib/site";
+import { breadcrumbSchema, faqSchemaFrom } from "@/lib/structured-data";
 
 type Props = {
   params: Promise<{ borough: string; neighborhood: string }>;
@@ -28,14 +36,19 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { borough: boroughSlug, neighborhood: neighborhoodSlug } = await params;
   const n = getNeighborhood(boroughSlug, neighborhoodSlug);
   if (!n) return {};
-  const title = `${n.name} Same-Day Flower Delivery | Petalswift`;
-  const description = `${n.blurb.slice(0, 140)} Taking orders from ${site.ordersStartShort}.`;
+  const title = `${n.name} Same-Day Flower Delivery`;
+  const description =
+    n.blurb.length > 155 ? `${n.blurb.slice(0, 152).trim()}…` : n.blurb;
   return {
     title,
     description,
+    keywords: n.keywords,
     alternates: {
       canonical: neighborhoodPath(n),
-      languages: { "en-US": neighborhoodPath(n), "x-default": neighborhoodPath(n) },
+      languages: {
+        "en-US": neighborhoodPath(n),
+        "x-default": neighborhoodPath(n),
+      },
     },
     openGraph: {
       title,
@@ -56,12 +69,27 @@ export default async function NeighborhoodPage({ params }: Props) {
   const siblings = neighborhoodsInBorough(n.boroughSlug).filter(
     (s) => s.slug !== n.slug,
   );
+  const faqs = nycNeighborhoodFaqs(n.name);
+  const featured = products.filter((p) => p.bestseller).slice(0, 3);
+  const shops = getFeaturedSellersForBorough(n.boroughSlug).slice(0, 2);
 
   const serviceSchema = {
     "@context": "https://schema.org",
     "@type": "Service",
     name: `Same-day flower delivery in ${n.name}, ${borough.name}`,
-    provider: { "@type": "Florist", name: site.name, telephone: site.phone },
+    provider: {
+      "@type": "Florist",
+      name: site.name,
+      telephone: site.phone,
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: site.address.streetAddress,
+        addressLocality: site.address.addressLocality,
+        addressRegion: site.address.addressRegion,
+        postalCode: site.address.postalCode,
+        addressCountry: site.address.addressCountry,
+      },
+    },
     areaServed: {
       "@type": "Place",
       name: `${n.name}, ${borough.name}, NY`,
@@ -70,8 +98,8 @@ export default async function NeighborhoodPage({ params }: Props) {
     offers: {
       "@type": "Offer",
       priceCurrency: "USD",
-      price: String(zone.fee),
-      description: `Delivery fee from $${zone.fee}; same-day window ${zone.sameDayWindow}`,
+      price: String(STANDARD_DELIVERY_FEE),
+      description: `$${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD}; FREE at $${FREE_DELIVERY_THRESHOLD}+. Same-day window ${zone.sameDayWindow}.`,
     },
   };
 
@@ -86,12 +114,14 @@ export default async function NeighborhoodPage({ params }: Props) {
             { name: n.name, path: neighborhoodPath(n) },
           ]),
           serviceSchema,
+          faqSchemaFrom(faqs),
         ]}
       />
 
-      <section className="site-shell pb-16">
+      <section className="site-shell pb-12">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          {borough.name} · Neighborhood delivery
+          {borough.name} · {n.name}
+          {n.seoPhase ? ` · SEO Phase ${n.seoPhase}` : ""}
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
           {n.headline}
@@ -99,23 +129,31 @@ export default async function NeighborhoodPage({ params }: Props) {
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
           {n.blurb}
         </p>
+        {n.localDetail ? (
+          <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ink-soft md:text-base">
+            {n.localDetail}
+          </p>
+        ) : null}
         <p className="mt-4 text-sm text-ink-soft">
-          Taking orders from {site.ordersStartDate}. Same-day cutoff{" "}
-          {site.orderCutoff} most days.
+          {site.officialLine}
         </p>
 
         <dl className="mt-8 grid gap-3 border border-line bg-porcelain/70 p-5 text-sm sm:grid-cols-3">
           <div>
-            <dt className="text-ink-soft">Delivery fee from</dt>
-            <dd className="mt-1 text-lg font-semibold text-ink">${zone.fee}</dd>
+            <dt className="text-ink-soft">Delivery</dt>
+            <dd className="mt-1 text-lg font-semibold text-ink">
+              ${STANDARD_DELIVERY_FEE} / FREE ${FREE_DELIVERY_THRESHOLD}+
+            </dd>
           </div>
           <div>
             <dt className="text-ink-soft">Same-day window</dt>
             <dd className="mt-1 font-semibold text-ink">{zone.sameDayWindow}</dd>
           </div>
           <div>
-            <dt className="text-ink-soft">Next-day window</dt>
-            <dd className="mt-1 font-semibold text-ink">{zone.nextDayWindow}</dd>
+            <dt className="text-ink-soft">Cutoffs</dt>
+            <dd className="mt-1 font-semibold text-ink">
+              {site.orderCutoff} · Express {site.rushCutoff}
+            </dd>
           </div>
         </dl>
 
@@ -123,14 +161,55 @@ export default async function NeighborhoodPage({ params }: Props) {
           <Link href="/arrangements" className="btn-brand">
             Shop arrangements
           </Link>
-          <Link href="/order" className="btn-spark">
-            Start an order
+          <Link href="/cart" className="btn-spark">
+            See shipping options
           </Link>
-          <a href={`tel:${site.phone}`} className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink hover:border-ink/35">
+          <a
+            href={`tel:${site.phone}`}
+            className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink hover:border-ink/35"
+          >
             Call {site.phoneDisplay}
           </a>
         </div>
       </section>
+
+      {(n.hospitals?.length || n.offices?.length) ? (
+        <section className="site-shell grid gap-8 pb-14 md:grid-cols-2">
+          {n.hospitals?.length ? (
+            <div className="border border-line bg-porcelain/50 p-5">
+              <h2 className="font-display text-2xl text-ink">
+                Hospitals &amp; care desks near {n.name}
+              </h2>
+              <ul className="mt-4 space-y-2 text-sm text-ink-soft">
+                {n.hospitals.map((h) => (
+                  <li key={h}>{h}</li>
+                ))}
+              </ul>
+              <p className="mt-4 text-xs text-ink-soft">
+                Confirm unit flower policies before hospital sends.{" "}
+                <Link
+                  href="/guides/mount-sinai-hospital-flower-delivery-nyc"
+                  className="font-semibold text-leaf hover:underline"
+                >
+                  Mount Sinai guide
+                </Link>
+              </p>
+            </div>
+          ) : null}
+          {n.offices?.length ? (
+            <div className="border border-line bg-porcelain/50 p-5">
+              <h2 className="font-display text-2xl text-ink">
+                Office hubs &amp; handoff notes
+              </h2>
+              <ul className="mt-4 space-y-2 text-sm text-ink-soft">
+                {n.offices.map((o) => (
+                  <li key={o}>{o}</li>
+                ))}
+              </ul>
+            </div>
+          ) : null}
+        </section>
+      ) : null}
 
       <section className="border-y border-line bg-porcelain/60 py-16">
         <div className="site-shell grid gap-12 md:grid-cols-2">
@@ -158,13 +237,79 @@ export default async function NeighborhoodPage({ params }: Props) {
             <p className="mt-6 text-sm text-ink-soft">
               Office: {site.address.streetAddress}. Email{" "}
               <ContactEmail className="text-leaf hover:underline" /> or see{" "}
-              <Link href="/delivery" className="font-semibold text-leaf hover:underline">
-                borough fees
+              <Link
+                href="/delivery"
+                className="font-semibold text-leaf hover:underline"
+              >
+                delivery &amp; pricing
               </Link>
               .
             </p>
           </div>
         </div>
+      </section>
+
+      <section className="site-shell py-16">
+        <h2 className="font-display text-3xl text-ink">
+          Partner bouquets for {n.name}
+        </h2>
+        <p className="mt-3 max-w-2xl text-sm text-ink-soft">
+          Arrangements composed by local marketplace partners—photos represent
+          real styles we fulfill for {borough.name} ZIPs.
+        </p>
+        <div className="mt-8 grid gap-6 sm:grid-cols-3">
+          {featured.map((product) => (
+            <Link
+              key={product.slug}
+              href={`/shop/${product.slug}`}
+              className="group border border-line bg-porcelain/40"
+            >
+              <div className="relative aspect-[4/5] overflow-hidden bg-mist/30">
+                <Image
+                  src={product.image}
+                  alt={product.imageAlt}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-[1.03]"
+                  sizes="(max-width:768px) 100vw, 33vw"
+                />
+              </div>
+              <div className="p-4">
+                <p className="font-display text-xl text-ink">{product.name}</p>
+                <p className="mt-1 text-sm text-ink-soft">From ${product.price}</p>
+              </div>
+            </Link>
+          ))}
+        </div>
+        {shops.length > 0 ? (
+          <ul className="mt-8 space-y-2 text-sm text-ink-soft">
+            {shops.map((shop) => (
+              <li key={shop.slug}>
+                Sold with{" "}
+                <Link
+                  href={`/sell/shops/${shop.slug}`}
+                  className="font-semibold text-leaf hover:underline"
+                >
+                  {shop.name}
+                </Link>
+                {shop.neighborhood ? ` · ${shop.neighborhood}` : ""}
+              </li>
+            ))}
+          </ul>
+        ) : null}
+      </section>
+
+      <section className="site-shell max-w-3xl space-y-8 pb-16">
+        <h2 className="font-display text-3xl text-ink">
+          {n.name} flower delivery FAQ
+        </h2>
+        {faqs.map((faq) => (
+          <article key={faq.question} className="border-b border-line pb-6">
+            <h3 className="font-display text-2xl text-ink">{faq.question}</h3>
+            <p className="mt-3 text-sm leading-relaxed text-ink-soft md:text-base">
+              {faq.answer}
+            </p>
+          </article>
+        ))}
       </section>
 
       {siblings.length > 0 ? (

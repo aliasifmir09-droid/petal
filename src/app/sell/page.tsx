@@ -176,8 +176,8 @@ export default function SellLandingPage() {
           <Link href="/sell/white-glove" className="btn-spark inline-flex">
             See white-glove setup
           </Link>
-          <Link href="/sell/apply" className="btn-brand inline-flex">
-            Standard application
+          <Link href="/sell/partner-badge" className="btn-brand inline-flex">
+            Partner badge
           </Link>
           <Link href="/sell/shops" className="inline-flex border border-ink/15 px-7 py-3.5 text-sm font-semibold text-ink hover:border-leaf hover:text-leaf">
             Browse partner shops

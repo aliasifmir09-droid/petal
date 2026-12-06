@@ -402,16 +402,167 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-bushwick-brooklyn-ny",
     title: "Flower Delivery Bushwick",
     description:
-      "Bushwick flower delivery for lofts and walk-ups. Brooklyn fee $16, same-day window 5:00–9:00pm ET.",
+      "Bushwick flower delivery for lofts and walk-ups. $15 under $100 · FREE at $100+. Same-day by 2:00pm local.",
     h1: "Flower delivery in Bushwick.",
     kicker: "Bushwick · Brooklyn",
     boroughSlug: "brooklyn",
     neighborhoodSlug: "bushwick",
-    lead: "Warehouse lofts and walk-ups near Myrtle-Broadway. Buzzer codes belong in the note. Brooklyn delivery is $16.",
+    lead: "Warehouse lofts and walk-ups near Myrtle-Broadway. Buzzer codes belong in the note. Citywide delivery: $15 under $100, FREE at $100+.",
     details: [
       "Garden-style bouquets are a frequent weekend order.",
-      "Order by 4:00pm ET for same-day.",
+      "Order by 2:00pm local for same-day; Express until 6:30pm local.",
       "The Bushwick guide covers the handoff details.",
+    ],
+  },
+  {
+    slug: "free-same-day-flower-delivery-manhattan",
+    title: "Free Same-Day Flower Delivery Manhattan",
+    description:
+      "Free same-day flower delivery in Manhattan on orders $100+. Under $100: flat $15. Express +$20 until 6:30pm local.",
+    h1: "Free same-day flower delivery in Manhattan ($100+).",
+    kicker: "Manhattan · free at $100+",
+    boroughSlug: "manhattan",
+    lead: "Petalswift unlocks FREE same-day hand delivery automatically on Manhattan carts of $100 or more—no relay fees, no holiday surge lines.",
+    details: [
+      "Under $100: flat $15 Standard Same-Day Hand Delivery.",
+      "Order by 2:00pm local for hand delivery by 7:00pm.",
+      "Express / Evening Rush +$20 until 6:30pm local.",
+      "Pre-delivery bouquet photo via SMS on every hand delivery.",
+    ],
+    faqs: [
+      {
+        question: "Is flower delivery free in Manhattan?",
+        answer:
+          "Yes on orders $100 or more. Under $100, delivery is a flat $15.",
+      },
+      {
+        question: "Are there service fees?",
+        answer:
+          "Never. No service, relay, or holiday surge fees—tax shown before pay.",
+      },
+    ],
+  },
+  {
+    slug: "late-evening-flower-delivery-nyc",
+    title: "Late Evening Flower Delivery NYC",
+    description:
+      "Late evening flower delivery in NYC via 2-Hour Express / After-Hours Rush until 6:30pm local. +$20 upgrade.",
+    h1: "Late evening flower delivery across New York City.",
+    kicker: "Express / Evening Rush · until 6:30pm local",
+    lead: "Missed the 2:00pm standard cutoff? Choose 2-Hour Express / After-Hours Rush for same-night hand delivery when partners have capacity.",
+    details: [
+      "Standard same-day closes at 2:00pm local (deliver by 7:00pm).",
+      "Express available until 6:30pm local for +$20 ($35 total under $100).",
+      "Ideal for Midtown lobbies, FiDi offices, and West Village dinner parties.",
+      "Arrangements leave in water with a pre-delivery SMS photo.",
+    ],
+    faqs: [
+      {
+        question: "Can I get same-day flowers after 5pm in Manhattan?",
+        answer:
+          "Yes—select Express / Evening Rush when ordering up to 6:30pm local time.",
+      },
+    ],
+  },
+  {
+    slug: "flower-delivery-under-100-nyc",
+    title: "Flower Delivery Under $100 NYC",
+    description:
+      "Flower delivery under $100 in NYC with a simple flat $15 fee—no hidden service or relay charges.",
+    h1: "Flower delivery under $100 in NYC.",
+    kicker: "Flat $15 · no hidden fees",
+    lead: "Need a thoughtful send without clearing $100? Petalswift charges a single flat $15 for standard same-day hand delivery on carts under $100.",
+    details: [
+      "No relay or vague “service” fees at checkout.",
+      "Upgrade to Express for +$20 (total $35 under $100).",
+      "Hit $100+ and Free Same-Day Hand Delivery unlocks automatically.",
+    ],
+  },
+  {
+    slug: "no-hidden-fee-flower-delivery-los-angeles",
+    title: "No Hidden Fee Flower Delivery Los Angeles",
+    description:
+      "No hidden fee flower delivery in the City of Los Angeles—published area fees, no relay charges, local partner fulfillment.",
+    h1: "No hidden fee flower delivery in Los Angeles.",
+    kicker: "City of Los Angeles · transparent fees",
+    cityName: "Los Angeles",
+    lead: "Petalswift publishes LA area fees before you pay and never adds wire-style relay charges. Same-day LA requires a local City of Los Angeles florist partner—not overnight shipping from Queens.",
+    details: [
+      "Central / Eastside from $16; Westside / Valley $18 (published by area).",
+      "Beverly Hills, Santa Monica, and West Hollywood are expansion zones—not fake-local claims.",
+      "Order by 4:00pm PT for same-day City of LA routes.",
+    ],
+    faqs: [
+      {
+        question: "Do you charge LA service fees?",
+        answer:
+          "No relay or vague service fees. Area delivery fees are shown before payment plus tax.",
+      },
+    ],
+  },
+  {
+    slug: "2-hour-rush-flower-delivery-midtown-manhattan",
+    title: "2 Hour Rush Flower Delivery Midtown Manhattan",
+    description:
+      "2-hour rush flower delivery in Midtown Manhattan via Petalswift Express until 6:30pm local. +$20 upgrade.",
+    h1: "2-hour rush flower delivery in Midtown Manhattan.",
+    kicker: "Midtown · Express +$20",
+    boroughSlug: "manhattan",
+    neighborhoodSlug: "midtown",
+    lead: "When a Midtown meeting or hotel amenity cannot wait, choose 2-Hour Express / After-Hours Rush—published +$20, never a surprise service line.",
+    details: [
+      "Available until 6:30pm local when partners have capacity.",
+      "Add lobby, suite, and recipient mobile for security desks.",
+      "Standard option remains $15 under $100 or FREE at $100+.",
+    ],
+  },
+  {
+    slug: "same-day-birthday-flowers-upper-east-side",
+    title: "Same Day Birthday Flowers Upper East Side",
+    description:
+      "Same-day birthday flowers for Upper East Side doorman buildings—$15 under $100, FREE at $100+, Express until 6:30pm.",
+    h1: "Same-day birthday flowers on the Upper East Side.",
+    kicker: "UES · birthday · same day",
+    boroughSlug: "manhattan",
+    neighborhoodSlug: "upper-east-side",
+    match: { occasion: "birthday", sameDay: true },
+    lead: "Doorman-ready birthday bouquets for the Upper East Side with pre-delivery photos and transparent delivery pricing.",
+    details: [
+      "Include desk instructions and apartment number.",
+      "Order by 2:00pm local; Express until 6:30pm local.",
+      "Lily-free options available for fragrance-sensitive homes.",
+    ],
+  },
+  {
+    slug: "flower-delivery-soho-nyc",
+    title: "Flower Delivery SoHo NYC",
+    description:
+      "SoHo flower delivery for lofts and boutiques. Free same-day at $100+. Late evening Express until 6:30pm local.",
+    h1: "Flower delivery in SoHo, NYC.",
+    kicker: "SoHo · Manhattan",
+    boroughSlug: "manhattan",
+    neighborhoodSlug: "soho",
+    lead: "Cast-iron lofts and boutique hotels in SoHo—Petalswift delivers with freight-elevator notes and $15 / free $100+ pricing.",
+    details: [
+      "Add floor, freight elevator hours, and buzzer codes.",
+      "Order by 2:00pm local for standard; Express until 6:30pm.",
+      "Pair with West Village dinner-party sends.",
+    ],
+  },
+  {
+    slug: "flower-delivery-financial-district-nyc",
+    title: "Flower Delivery Financial District NYC",
+    description:
+      "Financial District flower delivery for offices and residences—after-5pm Express rush, free delivery at $100+.",
+    h1: "Flower delivery in the Financial District.",
+    kicker: "FiDi · Manhattan",
+    boroughSlug: "manhattan",
+    neighborhoodSlug: "financial-district",
+    lead: "Wall Street lobbies and Battery Park residences—timed handoffs with security desk notes and Express until 6:30pm local.",
+    details: [
+      "Name company, suite, and lobby security.",
+      "Same-day flowers after 5pm: choose Express / Evening Rush.",
+      "$15 under $100 · FREE at $100+.",
     ],
   },
   ...laMarketLandings,
@@ -483,11 +634,23 @@ export function marketLandingLinks(page: MarketLanding) {
 }
 
 export function marketLandingFee(page: MarketLanding) {
-  if (page.areaSlug) {
-    const area = getLaArea(page.areaSlug);
-    return area ? { fee: area.fee, sameDayWindow: area.sameDayWindow } : null;
+  if (page.areaSlug || page.cityName === "Los Angeles") {
+    if (page.areaSlug) {
+      const area = getLaArea(page.areaSlug);
+      return area ? { fee: area.fee, sameDayWindow: area.sameDayWindow } : null;
+    }
+    return null;
   }
-  if (!page.boroughSlug) return null;
-  const zone = deliveryFeeForBorough(page.boroughSlug);
-  return zone ? { fee: zone.fee, sameDayWindow: zone.sameDayWindow } : null;
+  // NYC keyword pages use citywide cart pricing ($15 / free $100+), not legacy borough fees.
+  if (page.boroughSlug || !page.cityName || page.cityName === "New York City") {
+    const zone = page.boroughSlug
+      ? deliveryFeeForBorough(page.boroughSlug)
+      : null;
+    return {
+      fee: 15,
+      label: "$15 under $100 · FREE at $100+",
+      sameDayWindow: zone?.sameDayWindow ?? "Hand delivery by 7:00pm",
+    };
+  }
+  return null;
 }

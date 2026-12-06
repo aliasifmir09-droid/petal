@@ -52,7 +52,7 @@ export default async function MarketLandingPage({ params }: Props) {
   const path = marketLandingPath(page);
   const fee = marketLandingFee(page);
   const links = marketLandingLinks(page);
-  const bouquets = page.faqs ? productsForBouquet(page) : [];
+  const bouquets = page.match ? productsForBouquet(page) : [];
 
   return (
     <div className="pt-8 md:pt-10">
@@ -110,8 +110,13 @@ export default async function MarketLandingPage({ params }: Props) {
         </ul>
         {fee ? (
           <p className="mt-6 text-sm font-semibold text-ink">
-            Delivery fee ${fee.fee} · same-day window {fee.sameDayWindow} · order
-            by {page.cityName === "Los Angeles" ? losAngeles.orderCutoff : site.orderCutoff}
+            {"label" in fee && fee.label
+              ? `${fee.label} · window ${fee.sameDayWindow}`
+              : `Delivery fee $${fee.fee} · same-day window ${fee.sameDayWindow}`}{" "}
+            · order by{" "}
+            {page.cityName === "Los Angeles"
+              ? losAngeles.orderCutoff
+              : site.orderCutoff}
           </p>
         ) : null}
         <div className="mt-8 flex flex-wrap gap-3">

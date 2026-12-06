@@ -12,7 +12,7 @@ import {
   losAngeles,
 } from "@/lib/los-angeles";
 import { site } from "@/lib/site";
-import { breadcrumbSchema } from "@/lib/structured-data";
+import { breadcrumbSchema, faqSchemaFrom } from "@/lib/structured-data";
 
 type Props = {
   params: Promise<{ area: string; neighborhood: string }>;
@@ -30,7 +30,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const n = getLaNeighborhood(area, neighborhood);
   if (!n) return {};
   const path = laNeighborhoodPath(n);
-  const description = `${n.blurb} Order by ${losAngeles.orderCutoff}.`;
+  const description = `${n.blurb} Order by ${losAngeles.orderCutoff}.`.slice(
+    0,
+    160,
+  );
   return {
     title: `${n.name} Flower Delivery, Los Angeles`,
     description,
@@ -52,7 +55,25 @@ export default async function LosAngelesNeighborhoodPage({ params }: Props) {
   if (!n) notFound();
   const zone = getLaArea(n.areaSlug);
   if (!zone) notFound();
-  const siblings = laNeighborhoodsInArea(n.areaSlug).filter((s) => s.slug !== n.slug);
+  const siblings = laNeighborhoodsInArea(n.areaSlug).filter(
+    (s) => s.slug !== n.slug,
+  );
+
+  const faqs = [
+    {
+      question: `How much is flower delivery to ${n.name}, Los Angeles?`,
+      answer: `Published ${zone.name} delivery fee is $${zone.fee}. No relay or vague “service” fees. Same-day window ${zone.sameDayWindow} when ordered by ${losAngeles.orderCutoff}.`,
+    },
+    {
+      question: `Does Petalswift deliver same-day to ${n.name}?`,
+      answer: `Yes inside the City of Los Angeles when a local LA florist partner has capacity. ${site.marketStatus.losAngeles}`,
+    },
+    {
+      question: "Do you deliver to Beverly Hills or Santa Monica?",
+      answer:
+        "Those cities are outside our live City of Los Angeles coverage. They are expansion zones—we do not publish fake-local pages claiming service there yet.",
+    },
+  ];
 
   return (
     <div className="pt-8 md:pt-10">
@@ -82,6 +103,7 @@ export default async function LosAngelesNeighborhoodPage({ params }: Props) {
               description: `Delivery fee $${zone.fee}. Same-day window ${zone.sameDayWindow}.`,
             },
           },
+          faqSchemaFrom(faqs),
         ]}
       />
       <section className="site-shell pb-12">
@@ -107,12 +129,45 @@ export default async function LosAngelesNeighborhoodPage({ params }: Props) {
         </p>
         <div className="mt-8 flex flex-wrap gap-3 text-sm">
           {siblings.map((s) => (
-            <Link key={s.slug} href={laNeighborhoodPath(s)} className="font-semibold text-leaf hover:underline">
+            <Link
+              key={s.slug}
+              href={laNeighborhoodPath(s)}
+              className="font-semibold text-leaf hover:underline"
+            >
               {s.name}
             </Link>
           ))}
         </div>
       </section>
+
+      <section className="site-shell max-w-3xl space-y-6 pb-12">
+        <h2 className="font-display text-3xl text-ink">
+          {n.name} delivery FAQ
+        </h2>
+        {faqs.map((faq) => (
+          <article key={faq.question} className="border-b border-line pb-5">
+            <h3 className="font-display text-2xl text-ink">{faq.question}</h3>
+            <p className="mt-3 text-sm leading-relaxed text-ink-soft">
+              {faq.answer}
+            </p>
+          </article>
+        ))}
+        <p className="text-sm text-ink-soft">
+          More strategy:{" "}
+          <Link href="/local-seo" className="font-semibold text-leaf hover:underline">
+            hyper-local SEO priorities
+          </Link>{" "}
+          ·{" "}
+          <Link
+            href="/no-hidden-fee-flower-delivery-los-angeles"
+            className="font-semibold text-leaf hover:underline"
+          >
+            no hidden fee LA
+          </Link>
+          .
+        </p>
+      </section>
+
       <section className="site-shell pb-20">
         <DeliveryChecker />
       </section>

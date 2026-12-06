@@ -138,7 +138,7 @@ export const marketLandings: MarketLanding[] = [
     h1: "Flower delivery in Brooklyn.",
     kicker: "Brooklyn · $16",
     boroughSlug: "brooklyn",
-    lead: "Petalswift delivers composed bouquets across Brooklyn the same day when you order by 4:00pm ET. The Brooklyn fee is $16, with a 5:00–9:00pm ET window.",
+    lead: "Petalswift delivers composed bouquets across Brooklyn the same day when you order by 2:00pm local. The Brooklyn fee is $16, with a 5:00–9:00pm ET window.",
     details: [
       "Brownstones, lofts, and waterfront towers are all in range.",
       "Add stoop versus buzzer instructions so the courier does not guess.",
@@ -153,7 +153,7 @@ export const marketLandings: MarketLanding[] = [
     h1: "Flower delivery in Manhattan.",
     kicker: "Manhattan · $18",
     boroughSlug: "manhattan",
-    lead: "Hotel desks, doorman buildings, and downtown walk-ups. Manhattan delivery is $18, same-day window 5:00–9:00pm ET, ordered by 4:00pm ET.",
+    lead: "Hotel desks, doorman buildings, and downtown walk-ups. Manhattan delivery is $18, same-day window 5:00–9:00pm ET, ordered by 2:00pm local.",
     details: [
       "Name the recipient the way the desk has them listed.",
       "Lobby, suite, and mobile number shorten Midtown handoffs.",
@@ -164,7 +164,7 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-bronx-ny",
     title: "Flower Delivery Bronx, NY",
     description:
-      "Bronx flower delivery from $18. Same-day window 5:00–8:30pm ET, including Riverdale and Mott Haven. Order by 4:00pm ET.",
+      "Bronx flower delivery from $18. Same-day window 5:00–8:30pm ET, including Riverdale and Mott Haven. Order by 2:00pm local.",
     h1: "Flower delivery in the Bronx.",
     kicker: "The Bronx · $18",
     boroughSlug: "bronx",
@@ -185,7 +185,7 @@ export const marketLandings: MarketLanding[] = [
     boroughSlug: "staten-island",
     lead: "Staten Island is the longest run. The fee is $24, the same-day window is 5:00–8:00pm ET, and next-day is often smoother on peak weekends.",
     details: [
-      "Order by 4:00pm ET for same-day. Christmas Eve cutoff is 11:00am ET.",
+      "Order by 2:00pm local for same-day. Christmas Eve cutoff is 11:00am ET.",
       "St. George has its own delivery guide.",
       "The fee is shown before payment, not after.",
     ],
@@ -194,7 +194,7 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-astoria-queens-ny",
     title: "Flower Delivery Astoria, Queens",
     description:
-      "Astoria flower delivery. Queens fee from $12, same-day when ordered by 4:00pm ET.",
+      "Astoria flower delivery. Queens fee from $12, same-day when ordered by 2:00pm local.",
     h1: "Flower delivery in Astoria, Queens.",
     kicker: "Astoria · Queens",
     boroughSlug: "queens",
@@ -202,7 +202,7 @@ export const marketLandings: MarketLanding[] = [
     lead: "Astoria is a short run from the atelier. Walk-ups need a buzzer and floor. The Queens fee starts at $12.",
     details: [
       "Ditmars, Steinway, and Astoria Park-area addresses are in range.",
-      "Same-day when ordered by 4:00pm ET.",
+      "Same-day when ordered by 2:00pm local.",
       "See the Astoria neighborhood guide for handoff notes.",
     ],
   },
@@ -226,7 +226,7 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-williamsburg-brooklyn-ny",
     title: "Flower Delivery Williamsburg",
     description:
-      "Williamsburg flower delivery, Brooklyn fee $16. Same-day 5:00–9:00pm ET for lofts and walk-ups. Order by 4:00pm ET.",
+      "Williamsburg flower delivery, Brooklyn fee $16. Same-day 5:00–9:00pm ET for lofts and walk-ups. Order by 2:00pm local.",
     h1: "Flower delivery in Williamsburg, Brooklyn.",
     kicker: "Williamsburg · Brooklyn",
     boroughSlug: "brooklyn",
@@ -234,7 +234,7 @@ export const marketLandings: MarketLanding[] = [
     lead: "Lofts and walk-ups along Bedford and the waterfront. Add the courier code. Brooklyn delivery is $16.",
     details: [
       "Garden-style and lily-free bouquets are common weekend sends.",
-      "Order by 4:00pm ET for same-day.",
+      "Order by 2:00pm local for same-day.",
       "The Williamsburg guide lists the handoff details.",
     ],
   },
@@ -267,14 +267,14 @@ export const marketLandings: MarketLanding[] = [
     details: [
       "Manhattan fee $18. Window 5:00–9:00pm ET.",
       "Signature size is the usual host and birthday send.",
-      "Order by 4:00pm ET for same-day.",
+      "Order by 2:00pm local for same-day.",
     ],
   },
   {
     slug: "flower-delivery-upper-east-side-nyc",
     title: "Flower Delivery Upper East Side",
     description:
-      "Upper East Side flower delivery for doorman buildings. Manhattan fee $18, same-day when ordered by 4:00pm ET.",
+      "Upper East Side flower delivery for doorman buildings. Manhattan fee $18, same-day when ordered by 2:00pm local.",
     h1: "Flower delivery on the Upper East Side.",
     kicker: "Upper East Side · Manhattan",
     boroughSlug: "manhattan",
@@ -298,7 +298,7 @@ export const marketLandings: MarketLanding[] = [
     lead: "Waterfront lofts and Jay Street offices. Put the suite and the front-desk name in the note. Brooklyn fee is $16.",
     details: [
       "Architectural arrangements suit loft rooms.",
-      "Same-day when ordered by 4:00pm ET.",
+      "Same-day when ordered by 2:00pm local.",
       "Window 5:00–9:00pm ET.",
     ],
   },
@@ -314,7 +314,7 @@ export const marketLandings: MarketLanding[] = [
     lead: "Townhouses around Bleecker and Hudson need a stoop-versus-intercom note. Petalswift delivers hand-tied bouquets on the Manhattan fee.",
     details: [
       "Romance and thank-you sends are the usual order.",
-      "Friday same-day needs the 4:00pm ET cutoff.",
+      "Friday same-day needs the 2:00pm local cutoff.",
       "See the West Village guide for block-level notes.",
     ],
   },
@@ -331,7 +331,7 @@ export const marketLandings: MarketLanding[] = [
     details: [
       "Architectural whites are a common Chelsea choice.",
       "High Line residences are in the Manhattan window.",
-      "Order by 4:00pm ET for same-day.",
+      "Order by 2:00pm local for same-day.",
     ],
   },
   {
@@ -362,7 +362,7 @@ export const marketLandings: MarketLanding[] = [
     lead: "Co-ops near Austin Street and homes toward Forest Hills Gardens. Use the resident’s name as the desk has it. Queens fee from $12.",
     details: [
       "Holiday centerpieces and sympathy designs are available.",
-      "Same-day cutoff is 4:00pm ET.",
+      "Same-day cutoff is 2:00pm local.",
       "Window 4:00–8:00pm ET.",
     ],
   },
@@ -370,7 +370,7 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-flushing-queens-ny",
     title: "Flower Delivery Flushing, Queens",
     description:
-      "Flushing flower delivery. Queens fee from $12. Grand sizes for family gatherings. Order by 4:00pm ET.",
+      "Flushing flower delivery. Queens fee from $12. Grand sizes for family gatherings. Order by 2:00pm local.",
     h1: "Flower delivery in Flushing.",
     kicker: "Flushing · Queens",
     boroughSlug: "queens",
@@ -386,7 +386,7 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-harlem-nyc",
     title: "Flower Delivery Harlem, NYC",
     description:
-      "Harlem flower delivery, Manhattan fee $18. Same-day 5:00–9:00pm ET for brownstones and residences. Order by 4:00pm ET.",
+      "Harlem flower delivery, Manhattan fee $18. Same-day 5:00–9:00pm ET for brownstones and residences. Order by 2:00pm local.",
     h1: "Flower delivery in Harlem.",
     kicker: "Harlem · Manhattan",
     boroughSlug: "manhattan",
@@ -490,7 +490,7 @@ export const marketLandings: MarketLanding[] = [
     details: [
       "Central / Eastside from $16; Westside / Valley $18 (published by area).",
       "Beverly Hills, Santa Monica, and West Hollywood are expansion zones—not fake-local claims.",
-      "Order by 4:00pm PT for same-day City of LA routes.",
+      "Order by 2:00pm PT for same-day City of LA routes.",
     ],
     faqs: [
       {

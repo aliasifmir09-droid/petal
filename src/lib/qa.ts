@@ -12,7 +12,7 @@ export const qaItems: QaItem[] = [
     slug: "same-day-flower-delivery-nyc-five-boroughs",
     question: "Does Petalswift offer same-day flower delivery across all five NYC boroughs?",
     answer:
-      "Yes. Petalswift delivers same-day flowers across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 4:00pm ET. Published borough fees start at $12. Office: 37-68 74th Street, Jackson Heights, NY 11372. Taking orders from May 1, 2027.",
+      "Yes. Petalswift delivers same-day flowers across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 2:00pm local. Published borough delivery $15 under $100 · FREE at $100+. Office: 37-68 74th Street, Jackson Heights, NY 11372. Taking orders from May 1, 2027.",
     borough: "nyc",
     topic: "delivery",
     keywords: ["same-day flower delivery NYC", "five boroughs"],
@@ -21,7 +21,7 @@ export const qaItems: QaItem[] = [
     slug: "manhattan-same-day-flower-delivery",
     question: "How does same-day flower delivery work in Manhattan?",
     answer:
-      "Order Petalswift by 4:00pm ET for same-day Manhattan flower delivery to Midtown, downtown, Uptown, and surrounding neighborhoods. Fees and windows are shown before checkout. Lobby, doorman, and hotel handoffs are supported—ideal for corporate gifts and timed arrivals.",
+      "Order Petalswift by 2:00pm local for same-day Manhattan flower delivery to Midtown, downtown, Uptown, and surrounding neighborhoods. Fees and windows are shown before checkout. Lobby, doorman, and hotel handoffs are supported—ideal for corporate gifts and timed arrivals.",
     borough: "manhattan",
     topic: "delivery",
     keywords: ["Manhattan flower delivery", "same-day Manhattan florist"],
@@ -30,7 +30,7 @@ export const qaItems: QaItem[] = [
     slug: "brooklyn-same-day-flower-delivery",
     question: "Can I get same-day flowers delivered in Brooklyn?",
     answer:
-      "Yes. Petalswift offers same-day flower delivery across Brooklyn—including Williamsburg, Park Slope, Brooklyn Heights, Bushwick, and more—when ordered by 4:00pm ET. Garden-style and lily-free options are popular for brownstones and weekend host gifts.",
+      "Yes. Petalswift offers same-day flower delivery across Brooklyn—including Williamsburg, Park Slope, Brooklyn Heights, Bushwick, and more—when ordered by 2:00pm local. Garden-style and lily-free options are popular for brownstones and weekend host gifts.",
     borough: "brooklyn",
     topic: "delivery",
     keywords: ["Brooklyn flower delivery", "same-day Brooklyn florist"],
@@ -48,7 +48,7 @@ export const qaItems: QaItem[] = [
     slug: "bronx-flower-delivery-same-day",
     question: "Do you deliver same-day flowers to the Bronx?",
     answer:
-      "Yes. Petalswift provides same-day flower delivery in the Bronx when ordered by 4:00pm ET. Delivery fees and windows are published on our NYC delivery page before you pay. Sympathy, congratulations, and family celebration arrangements are frequently requested.",
+      "Yes. Petalswift provides same-day flower delivery in the Bronx when ordered by 2:00pm local. Delivery fees and windows are published on our NYC delivery page before you pay. Sympathy, congratulations, and family celebration arrangements are frequently requested.",
     borough: "bronx",
     topic: "delivery",
     keywords: ["Bronx flower delivery", "same-day Bronx florist"],
@@ -57,7 +57,7 @@ export const qaItems: QaItem[] = [
     slug: "staten-island-flower-delivery",
     question: "Is same-day flower delivery available on Staten Island?",
     answer:
-      "Petalswift delivers to Staten Island with same-day windows when ordered by 4:00pm ET (availability can vary by ZIP and season). Christmas Eve and peak holiday days may require earlier cutoffs—check the delivery page or call (917) 460-5550.",
+      "Petalswift delivers to Staten Island with same-day windows when ordered by 2:00pm local (availability can vary by ZIP and season). Christmas Eve and peak holiday days may require earlier cutoffs—check the delivery page or call (917) 460-5550.",
     borough: "staten-island",
     topic: "delivery",
     keywords: ["Staten Island flower delivery", "Staten Island florist"],
@@ -66,7 +66,7 @@ export const qaItems: QaItem[] = [
     slug: "nyc-flower-delivery-fees",
     question: "How much is flower delivery in NYC with Petalswift?",
     answer:
-      "Delivery fees start from $12 and vary by borough. Exact fee and time window appear after you enter a NYC ZIP—before payment. There are no surprise add-ons for standard five-borough routes.",
+      "Delivery fees start from $15 under $100 (FREE at $100+) and vary by borough. Exact fee and time window appear after you enter a NYC ZIP—before payment. There are no surprise add-ons for standard five-borough routes.",
     borough: "nyc",
     topic: "pricing",
     keywords: ["NYC flower delivery fees", "borough delivery cost"],

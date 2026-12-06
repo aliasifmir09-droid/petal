@@ -57,7 +57,7 @@ export function MarketSeoCopy() {
               <Link href="/los-angeles" className="font-semibold text-leaf hover:underline">
                 Los Angeles flower delivery
               </Link>{" "}
-              — City of Los Angeles neighborhoods, fees from $16, order by 4:00pm PT.
+              — City of Los Angeles neighborhoods, fees from $16, order by 2:00pm PT.
             </li>
             <li>
               <Link href="/nyc" className="font-semibold text-leaf hover:underline">

@@ -107,7 +107,7 @@ export function ProductBuyBox({ product }: { product: Product }) {
         </div>
         <div className="flex justify-between gap-4 border-b border-line pb-2">
           <dt>Pre-delivery photo</dt>
-          <dd className="text-right text-ink">SMS before handoff</dd>
+          <dd className="text-right text-ink">SMS at launch (May 1)</dd>
         </div>
         <div className="flex justify-between gap-4">
           <dt>Best for</dt>
@@ -125,6 +125,14 @@ export function ProductBuyBox({ product }: { product: Product }) {
           label={`Add ${size} · $${details.price}`}
         />
       </div>
+
+      <p className="mt-4 max-w-md text-xs leading-relaxed text-ink-soft">
+        {site.substitutionNotice}{" "}
+        <Link href="/policies#substitution" className="text-leaf hover:underline">
+          Full substitution policy
+        </Link>
+        .
+      </p>
 
       <ul className="mt-6 space-y-2 text-sm text-ink-soft">
         <li>

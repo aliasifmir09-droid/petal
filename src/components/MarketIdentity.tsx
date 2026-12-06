@@ -9,18 +9,17 @@ import { neighborhoodPath, neighborhoods } from "@/lib/neighborhoods";
 import { site } from "@/lib/site";
 
 const newYorkCityOrder = [
+  "midtown",
+  "upper-east-side",
+  "soho",
+  "west-village",
+  "financial-district",
   "astoria",
   "long-island-city",
-  "forest-hills",
-  "flushing",
   "williamsburg",
+  "dumbo",
   "park-slope",
   "brooklyn-heights",
-  "dumbo",
-  "bushwick",
-  "upper-east-side",
-  "upper-west-side",
-  "west-village",
   "chelsea",
   "harlem",
 ] as const;
@@ -29,6 +28,7 @@ function listLabel(slug: string, name: string) {
   if (slug === "upper-east-side") return "the Upper East Side";
   if (slug === "upper-west-side") return "the Upper West Side";
   if (slug === "west-village") return "the West Village";
+  if (slug === "financial-district") return "the Financial District";
   return name;
 }
 
@@ -94,10 +94,11 @@ export function MarketIdentity() {
             Los Angeles Neighborhood Delivery
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-ink-soft md:text-base">
-            We also deliver in the City of Los Angeles via a local LA florist
-            partner. Same-day delivery when ordered by {losAngeles.orderCutoff}{" "}
-            in <LinkedPlaces places={losAngelesPlaces} />. Separate cities such
-            as Beverly Hills and Santa Monica come later.
+            City of Los Angeles coverage maps are live; same-day fulfillment
+            requires a signed local partner. When that partner is live, order by{" "}
+            {losAngeles.orderCutoff} in <LinkedPlaces places={losAngelesPlaces} />.
+            Beverly Hills and Santa Monica are not included.{" "}
+            {site.marketStatus.nationwide}
           </p>
         </div>
         <div>

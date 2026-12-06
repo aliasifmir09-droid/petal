@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     absolute: "Same-Day Flower Delivery Los Angeles | Petalswift",
   },
   description:
-    "Same-day Petalswift flower delivery in the City of Los Angeles. Downtown to Studio City. Order by 4:00pm PT. Fees from $16. Beverly Hills and Santa Monica not included.",
+    "City of Los Angeles coverage from Petalswift—same-day only with a verified local partner. Order by 2:00pm PT. Beverly Hills and Santa Monica not included.",
   alternates: { canonical: "/los-angeles" },
   keywords: [
     "same day flower delivery Los Angeles",
@@ -54,17 +54,21 @@ export default function LosAngelesIndexPage() {
 
       <section className="site-shell pb-12">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          City of Los Angeles · launch market
+          City of Los Angeles · partner required
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          Same-day flower delivery in Los Angeles.
+          Los Angeles same-day—only with a verified local partner.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          {site.officialLine} Petalswift serves the City of Los Angeles only—
-          Beverly Hills and Santa Monica are outside this launch. Same-day LA
-          orders are fulfilled by a local Los Angeles florist partner (not
-          shipped overnight from the Jackson Heights office). Headquarters
-          remains {site.address.streetAddress}, {site.address.addressLocality}.
+          {site.marketStatus.losAngeles} Until that partner is published on this
+          site, these pages are neighborhood coverage maps for planning—not a
+          claim that an LA atelier is already operating. Beverly Hills and Santa
+          Monica are outside City of LA limits. NYC remains the primary market.{" "}
+          {site.officialLine}
+        </p>
+        <p className="mt-4 max-w-2xl rounded-xl border border-line bg-porcelain/70 p-4 text-sm text-ink-soft">
+          What you should see before ordering LA same-day: partner shop name,
+          local photos, hours, and support coverage on this page.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link

@@ -69,18 +69,27 @@ export default function ChristmasPage() {
       />
 
       <section className="site-shell pb-12">
-        <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
+        <p className="mt-0 max-w-3xl rounded-xl border border-line bg-porcelain/70 p-4 text-sm text-ink-soft">
+          Current campaign focus is Mother&apos;s Day {site.mothersDayDate}.
+          Christmas pages stay for seasonal SEO; paid orders still open{" "}
+          {site.ordersStartDate}.{" "}
+          <Link href="/mothers-day" className="font-semibold text-leaf hover:underline">
+            Shop Mother&apos;s Day
+          </Link>
+          .
+        </p>
+        <p className="mt-8 text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
           Christmas florals · Orders from {site.ordersStartDate}
         </p>
         <h1 className="xmas-headline font-display mt-4 max-w-5xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
           Christmas flower delivery across New York City.
         </h1>
         <p className="xmas-summary mt-6 max-w-3xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Petalswift starts taking Christmas orders from {site.ordersStartDate}.
-          Office: {site.address.streetAddress}, {site.address.addressLocality}, NY{" "}
-          {site.address.postalCode}. Same-day holiday bouquets, evergreen
-          centerpieces, hatboxes, and corporate gifts delivered to all five
-          boroughs. Order by {site.orderCutoff} for same-day.
+          Petalswift takes Christmas orders from {site.ordersStartDate} onward
+          for later holiday seasons. Office: {site.address.streetAddress},{" "}
+          {site.address.addressLocality}, NY {site.address.postalCode}. Same-day
+          holiday bouquets use the same cutoffs: order by {site.orderCutoff}{" "}
+          (hand delivery by 7:00pm); Christmas Eve {site.christmasEveCutoff}.
         </p>
         <div className="xmas-ops mt-8 flex flex-wrap gap-3">
           <Link

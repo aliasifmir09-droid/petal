@@ -17,23 +17,25 @@ export const metadata: Metadata = {
 const markets = [
   {
     name: "New York City",
-    site: "6/10",
+    site: "7/10",
     ops: "4/10",
-    problem: "Strong coverage pages; needs reviews, GBP, delivery proof.",
-    next: "Win NYC first — verified reviews, courier photos, corporate accounts.",
+    problem:
+      "Coverage + pricing are clearer; still needs reviews, GBP, and pilot delivery proof.",
+    next: "Win NYC first — 20+ pilot deliveries, verified reviews, courier photos.",
   },
   {
     name: "Los Angeles",
-    site: "5/10",
+    site: "4/10",
     ops: "2/10",
-    problem: "City pages exist; same-day needs a local LA florist partner.",
-    next: "Partner florist + PT support before claiming LA leadership.",
+    problem:
+      "Coverage maps exist, but public partner proof (name, photos, hours) is not live yet.",
+    next: "Signed partner + LA proof before any aggressive LA ads.",
   },
   {
     name: "Nationwide",
-    site: "2/10",
-    ops: "2/10",
-    problem: "No distributed florist network yet.",
+    site: "1/10",
+    ops: "1/10",
+    problem: "Not available. Broad national language is intentionally limited.",
     next: "Expand only after NYC proof and real LA operations.",
   },
 ];
@@ -81,11 +83,17 @@ export default function ReadinessPage() {
           Honest status · {site.name}
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          Strong brand and SEO structure. Not #1 yet.
+          The site must not look more mature than the operation.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Official line (every page, ad, and Google listing must match):{" "}
+          Safest launch position: a new NYC florist with focused same-day
+          service; LA only through a verified local partner. Official line
+          (every page, ad, and Google listing must match):{" "}
           <strong className="text-ink">{site.officialLine}</strong>
+        </p>
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ink-soft">
+          {site.howItWorks} {site.opsMaturity} {site.capacityNote}{" "}
+          {site.laAdCaution}
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link

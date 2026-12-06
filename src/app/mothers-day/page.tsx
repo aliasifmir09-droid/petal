@@ -144,7 +144,7 @@ export default function MothersDayPage() {
             </li>
             <li>
               <strong className="text-ink">Same-day cutoff:</strong>{" "}
-              {site.orderCutoff} (NYC) · 4:00pm PT (Los Angeles)
+              {site.orderCutoff} (NYC) · 2:00pm PT (Los Angeles)
             </li>
             <li>
               <strong className="text-ink">Delivery fees:</strong> from $

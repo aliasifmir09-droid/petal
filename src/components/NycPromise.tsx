@@ -18,9 +18,9 @@ export function NycPromise() {
             Not another wire-service gatherer.
           </h2>
           <p className="mt-6 max-w-xl text-base leading-relaxed text-porcelain/72 md:text-lg">
-            Pre-delivery photos, all-in prices, After-Work Rush until{" "}
-            {site.rushCutoff}, doorman handoffs in water, and humans on SMS—not
-            chatbots.
+            All-in prices, Express until {site.rushCutoff}, doorman handoffs in
+            water, and humans on SMS. Pre-delivery photos and remake SLAs are
+            launch commitments from {site.ordersStartDate}—after pilot testing.
           </p>
         </div>
 

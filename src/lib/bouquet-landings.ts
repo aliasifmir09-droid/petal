@@ -4,15 +4,15 @@ import type { MarketLanding } from "@/lib/market-landings";
 const bothCities =
   "Petalswift delivers in New York City’s five boroughs and in neighborhoods inside the City of Los Angeles. Beverly Hills and Santa Monica are separate cities and are not included.";
 const newYorkCity =
-  "Delivery covers Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Fees start at $12. Order by 4:00pm ET for same-day.";
+  "Delivery covers Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Delivery $15 under $100 · FREE at $100+. Order by 2:00pm local for same-day.";
 const losAngelesCity =
-  "Delivery covers neighborhoods inside the City of Los Angeles, including Downtown, Hollywood, the Eastside, Venice, Brentwood, Sherman Oaks, and Studio City. Beverly Hills and Santa Monica are not included. Order by 4:00pm PT for same-day.";
+  "Delivery covers neighborhoods inside the City of Los Angeles, including Downtown, Hollywood, the Eastside, Venice, Brentwood, Sherman Oaks, and Studio City. Beverly Hills and Santa Monica are not included. Order by 2:00pm PT for same-day.";
 
 function bouquetFaqs(label: string, where: string) {
   return [
     {
       question: `Can I order a ${label} for same-day delivery?`,
-      answer: `Yes. Order by 4:00pm ET in New York City and by 4:00pm PT in Los Angeles. ${where}`,
+      answer: `Yes. Order by 2:00pm local in New York City and by 2:00pm PT in Los Angeles. ${where}`,
     },
     {
       question: `How much does a ${label} cost?`,
@@ -52,7 +52,7 @@ export const bouquetLandings: MarketLanding[] = [
     where: bothCities,
     lead: "Shop flower bouquets composed to order and delivered same-day in New York City and the City of Los Angeles. Classic starts at $78. Order by 4:00pm local time.",
     details: [
-      "Order by 4:00pm ET in New York City and 4:00pm PT in Los Angeles.",
+      "Order by 2:00pm local in New York City and 2:00pm PT in Los Angeles.",
       "Hand-tied bouquets, roses, mixed blooms, and birthday sizes are in this collection.",
       "Call (917) 460-5550 if you need help choosing a size.",
     ],
@@ -87,7 +87,7 @@ export const bouquetLandings: MarketLanding[] = [
     lead: "A bouquet of flowers is the usual gift: color, greenery, and a note, tied so it looks finished on arrival. These are the bunches Petalswift delivers in New York City and Los Angeles.",
     details: [
       "Prices on this page are the bouquet price. Delivery is extra.",
-      "Same-day cutoff is 4:00pm ET and 4:00pm PT.",
+      "Same-day cutoff is 2:00pm local and 2:00pm PT.",
       "Lily-free options are marked on the bouquet.",
     ],
   }),
@@ -95,14 +95,14 @@ export const bouquetLandings: MarketLanding[] = [
     slug: "same-day-flower-bouquet",
     title: "Same-Day Flower Bouquet, NYC and LA",
     description:
-      "Same-day flower bouquet delivery in New York City by 4:00pm ET and in Los Angeles by 4:00pm PT. From $78. Windows shown before you pay.",
+      "Same-day flower bouquet delivery in New York City by 2:00pm local and in Los Angeles by 2:00pm PT. From $78. Windows shown before you pay.",
     h1: "Same-day flower bouquet",
     kicker: "Order by 4:00pm",
     serveBoth: true,
     label: "same-day flower bouquet",
     where: bothCities,
     match: { sameDay: true },
-    lead: "These flower bouquets can go out the same day. Order by 4:00pm ET in New York City or 4:00pm PT in Los Angeles. The afternoon window depends on the borough or Los Angeles area.",
+    lead: "These flower bouquets can go out the same day. Order by 2:00pm local in New York City or 2:00pm PT in Los Angeles. The afternoon window depends on the borough or Los Angeles area.",
     details: [
       "Queens and central Los Angeles windows start at 4:00pm.",
       "Manhattan and westside windows start at 5:00pm.",
@@ -203,15 +203,15 @@ export const bouquetLandings: MarketLanding[] = [
     slug: "flower-bouquet-new-york-city",
     title: "Flower Bouquet Delivery New York City",
     description:
-      "Flower bouquet delivery in New York City. All five boroughs, from $78. Order by 4:00pm ET. Fees from $12.",
+      "Flower bouquet delivery in New York City. All five boroughs, from $78. Order by 2:00pm local. Delivery $15 under $100 · FREE at $100+.",
     h1: "Flower bouquet delivery in New York City",
-    kicker: "Five boroughs · 4:00pm ET",
+    kicker: "Five boroughs · 2:00pm local",
     cityName: "New York City",
     label: "flower bouquet in New York City",
     where: newYorkCity,
     lead: "Flower bouquets for New York City doormen, walk-ups, and office desks. Petalswift delivers across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island.",
     details: [
-      "Order by 4:00pm ET. Christmas Eve is 11:00am ET.",
+      "Order by 2:00pm local. Christmas Eve is 11:00am ET.",
       "Queens delivery starts at $12. Manhattan and the Bronx are $18.",
       "Put the buzzer, suite, or desk name in the note.",
     ],
@@ -220,15 +220,15 @@ export const bouquetLandings: MarketLanding[] = [
     slug: "flower-bouquet-los-angeles",
     title: "Flower Bouquet Delivery Los Angeles",
     description:
-      "Flower bouquet delivery in the City of Los Angeles, from $78. Order by 4:00pm PT. Beverly Hills is not included.",
+      "Flower bouquet delivery in the City of Los Angeles, from $78. Order by 2:00pm PT. Beverly Hills is not included.",
     h1: "Flower bouquet delivery in Los Angeles",
-    kicker: "City of Los Angeles · 4:00pm PT",
+    kicker: "City of Los Angeles · 2:00pm PT",
     cityName: "Los Angeles",
     label: "flower bouquet in Los Angeles",
     where: losAngelesCity,
     lead: "Flower bouquets for the City of Los Angeles: Downtown, Hollywood, the Eastside, Venice, Brentwood, Sherman Oaks, and Studio City. Beverly Hills and Santa Monica are not in this launch.",
     details: [
-      "Order by 4:00pm PT for same-day.",
+      "Order by 2:00pm PT for same-day.",
       "Central and eastside delivery is $16. Westside and the Valley are $18.",
       "Gate codes and walk-street notes belong on the order.",
     ],

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { ContactEmail } from "@/components/ContactEmail";
 import { FloristsStrip } from "@/components/FloristsStrip";
 import { FreshnessGuarantee } from "@/components/FreshnessGuarantee";
+import { HowItWorks } from "@/components/HowItWorks";
 import { JsonLd } from "@/components/JsonLd";
 import { PhotoStrip } from "@/components/PhotoStrip";
 import { atelierPhotos } from "@/lib/ops";
@@ -13,7 +14,7 @@ import { breadcrumbSchema } from "@/lib/structured-data";
 export const metadata: Metadata = {
   title: "About Petalswift",
   description:
-    "Petalswift delivers in New York City and Los Angeles. Office: 37-68 74th Street, Jackson Heights, NY 11372.",
+    "How Petalswift works: NYC florist marketplace from Jackson Heights; LA only with a vetted local partner. Office: 37-68 74th Street, Jackson Heights, NY 11372.",
   alternates: { canonical: "/about" },
 };
 
@@ -36,9 +37,7 @@ export default function AboutPage() {
             A flower brand New York City can trust at a glance.
           </h1>
           <p className="mt-7 text-base leading-relaxed text-ink-soft md:text-lg">
-            Petalswift is a brand of {site.legalName}. We compose with
-            restraint, source for longevity, and deliver in New York City and
-            Los Angeles. Office: {site.address.streetAddress},{" "}
+            {site.howItWorks} Office: {site.address.streetAddress},{" "}
             {site.address.addressLocality}, {site.address.addressRegion}{" "}
             {site.address.postalCode}.
           </p>
@@ -90,6 +89,8 @@ export default function AboutPage() {
           />
         </div>
       </section>
+
+      <HowItWorks />
 
       <div id="florists">
         <FloristsStrip />

@@ -92,7 +92,7 @@ export const boroughs: Borough[] = [
     blurb:
       "From Midtown boardrooms to West Village stoops, Petalswift delivers composed bouquets across Manhattan the same day—fresh stems, careful handoff.",
     seoExtra:
-      "Order Christmas and everyday flower delivery in Manhattan with clear delivery fees, SMS tracking, and lobby-ready presentation.",
+      "Order same-day and scheduled flower delivery in Manhattan with clear delivery fees, SMS tracking, and lobby-ready presentation.",
     heroImage:
       "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1600&q=80",
     neighborhoods: [
@@ -195,7 +195,7 @@ export const boroughs: Borough[] = [
     blurb:
       "Petalswift delivers composed bouquets across Staten Island with the same freshness and care as our Manhattan atelier work.",
     seoExtra:
-      "Staten Island flower delivery with transparent fees, next-day reliability, and Christmas Eve windows when ordered early.",
+      "Staten Island flower delivery with transparent fees, next-day reliability, and early cutoffs on peak holidays.",
     heroImage:
       "https://images.unsplash.com/photo-1563241527-3004b7be0ffd?auto=format&fit=crop&w=1600&q=80",
     neighborhoods: [

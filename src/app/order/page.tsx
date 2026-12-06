@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ContactEmail } from "@/components/ContactEmail";
+import { HowItWorks } from "@/components/HowItWorks";
 import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/lib/site";
 import {
@@ -68,10 +69,12 @@ export default function OrderPage() {
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
           {site.officialLine} Same-day bouquets, Mother&apos;s Day gifts, and
-          corporate deliveries. Browse the site now; checkout opens on launch day.
-          NYC is the primary market; Los Angeles same-day uses a local partner
-          florist inside the city.
+          corporate deliveries. Browse now; checkout opens on launch day. NYC is
+          the primary market. {site.marketStatus.losAngeles}
         </p>
+        <div className="mt-8">
+          <HowItWorks compact />
+        </div>
         <div className="mt-8 flex flex-wrap gap-3">
           <a
             href={`tel:${site.phone}`}

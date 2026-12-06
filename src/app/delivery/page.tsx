@@ -43,12 +43,15 @@ export default function DeliveryPage() {
           Simple delivery—$15, free at ${FREE_DELIVERY_THRESHOLD}+, or Express.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          {site.officialLine} Zero relay or “service” fees. Pre-delivery bouquet
-          photo via SMS on every hand delivery.{" "}
+          {site.officialLine} Zero relay or “service” fees.{" "}
           <Link href="/cart" className="font-semibold text-leaf hover:underline">
             See options in checkout
           </Link>
           .
+        </p>
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ink-soft">
+          {site.capacityNote} Exact same-day availability is confirmed after ZIP
+          entry. {site.opsMaturity}
         </p>
       </section>
 

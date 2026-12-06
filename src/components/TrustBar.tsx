@@ -7,23 +7,23 @@ import { site } from "@/lib/site";
 
 const items = [
   {
-    title: "Pre-delivery photo",
-    body: site.preDeliveryPhoto,
-    href: "/nyc-edge#pre-delivery-photo",
-  },
-  {
     title: "Clear delivery pricing",
     body: `$${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD}. FREE at $${FREE_DELIVERY_THRESHOLD}+. No relay fees.`,
     href: "/delivery",
   },
   {
-    title: "Express until 6:30pm",
-    body: `Order by ${site.orderCutoff} standard · Express / Evening Rush until ${site.rushCutoff}.`,
+    title: "Cutoffs you can trust",
+    body: `Order by ${site.orderCutoff} for hand delivery by 7:00pm · Express until ${site.rushCutoff}.`,
     href: "/delivery",
   },
   {
+    title: "Launch commitments",
+    body: "Pre-delivery photo + SMS updates start with paid orders May 1—after pilot testing.",
+    href: "/readiness",
+  },
+  {
     title: "Human SMS support",
-    body: `Text ${site.phoneDisplay} · 3-hour Freshness Promise remake.`,
+    body: `Text ${site.phoneDisplay} · Freshness remake when capacity allows.`,
     href: "/nyc-edge#human-support",
   },
 ];

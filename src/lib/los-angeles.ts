@@ -5,7 +5,7 @@ export const losAngeles = {
   name: "Los Angeles",
   region: "CA",
   path: "/los-angeles",
-  orderCutoff: "4:00pm PT",
+  orderCutoff: "2:00pm PT",
   christmasEveCutoff: "11:00am PT",
 } as const;
 
@@ -40,7 +40,7 @@ export const laAreas: LaArea[] = [
     blurb:
       "Downtown towers, Hollywood buildings, Koreatown residences, and Mid-Wilshire apartments—Petalswift delivers composed bouquets inside the City of Los Angeles.",
     seoExtra:
-      "Central Los Angeles delivery is $16, with a same-day window of 4:00–8:00pm PT when you order by 4:00pm PT.",
+      "Central Los Angeles delivery is $16, with a same-day window of 4:00–8:00pm PT when you order by 2:00pm PT.",
     fee: 16,
     sameDayWindow: "4:00–8:00pm PT",
     nextDayWindow: "10:00am–6:00pm PT",
@@ -52,7 +52,7 @@ export const laAreas: LaArea[] = [
     blurb:
       "Silver Lake, Echo Park, Los Feliz, and Highland Park—hillside houses and walk-ups with clear buzzer notes.",
     seoExtra:
-      "Eastside delivery is $16. Same-day window 4:00–8:00pm PT. Order by 4:00pm PT.",
+      "Eastside delivery is $16. Same-day window 4:00–8:00pm PT. Order by 2:00pm PT.",
     fee: 16,
     sameDayWindow: "4:00–8:00pm PT",
     nextDayWindow: "10:00am–6:00pm PT",
@@ -64,7 +64,7 @@ export const laAreas: LaArea[] = [
     blurb:
       "Venice, Brentwood, and Westwood are inside the City of Los Angeles. Petalswift hands off bouquets with building notes and a published Westside fee.",
     seoExtra:
-      "Westside delivery is $18. Same-day window 5:00–9:00pm PT when ordered by 4:00pm PT.",
+      "Westside delivery is $18. Same-day window 5:00–9:00pm PT when ordered by 2:00pm PT.",
     fee: 18,
     sameDayWindow: "5:00–9:00pm PT",
     nextDayWindow: "10:00am–7:00pm PT",
@@ -76,7 +76,7 @@ export const laAreas: LaArea[] = [
     blurb:
       "Sherman Oaks and Studio City are in the City of Los Angeles. Petalswift delivers there with a Valley fee and a same-day window.",
     seoExtra:
-      "Valley delivery is $18. Same-day window 5:00–9:00pm PT. Order by 4:00pm PT.",
+      "Valley delivery is $18. Same-day window 5:00–9:00pm PT. Order by 2:00pm PT.",
     fee: 18,
     sameDayWindow: "5:00–9:00pm PT",
     nextDayWindow: "11:00am–6:00pm PT",
@@ -94,7 +94,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
       "Lofts and hotel desks in Downtown Los Angeles—high-intent searches for no-hidden-fee same-day hand delivery. Name the front desk and the unit so the first handoff sticks. City of LA partner fulfillment only.",
     tips: [
       "Include the building name and suite.",
-      "Order by 4:00pm PT for same-day Downtown delivery.",
+      "Order by 2:00pm PT for same-day Downtown delivery.",
       "Central Los Angeles fee is $16—published before pay, no relay fees.",
       "Hotel amenity sends: guest name as registered + hold at front desk.",
     ],
@@ -126,7 +126,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
     tips: [
       "List the tower and the apartment number.",
       "Celebrations and congratulations are common.",
-      "Order by 4:00pm PT.",
+      "Order by 2:00pm PT.",
     ],
     landmarks: ["Wilshire towers", "Residential high-rises", "Local celebrations"],
   },
@@ -157,7 +157,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
       "Add stair or gate details for the first attempt.",
       "Garden-style bouquets are a frequent host gift.",
       "Eastside fee is $16—no relay or service fees.",
-      "Order by 4:00pm PT for same-day Silver Lake delivery.",
+      "Order by 2:00pm PT for same-day Silver Lake delivery.",
     ],
     landmarks: ["Reservoir streets", "Hillside houses", "Sunset-adjacent homes"],
   },
@@ -171,7 +171,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
       "Walk-ups around Echo Park. A buzzer and floor number keep the handoff short.",
     tips: [
       "Walk-ups need a floor and buzzer.",
-      "Order by 4:00pm PT for same-day.",
+      "Order by 2:00pm PT for same-day.",
       "Window 4:00–8:00pm PT.",
     ],
     landmarks: ["Echo Park streets", "Walk-up residences", "Local houses"],
@@ -187,7 +187,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
     tips: [
       "Courtyard gates need a code.",
       "Anniversary and host gifts are common.",
-      "Same-day cutoff is 4:00pm PT.",
+      "Same-day cutoff is 2:00pm PT.",
     ],
     landmarks: ["Los Feliz Boulevard area", "Hillside homes", "Courtyard apartments"],
   },
@@ -198,7 +198,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
     listLabel: "Highland Park",
     headline: "Highland Park flower delivery, same day.",
     blurb:
-      "Houses in Highland Park, inside the City of Los Angeles. Petalswift delivers same-day when you order by 4:00pm PT.",
+      "Houses in Highland Park, inside the City of Los Angeles. Petalswift delivers same-day when you order by 2:00pm PT.",
     tips: [
       "House numbers and porch notes help the courier.",
       "Eastside fee $16.",
@@ -216,7 +216,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
       "Walk streets and small buildings in Venice. This is the City of Los Angeles, not a separate beach city. Westside fee is $18.",
     tips: [
       "Add the walk-street or gate if there is one.",
-      "Order by 4:00pm PT.",
+      "Order by 2:00pm PT.",
       "Window 5:00–9:00pm PT.",
     ],
     landmarks: ["Walk streets", "Abbot Kinney area homes", "Canals-adjacent houses"],
@@ -232,7 +232,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
     tips: [
       "Gated entries need a code or a call box name.",
       "Signature and Grand sizes suit these rooms.",
-      "Same-day window 5:00–9:00pm PT when ordered by 4:00pm PT.",
+      "Same-day window 5:00–9:00pm PT when ordered by 2:00pm PT.",
       "Beverly Hills and Santa Monica are adjacent expansion zones—not claimed live yet.",
     ],
     landmarks: ["Residential streets", "Gated houses", "Family homes"],
@@ -247,7 +247,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
       "Apartments and offices in Westwood. Name the desk and the unit. Westside delivery is $18.",
     tips: [
       "Office floors need a suite number.",
-      "Order by 4:00pm PT for same-day.",
+      "Order by 2:00pm PT for same-day.",
       "Lily-free options are listed in the catalog.",
     ],
     landmarks: ["Village apartments", "Office suites", "Residential towers"],
@@ -262,7 +262,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
       "Sherman Oaks is in the City of Los Angeles. Houses and condos here use the Valley fee of $18.",
     tips: [
       "Add a gate or buzzer when the building has one.",
-      "Order by 4:00pm PT.",
+      "Order by 2:00pm PT.",
       "Window 5:00–9:00pm PT.",
     ],
     landmarks: ["Ventura Boulevard area", "Residential streets", "Condo buildings"],
@@ -278,7 +278,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
     tips: [
       "Courtyard codes belong in the note.",
       "Host gifts and birthdays are typical.",
-      "Same-day cutoff 4:00pm PT.",
+      "Same-day cutoff 2:00pm PT.",
     ],
     landmarks: ["Ventura corridor homes", "Courtyard buildings", "Hillside streets"],
   },
@@ -344,9 +344,9 @@ export const laMarketLandings: MarketLanding[] = [
     slug: "same-day-flower-delivery-los-angeles",
     title: "Same-Day Flower Delivery Los Angeles",
     description:
-      "Same-day flower delivery in the City of Los Angeles. Order by 4:00pm PT. Central and Eastside from $16; Westside and the Valley $18.",
+      "Same-day flower delivery in the City of Los Angeles. Order by 2:00pm PT. Central and Eastside from $16; Westside and the Valley $18.",
     h1: "Same-day flower delivery in Los Angeles.",
-    kicker: "City of Los Angeles · order by 4:00pm PT",
+    kicker: "City of Los Angeles · order by 2:00pm PT",
     cityName: "Los Angeles",
     lead: `${site.officialLine} Same-day Los Angeles orders are fulfilled by a local LA florist partner—not shipped overnight from Queens. Fees are published by area before you pay.`,
     details: [
@@ -395,7 +395,7 @@ export const laMarketLandings: MarketLanding[] = [
     cityName: "Los Angeles",
     lead: "If the address is in the City of Los Angeles, check the ZIP. Hollywood 90028, Echo Park 90026, Venice 90291, and Studio City 91604 are in the launch. Beverly Hills 90210 is a different city and is not in range yet.",
     details: [
-      "Same-day when ordered by 4:00pm PT.",
+      "Same-day when ordered by 2:00pm PT.",
       "The delivery checker names the area and the fee.",
       "More cities, then nationwide, come after New York City and Los Angeles.",
     ],
@@ -413,7 +413,7 @@ export const laMarketLandings: MarketLanding[] = [
     lead: "Lofts and hotels in Downtown Los Angeles. Put the building name and suite in the note. The central fee is $16.",
     details: [
       "ZIPs include 90012, 90013, 90014, 90015, and 90017.",
-      "Order by 4:00pm PT for same-day.",
+      "Order by 2:00pm PT for same-day.",
       "Window 4:00–8:00pm PT.",
     ],
   },
@@ -421,7 +421,7 @@ export const laMarketLandings: MarketLanding[] = [
     slug: "flower-delivery-hollywood-los-angeles",
     title: "Flower Delivery Hollywood",
     description:
-      "Hollywood flower delivery inside the City of Los Angeles. Fee $16. Same-day 4:00–8:00pm PT. Order by 4:00pm PT.",
+      "Hollywood flower delivery inside the City of Los Angeles. Fee $16. Same-day 4:00–8:00pm PT. Order by 2:00pm PT.",
     h1: "Flower delivery in Hollywood.",
     kicker: "Hollywood · Los Angeles",
     cityName: "Los Angeles",
@@ -438,7 +438,7 @@ export const laMarketLandings: MarketLanding[] = [
     slug: "flower-delivery-silver-lake-los-angeles",
     title: "Flower Delivery Silver Lake",
     description:
-      "Silver Lake flower delivery, Eastside Los Angeles. Fee $16. Tell us about stairs and gates. Order by 4:00pm PT.",
+      "Silver Lake flower delivery, Eastside Los Angeles. Fee $16. Tell us about stairs and gates. Order by 2:00pm PT.",
     h1: "Flower delivery in Silver Lake.",
     kicker: "Silver Lake · Eastside",
     cityName: "Los Angeles",
@@ -447,7 +447,7 @@ export const laMarketLandings: MarketLanding[] = [
     lead: "Hillside houses in Silver Lake. Stairs and gates go in the delivery note. Eastside fee is $16.",
     details: [
       "90039 is the usual Silver Lake ZIP in this launch.",
-      "Order by 4:00pm PT.",
+      "Order by 2:00pm PT.",
       "Window 4:00–8:00pm PT.",
     ],
   },
@@ -465,7 +465,7 @@ export const laMarketLandings: MarketLanding[] = [
     details: [
       "90291 is in range.",
       "Add the walk-street or gate.",
-      "Order by 4:00pm PT for the 5:00–9:00pm PT window.",
+      "Order by 2:00pm PT for the 5:00–9:00pm PT window.",
     ],
   },
   {
@@ -482,14 +482,14 @@ export const laMarketLandings: MarketLanding[] = [
     details: [
       "91423 and 91403 are in range.",
       "Add a gate code when there is one.",
-      "Order by 4:00pm PT.",
+      "Order by 2:00pm PT.",
     ],
   },
   {
     slug: "flower-delivery-studio-city",
     title: "Flower Delivery Studio City",
     description:
-      "Studio City flower delivery, City of Los Angeles. Fee $18. Same-day 5:00–9:00pm PT when ordered by 4:00pm PT.",
+      "Studio City flower delivery, City of Los Angeles. Fee $18. Same-day 5:00–9:00pm PT when ordered by 2:00pm PT.",
     h1: "Flower delivery in Studio City.",
     kicker: "Studio City · Valley",
     cityName: "Los Angeles",
@@ -499,7 +499,7 @@ export const laMarketLandings: MarketLanding[] = [
     details: [
       "91604 and 91602 are in range.",
       "Courtyard codes belong in the note.",
-      "Same-day cutoff is 4:00pm PT.",
+      "Same-day cutoff is 2:00pm PT.",
     ],
   },
 ];

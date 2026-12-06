@@ -66,25 +66,38 @@ export const site = {
     "Orders open May 1, 2027. Standard same-day by 2:00pm local (hand delivery by 7:00pm). Express / Evening Rush until 6:30pm local. Free delivery on orders $100+.",
   /** Honest market status for trust + SEO (no overclaim). */
   marketStatus: {
-    nyc: "Primary market — five-borough same-day from the Queens office once orders open.",
+    nyc: "Primary market — five-borough same-day from our Jackson Heights, Queens office once orders open.",
     losAngeles:
-      "Second launch market — City of Los Angeles only. Same-day LA sends require a local LA florist partner; they are not shipped overnight from Jackson Heights.",
+      "Second launch market — City of Los Angeles only. Same-day LA sends require a signed local LA florist partner with published shop name, photos, and hours. Not shipped overnight from Jackson Heights.",
     nationwide:
-      "Not available yet. More cities after NYC proof and a real LA partner network.",
+      "Not available yet. Currently focused on NYC. Los Angeles launches only with a verified local partner. Nationwide delivery is not available.",
   },
+  /** Ops-only caution — keep on /readiness, not customer heroes. */
+  laAdCaution:
+    "Do not run aggressive LA advertising until a signed partner publishes name, photos, hours, and backup coverage.",
+  /** One-sentence business model — use on about, homepage, order. */
+  howItWorks:
+    "Petalswift is a florist marketplace brand of AJ Fashion Inc.: NYC orders are composed to Petalswift recipes from our Jackson Heights office and partner shops; LA same-day routes only to a vetted local City of Los Angeles florist partner when one is live. Every bouquet follows Petalswift quality, packaging, and delivery standards.",
+  /** Honest ops maturity — promises are launch commitments, not proven at scale yet. */
+  opsMaturity:
+    "Pre-delivery photos, SMS updates, and the 3-hour Freshness Promise are launch commitments for orders from May 1, 2027. They are tested in pilot runs before paid ads scale—not claimed as years of proven volume.",
+  substitutionNotice:
+    "Flowers may vary seasonally. We preserve the pictured color story, style, and value. We contact you before major substitutions on named hero stems.",
+  capacityNote:
+    "Same-day capacity is limited by borough and partner availability. When a ZIP or rush window is full, we stop offering that option rather than accept orders we cannot fulfill.",
   priceValidUntil: "2027-12-31",
   ogImage:
     "https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1200&q=80",
   googleBusinessUrl:
     "https://www.google.com/maps/search/?api=1&query=Petalswift+37-68+74th+Street+Jackson+Heights+NY+11372",
   freshnessGuarantee:
-    "100% Freshness Promise: if flowers arrive damaged or below our standard, contact us immediately—we remake within three hours using a same-borough backup florist when capacity allows (or refund/credit). Photo claims still accepted within 24 hours.",
+    "100% Freshness Promise (from May 1, 2027 orders): if flowers arrive damaged or below our standard, contact us immediately—we remake within three hours using a same-borough backup florist when capacity allows (or refund/credit). Photo claims still accepted within 24 hours.",
   smsSupportNote:
     "Text or call (917) 460-5550 from your order confirmation—a human answers during delivery hours. No chatbot walls for delivery issues.",
   noServiceFees:
     "Zero relay or vague “service” fees. Under $100: flat $15 same-day hand delivery. $100+: FREE same-day. Express / Evening Rush +$20 (total $35 under $100). Tax shown before pay. No holiday surge markups.",
   preDeliveryPhoto:
-    "Partner florists upload a photo of your finished bouquet before dispatch; we SMS it to you on the way.",
+    "From launch: partner florists upload a photo of your finished bouquet before dispatch; we SMS it to you on the way. This is a launch commitment after pilot testing—not claimed as years of proven volume.",
   paymentMethods: ["Visa", "Mastercard", "Amex", "Apple Pay", "Google Pay"] as const,
   deliveryFeeFrom: 15,
   freeDeliveryThreshold: 100,

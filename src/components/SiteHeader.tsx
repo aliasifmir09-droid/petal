@@ -9,18 +9,19 @@ import { site } from "@/lib/site";
 
 const departments = [
   { href: "/mothers-day", label: "Mother’s Day" },
+  { href: "/categories", label: "Categories" },
   { href: "/arrangements", label: "All flowers" },
+  { href: "/flowers/roses", label: "Roses" },
   { href: "/occasions/birthday", label: "Birthday" },
   { href: "/occasions/anniversary", label: "Anniversary" },
-  { href: "/occasions/sympathy", label: "Sympathy" },
+  { href: "/occasions/romance", label: "Romance" },
+  { href: "/styles/gift-box", label: "Flowers in a box" },
   { href: "/styles/hatbox", label: "Hatboxes" },
-  { href: "/styles/lily-free", label: "Lily-free" },
+  { href: "/for/her", label: "For her" },
   { href: "/delivery", label: "Same-day" },
   { href: "/nyc", label: "NYC boroughs" },
   { href: "/sell", label: "Sell on Petalswift" },
   { href: "/blog", label: "Blog" },
-  { href: "/qa", label: "Q&A" },
-  { href: "/sizes", label: "Sizes" },
 ];
 
 export function SiteHeader() {

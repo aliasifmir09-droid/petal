@@ -7,7 +7,7 @@ import { breadcrumbSchema } from "@/lib/structured-data";
 export const metadata: Metadata = {
   title: "Classic, Signature & Grand Bouquet Sizes Explained",
   description:
-    "Understand Petalswift Classic, Signature, and Grand pricing—stem counts, best-fit rooms, and when to choose each NYC bouquet size.",
+    "Petalswift Classic, Signature, and Grand all-in NYC pricing—stem counts, delivery included in the floor, zero service fees, no holiday surges.",
   alternates: { canonical: "/sizes" },
 };
 

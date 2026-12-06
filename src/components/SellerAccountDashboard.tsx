@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { FormEvent, useEffect, useState } from "react";
+import { sellerDispatchChecklist } from "@/lib/ops";
 import {
   PLATFORM_COMMISSION_PERCENT,
   SELLER_STORAGE_KEY,
@@ -10,6 +11,7 @@ import {
   type SellerAccount,
   type SellerListingDraft,
 } from "@/lib/sellers";
+import { site } from "@/lib/site";
 
 function loadAccount(): SellerAccount | null {
   try {
@@ -255,6 +257,49 @@ export function SellerAccountDashboard() {
             ) : null}
           </div>
         ) : null}
+      </section>
+
+      <section className="rounded-xl border border-leaf/25 bg-leaf/5 p-6 md:p-8">
+        <h2 className="font-display text-3xl text-ink">Dispatch checklist (required)</h2>
+        <p className="mt-3 max-w-2xl text-sm text-ink-soft">
+          Before any courier leaves: upload the finished bouquet photo so buyers
+          get an SMS of the real arrangement. This is how we beat wire-service
+          bait-and-switch. After-Work Rush capacity closes at {site.rushCutoff}.
+        </p>
+        <ol className="mt-6 list-decimal space-y-2 pl-5 text-sm text-ink">
+          {sellerDispatchChecklist.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ol>
+        <label className="mt-6 block text-sm">
+          <span className="font-semibold text-ink">
+            Practice upload · pre-delivery photo
+          </span>
+          <input
+            type="file"
+            accept="image/*"
+            className="mt-2 block w-full text-sm text-ink-soft file:mr-3 file:rounded-full file:border-0 file:bg-leaf file:px-4 file:py-2 file:text-sm file:text-porcelain"
+            onChange={(e) => {
+              const file = e.target.files?.[0];
+              if (!file || !account) return;
+              const next = {
+                ...account,
+                shop: {
+                  ...account.shop,
+                  // local practice flag until live order API exists
+                  specialties: account.shop.specialties.includes("Pre-delivery photos")
+                    ? account.shop.specialties
+                    : [...account.shop.specialties, "Pre-delivery photos"],
+                },
+              };
+              persist(next);
+            }}
+          />
+          <span className="mt-2 block text-xs text-ink-soft">
+            Stored as a seller practice step in this browser until live order
+            routing ships. Production will block “release to courier” without a photo.
+          </span>
+        </label>
       </section>
 
       <section className="grid gap-8 lg:grid-cols-[0.95fr_1.05fr]">

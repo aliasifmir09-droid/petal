@@ -272,6 +272,16 @@ export const opsChecklist = [
     due: "Feb 2027",
   },
   {
+    item: "Enforce pre-delivery photo gate + SMS; After-Work Rush partners to 6:30pm ET",
+    owner: "Ops",
+    due: "Apr 2027",
+  },
+  {
+    item: "All-in NYC tier pricing live at checkout (zero service/relay fees; no holiday surge)",
+    owner: "Web",
+    due: "Apr 2027",
+  },
+  {
     item: "Instagram + Facebook live; fill site.sameAs",
     owner: "Brand",
     due: "Mar 2027",

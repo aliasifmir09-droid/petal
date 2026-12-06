@@ -13,6 +13,8 @@ export type SizeTier = {
   bestFor: string;
   priceFrom: number;
   priceTo: number;
+  /** All-in floor including Queens delivery — no separate “service” fee. */
+  allInFrom: number;
   details: string;
 };
 
@@ -112,8 +114,9 @@ export const sizeTiers: SizeTier[] = [
     bestFor: "Desks, studio apartments, thoughtful everyday gifts",
     priceFrom: 72,
     priceTo: 98,
+    allInFrom: 84,
     details:
-      "A composed hand-tied or compact arrangement with a clear color story—enough presence for a table without overwhelming a small room.",
+      "A composed hand-tied or compact arrangement with a clear color story—enough presence for a table without overwhelming a small room. All-in from $84 includes Queens delivery; other boroughs show the flat fee before pay. No relay fees.",
   },
   {
     name: "Signature",
@@ -121,8 +124,9 @@ export const sizeTiers: SizeTier[] = [
     bestFor: "Birthdays, host gifts, most NYC apartments and offices",
     priceFrom: 98,
     priceTo: 138,
+    allInFrom: 110,
     details:
-      "Our most-ordered tier: fuller volume, richer texture, and a vase-ready silhouette that reads as intentional the moment it arrives.",
+      "Our most-ordered tier: fuller volume, richer texture, and a vase-ready silhouette that reads as intentional the moment it arrives. All-in from $110 includes Queens delivery—zero surprise service fees.",
   },
   {
     name: "Grand",
@@ -130,8 +134,9 @@ export const sizeTiers: SizeTier[] = [
     bestFor: "Anniversaries, lobbies, Christmas tables, corporate clients",
     priceFrom: 138,
     priceTo: 188,
+    allInFrom: 150,
     details:
-      "Statement scale—taller greens, denser blooms, or centerpiece construction designed for dining tables, hotel suites, and client gifting.",
+      "Statement scale—taller greens, denser blooms, or centerpiece construction designed for dining tables, hotel suites, and client gifting. All-in from $150 includes Queens delivery; holiday arrangement prices stay honest (no wire-style surge).",
   },
 ];
 
@@ -225,13 +230,35 @@ export const policies: PolicySection[] = [
   },
   {
     slug: "freshness",
-    title: "Freshness guarantee",
-    summary: "Composed to order from morning stems—built to last.",
+    title: "100% Freshness Promise",
+    summary: "In water, composed to order—with a 3-hour remake SLA.",
     points: [
-      "Arrangements are composed the day of delivery whenever same-day is selected.",
-      "We select stems for vase life; with basic care, most bouquets hold beautifully for 5–7 days.",
-      "If your flowers arrive damaged or significantly below our quality standard, contact us within 24 hours with a photo and we will arrange a replacement or appropriate resolution.",
-      "Include care: trim stems, fresh water daily, keep away from heat vents and direct midday sun.",
+      "Arrangements are composed the day of delivery whenever same-day is selected—never overnight dry-boxed stems.",
+      "Partner florists upload a pre-delivery photo before dispatch; we SMS it to you on the way.",
+      "If flowers arrive damaged or below standard, contact us immediately. We remake within three hours using a same-borough backup florist when capacity allows—or refund/credit.",
+      "Photo claims are still accepted within 24 hours. Care: trim stems, fresh water daily, keep away from heat vents and direct midday sun.",
+    ],
+  },
+  {
+    slug: "pricing",
+    title: "All-in pricing — zero service fees",
+    summary: "No relay fees. No holiday arrangement surges.",
+    points: [
+      "Every checkout shows bouquet price + flat borough delivery before pay—never a vague relay or “service” line.",
+      "Queens guide floors on /nyc-edge fold the $12 delivery into the example total; Manhattan–SI add their published flat fee.",
+      "Arrangement prices stay honest year-round—no quiet holiday surges on the same design.",
+      "Sales tax is calculated and shown before payment.",
+    ],
+  },
+  {
+    slug: "rush",
+    title: "After-Work Rush delivery",
+    summary: "2-hour rush for orders placed by 6:30pm ET.",
+    points: [
+      "Standard same-day closes at 4:00pm ET across five boroughs.",
+      "After-Work Rush: order by 6:30pm ET for 2-hour delivery when a late-open partner has capacity (Manhattan, Brooklyn, Queens first).",
+      "Any rush add-on is a published line item shown before pay—never a hidden “service” fee.",
+      "If rush capacity is full, we offer the next available window or a free upgrade to next-day morning when possible.",
     ],
   },
   {
@@ -256,12 +283,24 @@ export const policies: PolicySection[] = [
   },
   {
     slug: "recipient-not-home",
-    title: "Recipient-not-home policy",
-    summary: "Doormen, lobbies, and safe handoff instructions come first.",
+    title: "NYC doorstep & doorman handoffs",
+    summary: "In water. Logged with concierge—or call the walk-up.",
     points: [
       "Add doorman, buzzer, office suite, and leave-with-neighbor instructions at checkout.",
+      "Couriers log high-rise concierge handoffs or call recipients at walk-ups—flowers are not left on freezing stoops or in hot lobbies in dry boxes.",
+      "Arrangements travel in water (vase or water-filled wrap), composed minutes before arrival by a neighborhood florist.",
       "If no one is available, we follow your notes, leave with building staff when allowed, or briefly hold for a same-day redelivery attempt.",
-      "Failed attempts caused by unreachable addresses or blocked access after a completed courier trip are not automatic refunds; we will still help reschedule.",
+    ],
+  },
+  {
+    slug: "human-support",
+    title: "Human support (SMS & phone)",
+    summary: "Text a person—not a refund chatbot.",
+    points: [
+      "Text or call (917) 460-5550 from your order confirmation during delivery hours.",
+      "Use SMS for quick fixes: recipient not home, card message edit, doorman code update.",
+      "Quality issues route to a human who can trigger the 3-hour Freshness Promise remake.",
+      "We do not hide behind automated chatbots that refuse remakes for damaged flowers.",
     ],
   },
   {
@@ -380,12 +419,21 @@ export const notificationChannels = [
     id: "email",
     name: "Email updates",
     description:
-      "Order confirmation, composition started, out-for-delivery, and delivered receipts to your inbox.",
+      "Order confirmation, pre-delivery bouquet photo, out-for-delivery, and delivered receipts to your inbox.",
   },
   {
     id: "sms",
-    name: "SMS updates",
+    name: "SMS updates + human text line",
     description:
-      "Short texts for delivery window, courier en route, and successful handoff. US mobile numbers only.",
+      "Pre-delivery bouquet photo, courier en route, handoff confirmation—and reply to the same number for human support during delivery hours. US mobile numbers only.",
   },
+] as const;
+
+/** Seller portal gate before courier release. */
+export const sellerDispatchChecklist = [
+  "Compose arrangement in water (vase or water vial)—never dry-box for NYC same-day",
+  "Upload pre-delivery photo of the finished Classic / Signature / Grand bouquet",
+  "Confirm card message spelling",
+  "Confirm doorman / buzzer / walk-up call notes",
+  "Release to courier only after photo upload succeeds",
 ] as const;

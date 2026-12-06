@@ -8,7 +8,7 @@ import { breadcrumbSchema } from "@/lib/structured-data";
 export const metadata: Metadata = {
   title: "Email & SMS Order Updates",
   description:
-    "Get Petalswift NYC flower order updates by email and SMS—confirmation, out for delivery, and handoff notifications.",
+    "Petalswift email and SMS: pre-delivery bouquet photo, courier en route, handoff—and text a human during delivery hours.",
   alternates: { canonical: "/updates" },
 };
 
@@ -30,12 +30,12 @@ export default function UpdatesPage() {
           Email and SMS order updates.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Every Petalswift delivery includes proactive updates so you are not
-          guessing where the bouquet is. Prefer phone? Call{" "}
+          Every delivery includes the pre-dispatch bouquet photo by SMS, then
+          courier and handoff texts. Need a human? Text or call{" "}
           <a href={`tel:${site.phone}`} className="text-leaf hover:underline">
             {site.phoneDisplay}
-          </a>
-          .
+          </a>{" "}
+          during delivery hours—no chatbot walls.
         </p>
       </section>
 

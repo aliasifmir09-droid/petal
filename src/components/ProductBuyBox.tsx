@@ -97,8 +97,14 @@ export function ProductBuyBox({ product }: { product: Product }) {
           <dd className="max-w-[18rem] text-right text-ink">{details.vaseNote}</dd>
         </div>
         <div className="flex justify-between gap-4 border-b border-line pb-2">
-          <dt>Same-day cutoff</dt>
-          <dd className="text-right text-ink">{site.orderCutoff}</dd>
+          <dt>Same-day / rush</dt>
+          <dd className="text-right text-ink">
+            {site.orderCutoff} · rush {site.rushCutoff}
+          </dd>
+        </div>
+        <div className="flex justify-between gap-4 border-b border-line pb-2">
+          <dt>Pre-delivery photo</dt>
+          <dd className="text-right text-ink">SMS before handoff</dd>
         </div>
         <div className="flex justify-between gap-4">
           <dt>Best for</dt>
@@ -141,7 +147,11 @@ export function ProductBuyBox({ product }: { product: Product }) {
           </Link>
           {" · "}
           <Link href="/policies#freshness" className="text-leaf hover:underline">
-            Freshness guarantee
+            100% Freshness Promise
+          </Link>
+          {" · "}
+          <Link href="/nyc-edge" className="text-leaf hover:underline">
+            NYC edge
           </Link>
           {" · "}
           <Link href="/updates" className="text-leaf hover:underline">

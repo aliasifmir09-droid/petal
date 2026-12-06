@@ -11,19 +11,19 @@ export function FreshnessGuarantee({ compact = false }: { compact?: boolean }) {
       }
     >
       <p className="text-[0.7rem] font-semibold uppercase tracking-[0.18em] text-leaf">
-        Freshness guarantee
+        100% Freshness Promise
       </p>
       <p className={`mt-3 leading-relaxed text-ink ${compact ? "text-sm" : "text-base"}`}>
         {site.freshnessGuarantee}
       </p>
       <p className="mt-3 text-sm text-ink-soft">
-        Call{" "}
-        <a href={`tel:${site.phone}`} className="font-semibold text-leaf hover:underline">
-          {site.phoneDisplay}
-        </a>{" "}
-        or see{" "}
+        {site.smsSupportNote}{" "}
         <Link href="/policies#freshness" className="font-semibold text-leaf hover:underline">
-          full policies
+          Full freshness policy
+        </Link>
+        {" · "}
+        <Link href="/nyc-edge" className="font-semibold text-leaf hover:underline">
+          NYC edge
         </Link>
         .
       </p>

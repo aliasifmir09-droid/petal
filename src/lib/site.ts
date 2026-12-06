@@ -44,6 +44,9 @@ export const site = {
       "https://www.google.com/maps/search/?api=1&query=Petalswift+37-68+74th+Street+Jackson+Heights+NY+11372",
   },
   orderCutoff: "4:00pm ET",
+  /** After-Work Rush (2-hour delivery) — partner capacity required. */
+  rushCutoff: "6:30pm ET",
+  rushWindow: "2-hour After-Work Rush",
   christmasEveCutoff: "11:00am ET",
   /** ISO date for schema Offer.availabilityStarts */
   ordersStartIso: "2027-05-01",
@@ -53,13 +56,13 @@ export const site = {
   mothersDayShort: "9 May",
   holidaySeason: "May 1 – May 9, 2027",
   holidayNote:
-    "Taking orders from May 1, 2027. Same-day New York City by 4:00pm ET. Mother’s Day 2027 is May 9. Los Angeles same-day by 4:00pm PT.",
+    "Taking orders from May 1, 2027. Standard same-day NYC by 4:00pm ET; After-Work Rush until 6:30pm ET. Mother’s Day 2027 is May 9. Los Angeles same-day by 4:00pm PT.",
   /**
    * Single official ops sentence — use everywhere (banner, ads, GBP, email).
    * Do not invent alternate launch dates or cutoffs on individual pages.
    */
   officialLine:
-    "Orders open May 1, 2027. Same-day NYC orders close at 4:00pm ET. Same-day LA orders close at 4:00pm PT.",
+    "Orders open May 1, 2027. Standard same-day NYC by 4:00pm ET; After-Work Rush until 6:30pm ET. Same-day LA by 4:00pm PT.",
   /** Honest market status for trust + SEO (no overclaim). */
   marketStatus: {
     nyc: "Primary market — five-borough same-day from the Queens office once orders open.",
@@ -74,17 +77,23 @@ export const site = {
   googleBusinessUrl:
     "https://www.google.com/maps/search/?api=1&query=Petalswift+37-68+74th+Street+Jackson+Heights+NY+11372",
   freshnessGuarantee:
-    "If your flowers arrive damaged or significantly below our quality standard, contact us within 24 hours with a photo and we will arrange a replacement or appropriate resolution.",
+    "100% Freshness Promise: if flowers arrive damaged or below our standard, contact us immediately—we remake within three hours using a same-borough backup florist when capacity allows (or refund/credit). Photo claims still accepted within 24 hours.",
+  smsSupportNote:
+    "Text or call (917) 460-5550 from your order confirmation—a human answers during delivery hours. No chatbot walls for delivery issues.",
+  noServiceFees:
+    "Zero relay or vague “service” fees. You always see bouquet price + flat borough delivery before pay. Queens guide floors fold in the $12 fee. No holiday surge markups on arrangement prices. Tax shown before pay.",
+  preDeliveryPhoto:
+    "Partner florists upload a photo of your finished bouquet before dispatch; we SMS it to you on the way.",
   paymentMethods: ["Visa", "Mastercard", "Amex", "Apple Pay", "Google Pay"] as const,
   deliveryFeeFrom: 12,
   /** Studio / phone order hours (ET) — keep in sync with schema openingHours. */
   openingHours: {
     days: "Monday–Sunday",
     opens: "8:00am",
-    closes: "8:00pm",
+    closes: "9:00pm",
     opens24: "08:00",
-    closes24: "20:00",
-    note: "Same-day NYC cutoff 4:00pm ET; LA 4:00pm PT. Holiday exception: Christmas Eve composition closes 11:00am local market time.",
+    closes24: "21:00",
+    note: "Standard same-day NYC 4:00pm ET; After-Work Rush 6:30pm ET; LA 4:00pm PT. Christmas Eve composition 11:00am local market time.",
   },
 } as const;
 
@@ -237,12 +246,22 @@ export const faqs = [
   {
     question: "Do you offer same-day flower delivery in NYC?",
     answer:
-      "Yes. Order by 4:00pm ET for same-day delivery across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island.",
+      "Yes. Standard same-day by 4:00pm ET across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. After-Work Rush: order by 6:30pm ET for 2-hour delivery where late-open partners have capacity.",
+  },
+  {
+    question: "Does Petalswift send a photo before delivery?",
+    answer:
+      "Yes. Partner florists upload a photo of the finished bouquet before dispatch. We SMS that exact photo to the buyer on the way—so you see what is arriving, not a stock image.",
+  },
+  {
+    question: "Are there service or relay fees?",
+    answer:
+      "No. Petalswift does not charge wire-style service or relay fees. Classic, Signature, and Grand all-in floors include NYC delivery (Queens baseline); other borough flat fees show before you pay. Arrangement prices do not get quiet holiday surges.",
   },
   {
     question: "When does Petalswift start taking flower orders?",
     answer:
-      "Orders open May 1, 2027. Same-day NYC orders close at 4:00pm ET. Same-day LA orders close at 4:00pm PT. Mother’s Day 2027 is May 9. Call (917) 460-5550 or order online from that date.",
+      "Orders open May 1, 2027. Standard same-day NYC by 4:00pm ET; After-Work Rush until 6:30pm ET. Same-day LA by 4:00pm PT. Mother’s Day 2027 is May 9. Call or text (917) 460-5550—a human answers during delivery hours.",
   },
   {
     question: "Does Petalswift ship same-day Los Angeles flowers from New York?",

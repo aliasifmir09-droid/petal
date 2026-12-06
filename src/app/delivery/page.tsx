@@ -32,10 +32,14 @@ export default function DeliveryPage() {
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
           {site.officialLine} Christmas Eve cutoff {site.christmasEveCutoff}.
-          Fees are flat by borough—no surprise surcharges at the door. Seasonal
-          stem changes follow our{" "}
+          Flat borough fees—zero relay/service fees. After-Work Rush: order by{" "}
+          {site.rushCutoff} for 2-hour delivery where partners have capacity.{" "}
+          <Link href="/nyc-edge" className="font-semibold text-leaf hover:underline">
+            NYC edge
+          </Link>
+          {" · "}
           <Link href="/policies#substitution" className="font-semibold text-leaf hover:underline">
-            substitution policy
+            substitutions
           </Link>
           . Los Angeles uses its own area fees;{" "}
           <Link href="/los-angeles" className="font-semibold text-leaf hover:underline">

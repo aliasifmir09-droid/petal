@@ -26,6 +26,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/shop", priority: 0.85, changeFrequency: "weekly" as const },
     { path: "/delivery", priority: 0.85, changeFrequency: "weekly" as const },
     { path: "/nyc", priority: 0.85, changeFrequency: "weekly" as const },
+    { path: "/nyc-edge", priority: 0.95, changeFrequency: "weekly" as const },
     { path: "/los-angeles", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/faq", priority: 0.8, changeFrequency: "weekly" as const },
     { path: "/about", priority: 0.8, changeFrequency: "monthly" as const },

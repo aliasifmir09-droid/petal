@@ -53,8 +53,8 @@ export function Hero() {
       <div className="site-shell">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3 md:mb-5">
           <p className="text-sm text-ink-soft">
-            <span className="font-semibold text-ink">{site.name}</span> · Taking
-            orders from {site.ordersStartDate}
+            <span className="font-semibold text-ink">{site.name}</span> ·{" "}
+            {site.officialLine}
           </p>
           <Link
             href="/order"

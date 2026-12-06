@@ -14,14 +14,16 @@ export function MarketSeoCopy() {
             Same-day flower delivery in New York City
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-            Petalswift delivers same-day flowers in New York City and in the
-            City of Los Angeles. In New York City we compose Classic, Signature,
-            and Grand bouquets—Christmas
-            centerpieces, hatboxes, lily-free gifts, and corporate lobby
-            florals—then hand them off with published borough fees. Los Angeles
-            neighborhoods inside the city have their own fees and a 4:00pm PT
-            cutoff. Taking orders from {site.ordersStartDate}. More cities, then
-            nationwide delivery, come after these two.
+            {site.officialLine} In New York City we compose Classic, Signature,
+            and Grand bouquets—Christmas centerpieces, hatboxes, lily-free
+            gifts, and corporate lobby florals—then hand them off with published
+            borough fees. Los Angeles same-day uses a local City of Los Angeles
+            florist partner (not overnight shipping from Queens), with area fees
+            and a 4:00pm PT cutoff. Nationwide delivery is not available yet.{" "}
+            <Link href="/readiness" className="font-semibold text-leaf hover:underline">
+              See market readiness
+            </Link>
+            .
           </p>
           <ul className="mt-6 space-y-2 text-sm text-ink-soft md:text-base">
             <li>

@@ -60,10 +60,11 @@ export default function LosAngelesIndexPage() {
           Same-day flower delivery in Los Angeles.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Petalswift serves the City of Los Angeles with same-day windows when
-          you order by {losAngeles.orderCutoff}. Orders open {site.ordersStartDate}.
-          Beverly Hills and Santa Monica are outside this launch. Office:{" "}
-          {site.address.streetAddress}, {site.address.addressLocality}.
+          {site.officialLine} Petalswift serves the City of Los Angeles only—
+          Beverly Hills and Santa Monica are outside this launch. Same-day LA
+          orders are fulfilled by a local Los Angeles florist partner (not
+          shipped overnight from the Jackson Heights office). Headquarters
+          remains {site.address.streetAddress}, {site.address.addressLocality}.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link

@@ -67,9 +67,10 @@ export default function OrderPage() {
           Orders open May 1, 2027.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Petalswift starts taking NYC and Los Angeles flower orders from{" "}
-          {site.ordersStartDate}—same-day bouquets, Mother&apos;s Day gifts, and
+          {site.officialLine} Same-day bouquets, Mother&apos;s Day gifts, and
           corporate deliveries. Browse the site now; checkout opens on launch day.
+          NYC is the primary market; Los Angeles same-day uses a local partner
+          florist inside the city.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a

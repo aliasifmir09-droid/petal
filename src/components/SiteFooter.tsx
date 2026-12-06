@@ -46,6 +46,11 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
+              <Link href="/readiness" className="hover:text-porcelain">
+                Market readiness
+              </Link>
+            </li>
+            <li>
               <Link href="/nyc" className="hover:text-porcelain">
                 NYC delivery guide
               </Link>
@@ -294,8 +299,7 @@ export function SiteFooter() {
             © 2026 {site.legalName}. {site.name} is a brand of {site.legalName}.
           </p>
           <p>
-            Taking orders from {site.ordersStartDate} · Same-day by{" "}
-            {site.orderCutoff}
+            {site.officialLine}
           </p>
         </div>
       </div>

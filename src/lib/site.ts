@@ -16,9 +16,9 @@ export const site = {
   tagline: "Flowers for New York City and Los Angeles.",
   /** Meta description target: 120–160 characters (audit). */
   description:
-    "Same-day flower bouquets in New York City and Los Angeles from May 1, 2027. Order by 4:00pm. Fees are shown before you pay.",
+    "Same-day flower bouquets in New York City and Los Angeles from May 1, 2027. NYC cutoff 4:00pm ET; LA 4:00pm PT. Fees shown before you pay.",
   shortDescription:
-    "Same-day flower delivery in New York City and Los Angeles. Orders open May 1, 2027.",
+    "Same-day flower delivery in New York City and Los Angeles. Orders open May 1, 2027. Cutoffs 4:00pm ET / 4:00pm PT.",
   address: {
     streetAddress: "37-68 74th Street",
     addressLocality: "Jackson Heights",
@@ -53,6 +53,20 @@ export const site = {
   holidaySeason: "May 1 – May 9, 2027",
   holidayNote:
     "Taking orders from May 1, 2027. Same-day New York City by 4:00pm ET. Mother’s Day 2027 is May 9. Los Angeles same-day by 4:00pm PT.",
+  /**
+   * Single official ops sentence — use everywhere (banner, ads, GBP, email).
+   * Do not invent alternate launch dates or cutoffs on individual pages.
+   */
+  officialLine:
+    "Orders open May 1, 2027. Same-day NYC orders close at 4:00pm ET. Same-day LA orders close at 4:00pm PT.",
+  /** Honest market status for trust + SEO (no overclaim). */
+  marketStatus: {
+    nyc: "Primary market — five-borough same-day from the Queens office once orders open.",
+    losAngeles:
+      "Second launch market — City of Los Angeles only. Same-day LA sends require a local LA florist partner; they are not shipped overnight from Jackson Heights.",
+    nationwide:
+      "Not available yet. More cities after NYC proof and a real LA partner network.",
+  },
   priceValidUntil: "2027-12-31",
   ogImage:
     "https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1200&q=80",
@@ -69,7 +83,7 @@ export const site = {
     closes: "8:00pm",
     opens24: "08:00",
     closes24: "20:00",
-    note: "Same-day composition cutoff 4:00pm ET most days; Christmas Eve 11:00am ET.",
+    note: "Same-day NYC cutoff 4:00pm ET; LA 4:00pm PT. Holiday exception: Christmas Eve composition closes 11:00am local market time.",
   },
 } as const;
 
@@ -227,7 +241,17 @@ export const faqs = [
   {
     question: "When does Petalswift start taking flower orders?",
     answer:
-      "Petalswift starts taking orders on May 1, 2027 for New York City and Los Angeles flower delivery. Same-day delivery uses a 4:00pm cutoff (ET in NYC, PT in LA). Mother’s Day 2027 is May 9. Call (917) 460-5550 or order online from that date.",
+      "Orders open May 1, 2027. Same-day NYC orders close at 4:00pm ET. Same-day LA orders close at 4:00pm PT. Mother’s Day 2027 is May 9. Call (917) 460-5550 or order online from that date.",
+  },
+  {
+    question: "Does Petalswift ship same-day Los Angeles flowers from New York?",
+    answer:
+      "No. Same-day Los Angeles orders are fulfilled by a local Los Angeles florist partner. The Jackson Heights address is the company office, not overnight shipping for LA same-day.",
+  },
+  {
+    question: "What happens if a flower is unavailable?",
+    answer:
+      "We substitute with equal or higher value blooms in the same color story. Named hero flowers are prioritized; on Grand orders we contact you when a hero stem is impossible. Lily-free requests are always respected. Full rules: petalswift.com/policies#substitution.",
   },
   {
     question: "How do I start an order for Mother’s Day?",

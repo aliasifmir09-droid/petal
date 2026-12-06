@@ -9,7 +9,7 @@ import { breadcrumbSchema } from "@/lib/structured-data";
 export const metadata: Metadata = {
   title: "New York City Flower Delivery Fees",
   description:
-    "Petalswift same-day flower delivery fees and time windows for New York City: Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 1pm ET.",
+    "Petalswift same-day flower delivery fees and time windows for New York City: Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 4:00pm ET. Orders open May 1, 2027.",
   alternates: { canonical: "/delivery" },
 };
 
@@ -31,9 +31,13 @@ export default function DeliveryPage() {
           New York City fees and windows—shown upfront.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Order by {site.orderCutoff} for same-day in New York City. Christmas Eve
-          cutoff {site.christmasEveCutoff}. Fees are flat by borough—no surprise
-          surcharges at the door. Los Angeles uses its own area fees;{" "}
+          {site.officialLine} Christmas Eve cutoff {site.christmasEveCutoff}.
+          Fees are flat by borough—no surprise surcharges at the door. Seasonal
+          stem changes follow our{" "}
+          <Link href="/policies#substitution" className="font-semibold text-leaf hover:underline">
+            substitution policy
+          </Link>
+          . Los Angeles uses its own area fees;{" "}
           <Link href="/los-angeles" className="font-semibold text-leaf hover:underline">
             see Los Angeles
           </Link>

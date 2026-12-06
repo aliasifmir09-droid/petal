@@ -55,9 +55,8 @@ export default function NycIndexPage() {
           Same-day flower delivery across New York City.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Petalswift delivers composed bouquets to every borough when you order
-          by {site.orderCutoff}. Orders open {site.ordersStartDate}. Fees start
-          at ${site.deliveryFeeFrom} and show before you pay.
+          {site.officialLine} {site.marketStatus.nyc} Fees start at $
+          {site.deliveryFeeFrom} and show before you pay.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link

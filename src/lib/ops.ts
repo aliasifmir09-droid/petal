@@ -205,7 +205,7 @@ export const policies: PolicySection[] = [
     title: "Cancellation policy",
     summary: "Cancel free before the arrangement is composed.",
     points: [
-      "Full cancellation is free until 2 hours before your delivery window opens, or by 11:00am ET for same-day orders.",
+      "Full cancellation is free until 2 hours before your delivery window opens. For same-day orders, cancel by 11:00am local market time (ET in NYC, PT in LA)—this is a cancellation deadline, not the 4:00pm same-day order cutoff.",
       "Once composition has started, we can reschedule to another NYC address/date when capacity allows.",
       "Christmas Eve and peak holiday slots may require earlier notice—call us as soon as plans change.",
       "No-shows with incorrect address or blocked building access are not refundable after a completed courier attempt; we will hold for a short redelivery window when possible.",

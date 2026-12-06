@@ -15,12 +15,12 @@ export function FinalCta() {
             className="pointer-events-none absolute -left-20 bottom-0 h-64 w-64 rounded-full bg-leaf/15 blur-3xl"
           />
           <p className="font-display relative text-4xl tracking-[-0.035em] text-ink md:text-6xl">
-            Taking orders from {site.ordersStartDate}.
+            {site.ordersStartDate} · NYC first.
           </p>
           <p className="relative mt-6 max-w-xl text-base leading-relaxed text-ink-soft md:text-lg">
-            Same-day NYC and Los Angeles flower delivery opens{" "}
-            {site.ordersStartDate}. Shop Mother&apos;s Day early, browse
-            arrangements now, or call the atelier when orders go live.
+            {site.officialLine} Shop Mother&apos;s Day early, browse arrangements
+            now, or call the atelier when orders go live. Nationwide delivery is
+            not available yet.
           </p>
           <div className="relative mt-11 flex flex-wrap gap-4">
             <Link href="/mothers-day" className="btn-spark">

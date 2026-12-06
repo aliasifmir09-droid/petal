@@ -257,6 +257,16 @@ export const opsChecklist = [
     due: "Dec 2026",
   },
   {
+    item: "Official ops line locked sitewide (May 1, 2027 · 4:00pm ET / 4:00pm PT) — see /readiness",
+    owner: "Web",
+    due: "Dec 2026",
+  },
+  {
+    item: "Sign Los Angeles local florist partner before claiming LA same-day at scale",
+    owner: "Ops",
+    due: "Mar 2027",
+  },
+  {
     item: "Instagram + Facebook live; fill site.sameAs",
     owner: "Brand",
     due: "Mar 2027",

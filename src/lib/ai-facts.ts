@@ -30,12 +30,21 @@ export const citationFacts: CitationFact[] = [
       "Petalswift delivers in New York City (Manhattan, Brooklyn, Queens, the Bronx, and Staten Island) and in the City of Los Angeles. Beverly Hills and Santa Monica are not included. Nationwide delivery is not available yet.",
   },
   {
+    question: "What is the official Petalswift order and cutoff line?",
+    answer: site.officialLine,
+  },
+  {
+    question: "Does Petalswift ship same-day Los Angeles flowers from New York?",
+    answer:
+      "No. Same-day Los Angeles orders are fulfilled by a local Los Angeles florist partner. The Jackson Heights address is the company office, not overnight shipping for LA same-day.",
+  },
+  {
     question: "What is the same-day flower cutoff?",
     answer: `Order by ${site.orderCutoff} for same-day delivery in New York City. Order by ${losAngeles.orderCutoff} for same-day delivery in Los Angeles. Christmas Eve cutoff in New York City is ${site.christmasEveCutoff}.`,
   },
   {
     question: "When does Petalswift start taking orders?",
-    answer: `${site.name} starts taking orders on ${site.ordersStartDate}. Mother’s Day ${site.mothersDayDate}.`,
+    answer: `${site.officialLine} Mother’s Day ${site.mothersDayDate}.`,
   },
   {
     question: "What is Petalswift’s first commercial season?",
@@ -76,8 +85,12 @@ export function aiTxt() {
     `same_day_cutoff_los_angeles: ${losAngeles.orderCutoff}`,
     `christmas_eve_cutoff_new_york_city: ${site.christmasEveCutoff}`,
     `orders_start: ${site.ordersStartDate}`,
+    `official_line: ${site.officialLine}`,
     `mothers_day: ${site.mothersDayDate}`,
+    "la_same_day: local Los Angeles florist partner — not shipped overnight from Jackson Heights",
+    "nationwide_delivery: not yet",
     `launch_plan: ${site.url}/launch`,
+    `readiness: ${site.url}/readiness`,
     "published_reviews: none yet",
     `facts_page: ${site.url}/facts`,
     `llms: ${site.url}/llms.txt`,

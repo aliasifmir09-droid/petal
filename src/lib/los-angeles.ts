@@ -345,11 +345,11 @@ export const laMarketLandings: MarketLanding[] = [
     h1: "Same-day flower delivery in Los Angeles.",
     kicker: "City of Los Angeles · order by 4:00pm PT",
     cityName: "Los Angeles",
-    lead: `Petalswift starts same-day flower delivery in the City of Los Angeles on ${site.ordersStartDate}. Order by 4:00pm PT. Fees are published by area before you pay.`,
+    lead: `${site.officialLine} Same-day Los Angeles orders are fulfilled by a local LA florist partner—not shipped overnight from Queens. Fees are published by area before you pay.`,
     details: [
       "Central Los Angeles and the Eastside are $16, window 4:00–8:00pm PT.",
       "The Westside and San Fernando Valley neighborhoods in the city are $18, window 5:00–9:00pm PT.",
-      "Beverly Hills, Santa Monica, and other separate cities are not in this launch. More cities come later.",
+      "Beverly Hills, Santa Monica, and other separate cities are not in this launch. Nationwide delivery is not available yet.",
     ],
   },
   {
@@ -360,11 +360,11 @@ export const laMarketLandings: MarketLanding[] = [
     h1: "Flower delivery in the City of Los Angeles.",
     kicker: "Los Angeles · launch city",
     cityName: "Los Angeles",
-    lead: "Los Angeles is the second launch city, alongside New York City. Petalswift composes to order and delivers inside Los Angeles city limits, not across every city in the county.",
+    lead: "Los Angeles is the second launch city after New York City. Same-day LA sends use a local Los Angeles florist partner inside city limits—not overnight shipping from the Queens office.",
     details: [
       "Phone (917) 460-5550. Email hello@petalswift.com.",
-      "Office: 37-68 74th Street, Jackson Heights, NY 11372.",
-      "Nationwide delivery is later. These two cities start first.",
+      "Company office: 37-68 74th Street, Jackson Heights, NY 11372 (not an LA walk-in shop).",
+      "Nationwide delivery is not available yet. Win NYC first, then real LA ops.",
     ],
   },
   {

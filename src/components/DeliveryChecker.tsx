@@ -1,7 +1,8 @@
 "use client";
 
+import Link from "next/link";
 import { useMemo, useState } from "react";
-import { lookupLaZip, losAngeles } from "@/lib/los-angeles";
+import { lookupLaZip } from "@/lib/los-angeles";
 import { deliveryFeeForBorough } from "@/lib/ops";
 import { boroughs, site } from "@/lib/site";
 
@@ -50,9 +51,8 @@ export function DeliveryChecker({ compact = false }: { compact?: boolean }) {
       const zone = borough ? deliveryFeeForBorough(borough) : null;
       return {
         clean,
-        eligible: true as const,
+        status: "nyc" as const,
         place: borough,
-        city: "New York City" as const,
         fee: zone?.fee ?? null,
         window: zone?.sameDayWindow ?? null,
         cutoff: site.orderCutoff,
@@ -62,15 +62,11 @@ export function DeliveryChecker({ compact = false }: { compact?: boolean }) {
     if (la) {
       return {
         clean,
-        eligible: true as const,
+        status: "la-soon" as const,
         place: la.label,
-        city: "Los Angeles" as const,
-        fee: la.area.fee,
-        window: la.area.sameDayWindow,
-        cutoff: losAngeles.orderCutoff,
       };
     }
-    return { clean, eligible: false as const };
+    return { clean, status: "out" as const };
   }, [zip]);
 
   return (
@@ -88,8 +84,8 @@ export function DeliveryChecker({ compact = false }: { compact?: boolean }) {
         Can we reach them today?
       </h3>
       <p className="mt-2 text-sm leading-relaxed text-ink-soft">
-        Enter a New York City or Los Angeles ZIP. Same-day by {site.orderCutoff}{" "}
-        in New York City, or {losAngeles.orderCutoff} in Los Angeles.
+        Enter a New York City ZIP. Same-day orders close at {site.orderCutoff}{" "}
+        and arrive by {site.deliveryBy}. {site.comingSoonLa}
       </p>
       <form
         className="mt-5 flex flex-col gap-3 sm:flex-row"
@@ -125,24 +121,33 @@ export function DeliveryChecker({ compact = false }: { compact?: boolean }) {
       {touched && result ? (
         <p
           className={`mt-4 text-sm leading-relaxed ${
-            result.eligible ? "text-leaf" : "text-ink-soft"
+            result.status === "nyc" ? "text-leaf" : "text-ink-soft"
           }`}
         >
-          {result.eligible ? (
+          {result.status === "nyc" ? (
             <>
               Yes — we deliver to {result.clean}
-              {result.place ? ` (${result.place}, ${result.city})` : ""}. Same-day
+              {result.place ? ` (${result.place}, New York City)` : ""}. Same-day
               available when ordered by {result.cutoff}
               {result.fee && result.window
                 ? ` · Fee $${result.fee} · Window ${result.window}`
                 : ""}
               .
             </>
+          ) : result.status === "la-soon" ? (
+            <>
+              {result.clean}
+              {result.place ? ` (${result.place})` : ""} is in the City of Los
+              Angeles planning map — not orderable yet.{" "}
+              <Link href="/contact" className="font-semibold text-leaf hover:underline">
+                Join the LA launch list
+              </Link>
+              .
+            </>
           ) : (
             <>
-              That ZIP is outside the cities we deliver to now. We start in New
-              York City ({boroughs.map((b) => b.name).join(", ")}) and in the
-              City of Los Angeles.
+              That ZIP is outside New York City delivery for now. We serve{" "}
+              {boroughs.map((b) => b.name).join(", ")}. {site.comingSoonLa}
             </>
           )}
         </p>

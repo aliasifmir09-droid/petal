@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const color = getColor(slug);
   if (!color) return { title: "Colors" };
   return {
-    title: `${color.name} Flowers NYC & LA Delivery`,
-    description: `${color.name} flower bouquets with same-day delivery in New York City and Los Angeles from ${site.name}.`,
+    title: `${color.name} Flowers NYC Delivery`,
+    description: `${color.name} flower bouquets with same-day delivery in New York City from ${site.name}.`,
     alternates: { canonical: `/colors/${color.slug}` },
   };
 }
@@ -42,7 +42,7 @@ export default async function ColorPage({ params }: Props) {
       <ShopMarketplace
         initialColor={color.slug}
         heading={`${color.name} flowers for NYC and LA.`}
-        intro={`Shop ${color.name.toLowerCase()} bouquets and arrangements with same-day windows in New York City and Los Angeles. Orders open ${site.ordersStartDate}.`}
+        intro={`Shop ${color.name.toLowerCase()} bouquets and arrangements with same-day windows in New York City. Orders open ${site.ordersStartDate}.`}
       />
     </div>
   );

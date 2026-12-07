@@ -36,11 +36,11 @@ export const laAreas: LaArea[] = [
   {
     slug: "central",
     name: "Central Los Angeles",
-    headline: "Same-day flowers across central Los Angeles.",
+    headline: "Planned central Los Angeles coverage — coming soon.",
     blurb:
-      "Downtown towers, Hollywood buildings, Koreatown residences, and Mid-Wilshire apartments—Petalswift delivers composed bouquets inside the City of Los Angeles.",
+      "Planned coverage: Downtown towers, Hollywood buildings, Koreatown residences, and Mid-Wilshire apartments inside the City of Los Angeles. Not orderable until a verified local partner is live.",
     seoExtra:
-      "Central Los Angeles delivery is $16, with a same-day window of 4:00–8:00pm PT when you order by 2:00pm PT.",
+      "Central Los Angeles delivery is $16, with a same-day window of 4:00–8:00pm PT when LA launches (planned cutoff 2:00pm PT).",
     fee: 16,
     sameDayWindow: "4:00–8:00pm PT",
     nextDayWindow: "10:00am–6:00pm PT",
@@ -48,11 +48,11 @@ export const laAreas: LaArea[] = [
   {
     slug: "eastside",
     name: "Eastside",
-    headline: "Eastside Los Angeles flower delivery, same day.",
+    headline: "Eastside Los Angeles — coming soon.",
     blurb:
-      "Silver Lake, Echo Park, Los Feliz, and Highland Park—hillside houses and walk-ups with clear buzzer notes.",
+      "Planned: Silver Lake, Echo Park, Los Feliz, and Highland Park—hillside houses and walk-ups with clear buzzer notes.",
     seoExtra:
-      "Eastside delivery is $16. Same-day window 4:00–8:00pm PT. Order by 2:00pm PT.",
+      "Eastside delivery is $16. Same-day window 4:00–8:00pm PT. LA coming soon (planned cutoff 2:00pm PT).",
     fee: 16,
     sameDayWindow: "4:00–8:00pm PT",
     nextDayWindow: "10:00am–6:00pm PT",
@@ -60,9 +60,9 @@ export const laAreas: LaArea[] = [
   {
     slug: "westside",
     name: "Westside",
-    headline: "Westside Los Angeles same-day florist delivery.",
+    headline: "Coming soon — Westside Los Angeles florist delivery.",
     blurb:
-      "Venice, Brentwood, and Westwood are inside the City of Los Angeles. Petalswift hands off bouquets with building notes and a published Westside fee.",
+      "Venice, Brentwood, and Westwood are inside the City of Los Angeles. Planned Westside coverage with building notes and a published fee—not orderable yet.",
     seoExtra:
       "Westside delivery is $18. Same-day window 5:00–9:00pm PT when ordered by 2:00pm PT.",
     fee: 18,
@@ -72,11 +72,11 @@ export const laAreas: LaArea[] = [
   {
     slug: "valley",
     name: "San Fernando Valley",
-    headline: "Same-day flowers in the Los Angeles Valley neighborhoods.",
+    headline: "Coming soon — flowers in the Los Angeles Valley neighborhoods.",
     blurb:
-      "Sherman Oaks and Studio City are in the City of Los Angeles. Petalswift delivers there with a Valley fee and a same-day window.",
+      "Sherman Oaks and Studio City are in the City of Los Angeles. Petalswift plans to deliver there with a Valley fee and a same-day window.",
     seoExtra:
-      "Valley delivery is $18. Same-day window 5:00–9:00pm PT. Order by 2:00pm PT.",
+      "Valley delivery is $18. Same-day window 5:00–9:00pm PT. LA coming soon (planned cutoff 2:00pm PT).",
     fee: 18,
     sameDayWindow: "5:00–9:00pm PT",
     nextDayWindow: "11:00am–6:00pm PT",
@@ -89,7 +89,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Downtown",
     areaSlug: "central",
     listLabel: "Downtown",
-    headline: "Downtown Los Angeles same-day flower delivery (DTLA).",
+    headline: "Coming soon — Downtown Los Angeles flower delivery (DTLA).",
     blurb:
       "Lofts and hotel desks in Downtown Los Angeles—high-intent searches for no-hidden-fee same-day hand delivery. Name the front desk and the unit so the first handoff sticks. City of LA partner fulfillment only.",
     tips: [
@@ -105,9 +105,9 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Hollywood",
     areaSlug: "central",
     listLabel: "Hollywood",
-    headline: "Hollywood flower delivery, same day.",
+    headline: "Coming soon — Hollywood flower delivery.",
     blurb:
-      "Apartments and production offices in Hollywood. Add the gate or buzzer. Petalswift delivers on the central Los Angeles fee.",
+      "Apartments and production offices in Hollywood. Add the gate or buzzer. Petalswift plans to deliver on the central Los Angeles fee.",
     tips: [
       "Gate codes belong in the delivery note.",
       "Signature size fits most Hollywood apartments.",
@@ -120,13 +120,13 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Koreatown",
     areaSlug: "central",
     listLabel: "Koreatown",
-    headline: "Koreatown same-day flower delivery.",
+    headline: "Coming soon — Koreatown flower delivery.",
     blurb:
-      "High-rises in Koreatown need the resident’s name as the desk has it. Petalswift delivers inside the City of Los Angeles.",
+      "High-rises in Koreatown need the resident’s name as the desk has it. Petalswift plans to deliver inside the City of Los Angeles.",
     tips: [
       "List the tower and the apartment number.",
       "Celebrations and congratulations are common.",
-      "Order by 2:00pm PT.",
+      "LA coming soon (planned cutoff 2:00pm PT).",
     ],
     landmarks: ["Wilshire towers", "Residential high-rises", "Local celebrations"],
   },
@@ -135,7 +135,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Mid-Wilshire",
     areaSlug: "central",
     listLabel: "Mid-Wilshire",
-    headline: "Mid-Wilshire flower delivery, same day.",
+    headline: "Coming soon — Mid-Wilshire flower delivery.",
     blurb:
       "Museum-adjacent apartments and houses in Mid-Wilshire. Classic and Signature sizes fit these rooms.",
     tips: [
@@ -150,7 +150,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Silver Lake",
     areaSlug: "eastside",
     listLabel: "Silver Lake",
-    headline: "Silver Lake same-day flower delivery—no hidden fees.",
+    headline: "Coming soon — Silver Lake flower delivery.",
     blurb:
       "Hillside houses and small buildings in Silver Lake. Stairs and gate codes belong in the note. Eastside fee $16 published before pay—City of Los Angeles partner fulfillment.",
     tips: [
@@ -166,7 +166,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Echo Park",
     areaSlug: "eastside",
     listLabel: "Echo Park",
-    headline: "Echo Park flower delivery, same day.",
+    headline: "Coming soon — Echo Park flower delivery.",
     blurb:
       "Walk-ups around Echo Park. A buzzer and floor number keep the handoff short.",
     tips: [
@@ -181,9 +181,9 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Los Feliz",
     areaSlug: "eastside",
     listLabel: "Los Feliz",
-    headline: "Los Feliz same-day florist delivery.",
+    headline: "Coming soon — Los Feliz florist delivery.",
     blurb:
-      "Houses and courtyard apartments in Los Feliz. Petalswift delivers composed bouquets with the Eastside fee.",
+      "Houses and courtyard apartments in Los Feliz. Petalswift plans to deliver composed bouquets with the Eastside fee.",
     tips: [
       "Courtyard gates need a code.",
       "Anniversary and host gifts are common.",
@@ -196,9 +196,9 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Highland Park",
     areaSlug: "eastside",
     listLabel: "Highland Park",
-    headline: "Highland Park flower delivery, same day.",
+    headline: "Coming soon — Highland Park flower delivery.",
     blurb:
-      "Houses in Highland Park, inside the City of Los Angeles. Petalswift delivers same-day when you order by 2:00pm PT.",
+      "Houses in Highland Park, inside the City of Los Angeles. Petalswift plans to deliver same-day when LA launches (planned cutoff 2:00pm PT).",
     tips: [
       "House numbers and porch notes help the courier.",
       "Eastside fee $16.",
@@ -211,12 +211,12 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Venice",
     areaSlug: "westside",
     listLabel: "Venice",
-    headline: "Venice Los Angeles same-day flower delivery.",
+    headline: "Coming soon — Venice Los Angeles flower delivery.",
     blurb:
       "Walk streets and small buildings in Venice. This is the City of Los Angeles, not a separate beach city. Westside fee is $18.",
     tips: [
       "Add the walk-street or gate if there is one.",
-      "Order by 2:00pm PT.",
+      "LA coming soon (planned cutoff 2:00pm PT).",
       "Window 5:00–9:00pm PT.",
     ],
     landmarks: ["Walk streets", "Abbot Kinney area homes", "Canals-adjacent houses"],
@@ -226,7 +226,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Brentwood",
     areaSlug: "westside",
     listLabel: "Brentwood",
-    headline: "Brentwood same-day flower delivery (City of LA).",
+    headline: "Coming soon — Brentwood flower delivery (City of LA).",
     blurb:
       "Houses and gated entries in Brentwood—Phase 1 Westside SEO focus for luxury same-day hand delivery. Put the gate code in the note. Westside fee $18, published before pay.",
     tips: [
@@ -242,7 +242,7 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Westwood",
     areaSlug: "westside",
     listLabel: "Westwood",
-    headline: "Westwood same-day flower delivery.",
+    headline: "Coming soon — Westwood flower delivery.",
     blurb:
       "Apartments and offices in Westwood. Name the desk and the unit. Westside delivery is $18.",
     tips: [
@@ -257,12 +257,12 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Sherman Oaks",
     areaSlug: "valley",
     listLabel: "Sherman Oaks",
-    headline: "Sherman Oaks same-day flower delivery.",
+    headline: "Coming soon — Sherman Oaks flower delivery.",
     blurb:
       "Sherman Oaks is in the City of Los Angeles. Houses and condos here use the Valley fee of $18.",
     tips: [
       "Add a gate or buzzer when the building has one.",
-      "Order by 2:00pm PT.",
+      "LA coming soon (planned cutoff 2:00pm PT).",
       "Window 5:00–9:00pm PT.",
     ],
     landmarks: ["Ventura Boulevard area", "Residential streets", "Condo buildings"],
@@ -272,9 +272,9 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Studio City",
     areaSlug: "valley",
     listLabel: "Studio City",
-    headline: "Studio City flower delivery, same day.",
+    headline: "Coming soon — Studio City flower delivery.",
     blurb:
-      "Houses and courtyard buildings in Studio City. Petalswift delivers inside the City of Los Angeles with the Valley fee.",
+      "Houses and courtyard buildings in Studio City. Petalswift plans to deliver inside the City of Los Angeles with the Valley fee.",
     tips: [
       "Courtyard codes belong in the note.",
       "Host gifts and birthdays are typical.",
@@ -344,7 +344,7 @@ export const laMarketLandings: MarketLanding[] = [
     slug: "same-day-flower-delivery-los-angeles",
     title: "Same-Day Flower Delivery LA — Local Partner",
     description:
-      "Same-day flower delivery Los Angeles (City of LA). Local partner florist. Order by 2:00pm PT. Fees by area before you pay. Opens May 1, 2027.",
+      "Same-day flower delivery Los Angeles (City of LA). Local partner florist. LA coming soon (planned cutoff 2:00pm PT). Fees by area before you pay. Opens May 1, 2027.",
     h1: "Same-day flower delivery in Los Angeles.",
     kicker: "City of Los Angeles · order by 2:00pm PT",
     cityName: "Los Angeles",
@@ -374,11 +374,11 @@ export const laMarketLandings: MarketLanding[] = [
     slug: "florist-los-angeles-ca",
     title: "Florist in Los Angeles, CA",
     description:
-      "Los Angeles florist delivery from Petalswift. Same-day in Downtown, Hollywood, the Eastside, Venice, Brentwood, Sherman Oaks, and Studio City.",
+      "Los Angeles florist delivery from Petalswift is coming soon. Planned City of LA coverage: Downtown, Hollywood, the Eastside, Venice, Brentwood, Sherman Oaks, and Studio City.",
     h1: "A florist for the City of Los Angeles.",
     kicker: "Los Angeles, CA",
     cityName: "Los Angeles",
-    lead: "Search “florist Los Angeles” and the city is Los Angeles itself. Petalswift covers neighborhoods inside that city, with a fee and a window for each area.",
+    lead: "Search “florist Los Angeles” and the city is Los Angeles itself. Petalswift will cover neighborhoods inside that city after a verified local partner is live—not orderable yet.",
     details: [
       "Downtown, Hollywood, Koreatown, and Mid-Wilshire share the $16 central fee.",
       "Silver Lake, Echo Park, Los Feliz, and Highland Park are Eastside, also $16.",
@@ -421,7 +421,7 @@ export const laMarketLandings: MarketLanding[] = [
     slug: "flower-delivery-hollywood-los-angeles",
     title: "Flower Delivery Hollywood",
     description:
-      "Hollywood flower delivery inside the City of Los Angeles. Fee $16. Same-day 4:00–8:00pm PT. Order by 2:00pm PT.",
+      "Hollywood flower delivery inside the City of Los Angeles. Fee $16. Same-day 4:00–8:00pm PT. LA coming soon (planned cutoff 2:00pm PT).",
     h1: "Flower delivery in Hollywood.",
     kicker: "Hollywood · Los Angeles",
     cityName: "Los Angeles",
@@ -438,7 +438,7 @@ export const laMarketLandings: MarketLanding[] = [
     slug: "flower-delivery-silver-lake-los-angeles",
     title: "Flower Delivery Silver Lake",
     description:
-      "Silver Lake flower delivery, Eastside Los Angeles. Fee $16. Tell us about stairs and gates. Order by 2:00pm PT.",
+      "Silver Lake flower delivery, Eastside Los Angeles. Fee $16. Tell us about stairs and gates. LA coming soon (planned cutoff 2:00pm PT).",
     h1: "Flower delivery in Silver Lake.",
     kicker: "Silver Lake · Eastside",
     cityName: "Los Angeles",
@@ -447,7 +447,7 @@ export const laMarketLandings: MarketLanding[] = [
     lead: "Hillside houses in Silver Lake. Stairs and gates go in the delivery note. Eastside fee is $16.",
     details: [
       "90039 is the usual Silver Lake ZIP in this launch.",
-      "Order by 2:00pm PT.",
+      "LA coming soon (planned cutoff 2:00pm PT).",
       "Window 4:00–8:00pm PT.",
     ],
   },
@@ -482,7 +482,7 @@ export const laMarketLandings: MarketLanding[] = [
     details: [
       "91423 and 91403 are in range.",
       "Add a gate code when there is one.",
-      "Order by 2:00pm PT.",
+      "LA coming soon (planned cutoff 2:00pm PT).",
     ],
   },
   {

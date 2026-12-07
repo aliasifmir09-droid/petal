@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const recipient = getRecipient(slug);
   if (!recipient) return { title: "Recipients" };
   return {
-    title: `Flowers ${recipient.name} | NYC & LA Delivery`,
-    description: `Send flowers ${recipient.name.toLowerCase()} with same-day delivery in New York City and Los Angeles from ${site.name}.`,
+    title: `Flowers ${recipient.name} | NYC Delivery`,
+    description: `Send flowers ${recipient.name.toLowerCase()} with same-day delivery in New York City from ${site.name}.`,
     alternates: { canonical: `/for/${recipient.slug}` },
   };
 }
@@ -42,7 +42,7 @@ export default async function RecipientPage({ params }: Props) {
       <ShopMarketplace
         initialRecipient={recipient.slug}
         heading={`Flowers ${recipient.name.toLowerCase()} in NYC and LA.`}
-        intro={`Bouquets and arrangements chosen for ${recipient.name.replace(/^For\s+/i, "").toLowerCase()} recipients, with same-day delivery across New York City and Los Angeles. Orders open ${site.ordersStartDate}.`}
+        intro={`Bouquets and arrangements chosen for ${recipient.name.replace(/^For\s+/i, "").toLowerCase()} recipients, with same-day delivery across New York City. Orders open ${site.ordersStartDate}.`}
       />
     </div>
   );

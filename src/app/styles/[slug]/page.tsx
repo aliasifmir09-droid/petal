@@ -18,8 +18,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const style = getStyle(slug);
   if (!style) return { title: "Styles" };
   return {
-    title: `${style.name} NYC & LA | Petalswift`,
-    description: `${style.blurb} Same-day New York City and Los Angeles delivery from Petalswift.`,
+    title: `${style.name} NYC | Petalswift`,
+    description: `${style.blurb} Same-day New York City delivery from Petalswift.`,
     alternates: { canonical: `/styles/${style.slug}` },
   };
 }

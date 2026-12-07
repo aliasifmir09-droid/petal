@@ -1,10 +1,6 @@
 import Link from "next/link";
 import { ContactEmail } from "@/components/ContactEmail";
-import {
-  laNeighborhoodPath,
-  laNeighborhoods,
-  losAngeles,
-} from "@/lib/los-angeles";
+import { laNeighborhoodPath, laNeighborhoods } from "@/lib/los-angeles";
 import { neighborhoodPath, neighborhoods } from "@/lib/neighborhoods";
 import { site } from "@/lib/site";
 
@@ -91,14 +87,17 @@ export function MarketIdentity() {
         </div>
         <div>
           <h2 className="text-sm font-semibold uppercase tracking-[0.16em] text-ink">
-            Los Angeles Neighborhood Delivery
+            Los Angeles — coming soon
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-ink-soft md:text-base">
-            City of Los Angeles coverage maps are live; same-day fulfillment
-            requires a signed local partner. When that partner is live, order by{" "}
-            {losAngeles.orderCutoff} in <LinkedPlaces places={losAngelesPlaces} />.
-            Beverly Hills and Santa Monica are not included.{" "}
-            {site.marketStatus.nationwide}
+            {site.comingSoonLa} {site.laFulfillment} Coverage maps for{" "}
+            <LinkedPlaces places={losAngelesPlaces} /> are published for planning
+            only—LA is not orderable yet. Beverly Hills and Santa Monica are not
+            included.{" "}
+            <Link href="/contact" className="font-semibold text-leaf hover:underline">
+              Join the launch list
+            </Link>
+            .
           </p>
         </div>
         <div>
@@ -106,17 +105,15 @@ export function MarketIdentity() {
             About {site.name}
           </h2>
           <p className="mt-3 text-sm leading-relaxed text-ink-soft md:text-base">
-            {site.name} is a New York City and Los Angeles florist brand of{" "}
-            {site.legalName}. Orders open {site.ordersStartDate}. Office:{" "}
+            {site.name} is a managed florist brand of {site.legalName}.{" "}
+            {site.nycFulfillment} Orders open {site.ordersStartDate}. Office:{" "}
             {site.address.streetAddress}, {site.address.addressLocality},{" "}
-            {site.address.addressRegion} {site.address.postalCode}. Los Angeles
-            same-day is fulfilled locally in the City of Los Angeles—not shipped
-            overnight from Queens. Phone:{" "}
+            {site.address.addressRegion} {site.address.postalCode}. Phone:{" "}
             <a className="font-semibold text-leaf hover:underline" href={`tel:${site.phone}`}>
               {site.phoneDisplay}
             </a>
-            . Email: <ContactEmail className="font-semibold text-leaf hover:underline" />.
-            Nationwide delivery is not available yet.
+            . Email: <ContactEmail className="font-semibold text-leaf hover:underline" />.{" "}
+            {site.marketStatus.nationwide}
           </p>
           <p className="mt-4 text-sm leading-relaxed">
             <Link
@@ -161,14 +158,7 @@ export function MarketIdentity() {
             </Link>
             {" · "}
             <Link href="/los-angeles" className="font-semibold text-leaf hover:underline">
-              Los Angeles
-            </Link>
-            {" · "}
-            <Link
-              href="/same-day-flower-delivery-los-angeles"
-              className="font-semibold text-leaf hover:underline"
-            >
-              LA same-day
+              Los Angeles coming soon
             </Link>
           </p>
         </div>

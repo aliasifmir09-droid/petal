@@ -37,6 +37,38 @@ export default function PoliciesPage() {
           </a>{" "}
           or email <ContactEmail className="text-leaf hover:underline" />.
         </p>
+        <div className="mt-8 max-w-3xl border border-line bg-porcelain/80 p-6 md:p-8">
+          <h2 className="font-display text-2xl tracking-[-0.02em] text-ink md:text-3xl">
+            Checkout policy (NYC)
+          </h2>
+          <ul className="mt-5 space-y-3 text-sm leading-relaxed text-ink-soft md:text-base">
+            <li>
+              <strong className="text-ink">Same-day order cutoff:</strong>{" "}
+              {site.checkoutPolicy.sameDayCutoff}
+            </li>
+            <li>
+              <strong className="text-ink">Cancellation deadline:</strong>{" "}
+              {site.checkoutPolicy.cancellationDeadline} (earlier than the order
+              cutoff so composition can start)
+            </li>
+            <li>
+              <strong className="text-ink">Delivery target:</strong>{" "}
+              {site.checkoutPolicy.deliveryTarget}
+            </li>
+            <li>
+              <strong className="text-ink">Express availability:</strong>{" "}
+              {site.checkoutPolicy.expressAvailability}
+            </li>
+            <li>
+              <strong className="text-ink">Holiday deadlines:</strong>{" "}
+              {site.checkoutPolicy.holidayNote}
+            </li>
+            <li>
+              <strong className="text-ink">Los Angeles:</strong>{" "}
+              {site.comingSoonLa}
+            </li>
+          </ul>
+        </div>
       </section>
 
       <section className="site-shell grid gap-8 pb-28 md:grid-cols-2">

@@ -55,9 +55,7 @@ export const metadata: Metadata = {
     "Staten Island florist",
     "Petalswift",
     "same day bouquets New York City",
-    "Los Angeles flower delivery",
-    "same-day flowers Los Angeles",
-    "florist Los Angeles",
+    "Los Angeles flower delivery coming soon",
   ],
   openGraph: {
     title: defaultTitle,

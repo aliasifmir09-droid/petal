@@ -68,9 +68,9 @@ export default function OrderPage() {
           Orders open May 1, 2027.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          {site.officialLine} Same-day bouquets, Mother&apos;s Day gifts, and
-          corporate deliveries. Browse now; checkout opens on launch day. NYC is
-          the primary market. {site.marketStatus.losAngeles}
+          {site.officialLine} {site.nycFulfillment} Same-day bouquets,
+          Mother&apos;s Day gifts, and corporate deliveries. Browse now;
+          checkout opens on launch day. {site.comingSoonLa}
         </p>
         <div className="mt-8">
           <HowItWorks compact />
@@ -89,11 +89,17 @@ export default function OrderPage() {
             Mother&apos;s Day catalog
           </Link>
           <ContactEmail
-            subject="Flower order NYC / LA"
+            subject="Flower order NYC"
             className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-leaf hover:text-leaf"
           >
             Email order
           </ContactEmail>
+          <Link
+            href="/contact"
+            className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-leaf hover:text-leaf"
+          >
+            LA launch list
+          </Link>
         </div>
       </section>
 

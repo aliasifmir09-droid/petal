@@ -5,9 +5,9 @@ import { localGuides } from "@/lib/hyperlocal-seo";
 import { breadcrumbSchema } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Local Flower Delivery Guides — NYC & LA",
+  title: "Local Flower Delivery Guides — NYC",
   description:
-    "Hospital, hotel, and fee-comparison guides for Petalswift same-day flower delivery in New York City and Los Angeles.",
+    "Hospital, hotel, and fee-comparison guides for Petalswift same-day flower delivery in New York City.",
   alternates: { canonical: "/guides" },
 };
 

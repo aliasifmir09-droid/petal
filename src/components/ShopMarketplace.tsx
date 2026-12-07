@@ -119,7 +119,7 @@ export function ShopMarketplace({
         </p>
         <p className="mt-3 text-sm text-ink-soft">
           {filtered.length} arrangement{filtered.length === 1 ? "" : "s"} · More
-          ways to shop across New York City and Los Angeles
+          ways to shop across New York City
         </p>
       </section>
 

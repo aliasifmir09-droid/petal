@@ -52,7 +52,7 @@ export const occasions: Occasion[] = [
   {
     slug: "birthday",
     name: "Birthday",
-    blurb: "Joyful compositions that arrive same-day in New York City and Los Angeles.",
+    blurb: "Joyful compositions that arrive same-day in New York City.",
     seoTitle: "Birthday Flower Bouquet, NYC and LA",
   },
   {
@@ -70,8 +70,8 @@ export const occasions: Occasion[] = [
   {
     slug: "valentines-day",
     name: "Valentine’s Day",
-    blurb: "Romantic same-day bouquets for Valentine’s Day in New York City and Los Angeles.",
-    seoTitle: "Valentine’s Day Flowers NYC & LA",
+    blurb: "Romantic same-day bouquets for Valentine’s Day in New York City.",
+    seoTitle: "Valentine’s Day Flowers NYC",
   },
   {
     slug: "mothers-day",
@@ -83,7 +83,7 @@ export const occasions: Occasion[] = [
     slug: "fathers-day",
     name: "Father’s Day",
     blurb: "Fresh, understated arrangements for Father’s Day gifts across NYC and LA.",
-    seoTitle: "Father’s Day Flowers NYC & LA",
+    seoTitle: "Father’s Day Flowers NYC",
   },
   {
     slug: "womens-day",
@@ -101,7 +101,7 @@ export const occasions: Occasion[] = [
     slug: "miss-you",
     name: "Miss You",
     blurb: "Warm same-day blooms when distance needs a soft reminder.",
-    seoTitle: "Miss You Flowers NYC & LA",
+    seoTitle: "Miss You Flowers NYC",
   },
   {
     slug: "apology",
@@ -124,8 +124,8 @@ export const occasions: Occasion[] = [
   {
     slug: "graduation",
     name: "Graduation",
-    blurb: "Bright bouquets for commencement days across New York City and Los Angeles.",
-    seoTitle: "Graduation Flowers NYC & LA",
+    blurb: "Bright bouquets for commencement days across New York City.",
+    seoTitle: "Graduation Flowers NYC",
   },
   {
     slug: "new-baby",
@@ -178,7 +178,7 @@ export const occasions: Occasion[] = [
   {
     slug: "teachers-day",
     name: "Teacher’s Day",
-    blurb: "Grateful bouquets for teachers across New York City and Los Angeles.",
+    blurb: "Grateful bouquets for teachers across New York City.",
     seoTitle: "Teacher’s Day Flowers NYC",
   },
   {
@@ -191,7 +191,7 @@ export const occasions: Occasion[] = [
     slug: "good-luck",
     name: "Good Luck",
     blurb: "Bright sends for interviews, openings, and first days.",
-    seoTitle: "Good Luck Flowers NYC & LA",
+    seoTitle: "Good Luck Flowers NYC",
   },
   {
     slug: "friendship-day",
@@ -202,7 +202,7 @@ export const occasions: Occasion[] = [
   {
     slug: "grandparents-day",
     name: "Grandparents Day",
-    blurb: "Warm arrangements for grandparents in New York City and Los Angeles.",
+    blurb: "Warm arrangements for grandparents in New York City.",
     seoTitle: "Grandparents Day Flowers NYC",
   },
   {
@@ -214,14 +214,14 @@ export const occasions: Occasion[] = [
   {
     slug: "just-because",
     name: "Just Because",
-    blurb: "Everyday luxury for New York City and Los Angeles rooms and tables.",
+    blurb: "Everyday luxury for New York City rooms and tables.",
     seoTitle: "Just Because Flower Bouquet, NYC and LA",
   },
   {
     slug: "easter",
     name: "Easter",
     blurb: "Spring pastels and seasonal stems for Easter tables in NYC and LA.",
-    seoTitle: "Easter Flowers NYC & LA",
+    seoTitle: "Easter Flowers NYC",
   },
   {
     slug: "thanksgiving",
@@ -233,7 +233,7 @@ export const occasions: Occasion[] = [
     slug: "new-year",
     name: "New Year",
     blurb: "Fresh arrangements to open the year with presence.",
-    seoTitle: "New Year Flowers NYC & LA",
+    seoTitle: "New Year Flowers NYC",
   },
   {
     slug: "christmas",

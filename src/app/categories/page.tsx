@@ -7,10 +7,10 @@ import { breadcrumbSchema } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Flower Categories NYC & LA | Petalswift Shop by Occasion",
+    absolute: "Flower Categories NYC | Petalswift Shop by Occasion",
   },
   description:
-    "Shop Petalswift flower categories for New York City and Los Angeles: occasion, flower type, color, design, and recipient. Same-day by 4:00pm from May 1, 2027.",
+    "Shop Petalswift flower categories for New York City: occasion, flower type, color, design, and recipient. Same-day by 2:00pm ET from May 1, 2027. Los Angeles coming soon.",
   alternates: { canonical: "/categories" },
 };
 
@@ -33,7 +33,7 @@ export default function CategoriesPage() {
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
           Browse by occasion, flower type, color, design, and recipient—written
-          for {site.name} same-day delivery in New York City and Los Angeles.
+          for {site.name} same-day delivery in New York City. {site.comingSoonLa}
           Orders open {site.ordersStartDate}.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">

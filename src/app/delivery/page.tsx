@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     absolute: "NYC Same-Day Delivery Fees — Free at $100+ | Petalswift",
   },
   description:
-    "FREE same-day hand delivery at $100+. Flat $15 under $100. Express +$20 until 6:30pm. Order by 2:00pm local for delivery by 7:00pm. No service fees.",
+    "FREE same-day hand delivery at $100+. Flat $15 under $100. Express +$20 until 6:30pm ET. Order by 2:00pm ET for delivery by 7:00pm. Los Angeles coming soon.",
   alternates: { canonical: "/delivery" },
 };
 

@@ -342,9 +342,9 @@ export function lookupLaZip(zip: string) {
 export const laMarketLandings: MarketLanding[] = [
   {
     slug: "same-day-flower-delivery-los-angeles",
-    title: "Same-Day Flower Delivery Los Angeles",
+    title: "Same-Day Flower Delivery Los Angeles — Local Partner",
     description:
-      "Same-day flower delivery in the City of Los Angeles. Order by 2:00pm PT. Central and Eastside from $16; Westside and the Valley $18.",
+      "Same-day flower delivery Los Angeles (City of LA). Local partner florist. Order by 2:00pm PT. Fees by area before you pay. Opens May 1, 2027.",
     h1: "Same-day flower delivery in Los Angeles.",
     kicker: "City of Los Angeles · order by 2:00pm PT",
     cityName: "Los Angeles",
@@ -357,11 +357,11 @@ export const laMarketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-los-angeles",
-    title: "Flower Delivery Los Angeles",
+    title: "Flower Delivery Los Angeles — Same-Day City Coverage",
     description:
-      "Flower delivery in the City of Los Angeles from Petalswift. Neighborhood guides, published fees, and the same phone and email as New York City.",
+      "Flower delivery Los Angeles inside city limits. Same-day with a local partner. Neighborhood guides and published fees. Call (917) 460-5550.",
     h1: "Flower delivery in the City of Los Angeles.",
-    kicker: "Los Angeles · launch city",
+    kicker: "Los Angeles · same-day with local partner",
     cityName: "Los Angeles",
     lead: "Los Angeles is the second launch city after New York City. Same-day LA sends use a local Los Angeles florist partner inside city limits—not overnight shipping from the Queens office.",
     details: [

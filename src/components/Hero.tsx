@@ -4,11 +4,12 @@ import { site } from "@/lib/site";
 
 const promos = [
   {
-    href: "/arrangements",
-    badge: "New York City · Los Angeles",
-    title: "Same-day flower delivery in New York City",
-    support: "Bouquets composed to order. Los Angeles same-day via a local partner.",
-    cta: "Shop arrangements",
+    href: "/same-day-flower-delivery-nyc",
+    badge: "Free delivery $100+",
+    title: "Same-day flower delivery NYC",
+    support:
+      "Order by 2:00pm local. Flat $15 under $100 · FREE at $100+. Los Angeles same-day via a local partner.",
+    cta: "Shop same-day NYC",
     tone: "light" as const,
     image:
       "https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1200&q=80",
@@ -18,7 +19,7 @@ const promos = [
   {
     href: "/mothers-day",
     badge: `Mother’s Day ${site.mothersDayShort}`,
-    title: "Mother’s Day flowers for New York City",
+    title: "Mother’s Day flower delivery NYC",
     cta: "Shop Mother’s Day",
     tone: "blue" as const,
     image:
@@ -26,19 +27,19 @@ const promos = [
     imageAlt: "Petalswift Mother’s Day flower bouquet for New York City",
   },
   {
-    href: "/styles/hatbox",
-    badge: "Gift ready",
-    title: "Hatbox flower gifts across NYC",
-    cta: "Shop hatboxes",
+    href: "/flower-bouquets",
+    badge: "From $78",
+    title: "Flower bouquet delivery NYC",
+    cta: "Shop bouquets",
     tone: "blue" as const,
     image:
       "https://images.unsplash.com/photo-1582794543139-8ac9cb0f7b11?auto=format&fit=crop&w=900&q=80",
-    imageAlt: "Hatbox flower gift for New York City delivery",
+    imageAlt: "Flower bouquet gift for New York City delivery",
   },
   {
     href: "/delivery",
     badge: "Five boroughs",
-    title: "NYC fees & same-day windows",
+    title: "NYC same-day fees — free at $100+",
     cta: "See delivery fees",
     tone: "blue" as const,
     image:

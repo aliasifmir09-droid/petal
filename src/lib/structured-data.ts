@@ -80,8 +80,8 @@ export function organizationSchema() {
           "Saturday",
           "Sunday",
         ],
-        opens: "08:00",
-        closes: "20:00",
+        opens: site.openingHours.opens24,
+        closes: site.openingHours.closes24,
       },
     ],
     knowsAbout: [
@@ -89,6 +89,8 @@ export function organizationSchema() {
       "AJ Fashion Inc",
       "same-day flower delivery New York City",
       "same-day flower delivery Los Angeles",
+      "free same day flower delivery NYC",
+      "Mother’s Day flower delivery NYC",
       "New York City florist",
       "Los Angeles florist",
       "luxury bouquets Manhattan Brooklyn Queens Bronx Staten Island",
@@ -369,16 +371,20 @@ export function flowerDeliveryServiceSchema() {
   };
 }
 
-export function speakableSchema(cssSelectors: string[]) {
+export function speakableSchema(
+  cssSelectors: string[],
+  opts?: { name?: string; path?: string },
+) {
+  const path = opts?.path ?? "/christmas";
   return {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Petalswift Christmas Flowers NYC",
+    name: opts?.name ?? "Petalswift Christmas Flowers NYC",
     speakable: {
       "@type": "SpeakableSpecification",
       cssSelector: cssSelectors,
     },
-    url: `${site.url}/christmas`,
+    url: `${site.url}${path}`,
   };
 }
 

@@ -19,10 +19,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Same-Day Flower Delivery NYC | All Five Boroughs | Petalswift",
+    absolute: "NYC Flower Delivery — 5 Boroughs, Free at $100+ | Petalswift",
   },
   description:
-    "Same-day Petalswift flower delivery across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 2:00pm local. $15 under $100 · FREE at $100+.",
+    "Same-day flower delivery across Manhattan, Brooklyn, Queens, the Bronx & Staten Island. FREE at $100+. $15 under $100. Order by 2:00pm local.",
   alternates: { canonical: "/nyc" },
   keywords: [
     "same day flower delivery NYC",

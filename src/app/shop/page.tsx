@@ -6,9 +6,11 @@ import { ShopMarketplace } from "@/components/ShopMarketplace";
 import { breadcrumbSchema, itemListSchema } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Flower Marketplace — NYC and Los Angeles",
+  title: {
+    absolute: "Same-Day Flower Marketplace NYC — Free at $100+ | Petalswift",
+  },
   description:
-    "Shop the Petalswift flower marketplace: birthday, anniversary, sympathy, corporate and same-day bouquets delivered across New York City and Los Angeles.",
+    "Shop same-day NYC bouquets on Petalswift. FREE delivery at $100+. Birthday, anniversary, sympathy & corporate. Orders open May 1, 2027.",
   alternates: { canonical: "/shop" },
 };
 

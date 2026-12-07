@@ -42,15 +42,15 @@ function landing(
 export const bouquetLandings: MarketLanding[] = [
   landing({
     slug: "flower-bouquets",
-    title: "Flower Bouquets, Same-Day NYC and LA",
+    title: "Flower Bouquet Delivery NYC — Free at $100+",
     description:
-      "Flower bouquets from $78 with same-day delivery in New York City and Los Angeles. Order by 4:00pm. Fees shown before you pay.",
-    h1: "Flower bouquets",
-    kicker: "Same-day · New York City and Los Angeles",
+      "Flower bouquet delivery NYC from $78. FREE same-day at $100+. $15 under $100. Order by 2:00pm local. Opens May 1, 2027.",
+    h1: "Flower bouquets for same-day NYC delivery",
+    kicker: "Same-day · free delivery $100+",
     serveBoth: true,
     label: "flower bouquet",
     where: bothCities,
-    lead: "Shop flower bouquets composed to order and delivered same-day in New York City and the City of Los Angeles. Classic starts at $78. Order by 4:00pm local time.",
+    lead: "Shop flower bouquets composed to order and delivered same-day in New York City and the City of Los Angeles. Classic starts at $78. Citywide NYC delivery: $15 under $100 or FREE at $100+.",
     details: [
       "Order by 2:00pm local in New York City and 2:00pm PT in Los Angeles.",
       "Hand-tied bouquets, roses, mixed blooms, and birthday sizes are in this collection.",
@@ -59,15 +59,15 @@ export const bouquetLandings: MarketLanding[] = [
   }),
   landing({
     slug: "flower-bouquet",
-    title: "Flower Bouquet Delivery, NYC and LA",
+    title: "Flower Bouquet Delivery NYC — Same-Day",
     description:
-      "Order a flower bouquet for same-day delivery in New York City or Los Angeles. From $78. Add a note. Fees show before you pay.",
+      "Order a flower bouquet for same-day NYC delivery. From $78. FREE at $100+. Fees show before you pay. Order by 2:00pm local.",
     h1: "Flower bouquet delivery",
-    kicker: "Order by 4:00pm",
+    kicker: "Order by 2:00pm local",
     serveBoth: true,
     label: "flower bouquet",
     where: bothCities,
-    lead: "A flower bouquet from Petalswift is one finished bunch with a note, a size, and a delivery fee you see first. Same-day in both launch cities when you order by 4:00pm.",
+    lead: "A flower bouquet from Petalswift is one finished bunch with a note, a size, and a delivery fee you see first. Same-day when you order by 2:00pm local—$15 under $100 or FREE at $100+ in NYC.",
     details: [
       "Classic, Signature, and Grand are the three sizes.",
       "The office is not a walk-in shop. Delivery is how the bouquet arrives.",

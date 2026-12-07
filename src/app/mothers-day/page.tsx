@@ -31,10 +31,10 @@ const featuredSlugs = () => {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Mother’s Day Flower Delivery NYC & LA | Same-Day Bouquets",
+    absolute: "Mother’s Day Flower Delivery NYC — Free at $100+ | Petalswift",
   },
   description:
-    "Mother’s Day flower delivery in New York City and Los Angeles. Orders open May 1, 2027. Same-day bouquets by 4:00pm. Call (917) 460-5550.",
+    "Mother’s Day flower delivery NYC. Orders open May 1, 2027. Same-day by 2:00pm local · FREE delivery at $100+. Call (917) 460-5550.",
   keywords: [
     "Mother’s Day flower delivery NYC",
     "Mother’s Day flowers New York",
@@ -76,7 +76,10 @@ export default function MothersDayPage() {
           mothersDayFaqSchema(),
           howToOrderSchema(),
           flowerDeliveryServiceSchema(),
-          speakableSchema([".md-headline", ".md-summary", ".md-ops"]),
+          speakableSchema([".md-headline", ".md-summary", ".md-ops"], {
+            name: "Mother’s Day Flower Delivery NYC | Petalswift",
+            path: "/mothers-day",
+          }),
           itemListSchema(productSlugs),
         ]}
       />

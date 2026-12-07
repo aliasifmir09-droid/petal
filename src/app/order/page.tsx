@@ -12,10 +12,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Taking NYC & LA Flower Orders from May 1, 2027",
+    absolute: "Order Same-Day Flowers NYC — Opens May 1 | Petalswift",
   },
   description:
-    "Petalswift takes New York City and Los Angeles flower orders from May 1, 2027. Same-day and Mother’s Day delivery by phone (917) 460-5550 or online. Order by 2:00pm local for same-day.",
+    "Order same-day NYC flowers from May 1, 2027. FREE delivery at $100+. Call (917) 460-5550 or shop online. Order by 2:00pm local for hand delivery by 7:00pm.",
   alternates: {
     canonical: "/order",
     languages: {

@@ -22,7 +22,42 @@ export function SiteFooter() {
           <ul className="mt-4 space-y-2.5 text-sm text-porcelain/85">
             <li>
               <Link href="/mothers-day" className="hover:text-porcelain">
-                Mother&apos;s Day flowers
+                Mother&apos;s Day flower delivery NYC
+              </Link>
+            </li>
+            <li>
+              <Link href="/same-day-flower-delivery-nyc" className="hover:text-porcelain">
+                Same-day flower delivery NYC
+              </Link>
+            </li>
+            <li>
+              <Link href="/flower-delivery-nyc" className="hover:text-porcelain">
+                Flower delivery NYC
+              </Link>
+            </li>
+            <li>
+              <Link href="/flower-delivery-brooklyn-ny" className="hover:text-porcelain">
+                Flower delivery Brooklyn
+              </Link>
+            </li>
+            <li>
+              <Link href="/flower-delivery-manhattan-ny" className="hover:text-porcelain">
+                Flower delivery Manhattan
+              </Link>
+            </li>
+            <li>
+              <Link href="/florist-queens-ny" className="hover:text-porcelain">
+                Queens florist
+              </Link>
+            </li>
+            <li>
+              <Link href="/flower-bouquets" className="hover:text-porcelain">
+                Flower bouquet delivery NYC
+              </Link>
+            </li>
+            <li>
+              <Link href="/same-day-flower-delivery-los-angeles" className="hover:text-porcelain">
+                Same-day flower delivery Los Angeles
               </Link>
             </li>
             <li>
@@ -68,11 +103,6 @@ export function SiteFooter() {
             <li>
               <Link href="/order" className="hover:text-porcelain">
                 How to order
-              </Link>
-            </li>
-            <li>
-              <Link href="/flower-bouquets" className="hover:text-porcelain">
-                Flower bouquets
               </Link>
             </li>
             <li>

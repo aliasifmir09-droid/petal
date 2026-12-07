@@ -83,7 +83,10 @@ export default async function MarketLandingPage({ params }: Props) {
                   "@type": "Offer",
                   priceCurrency: "USD",
                   price: fee.fee.toFixed(2),
-                  description: `Delivery fee $${fee.fee}. Same-day window ${fee.sameDayWindow}.`,
+                  description:
+                    "label" in fee && fee.label
+                      ? `${fee.label}. Same-day window ${fee.sameDayWindow}.`
+                      : `Delivery fee $${fee.fee}. Same-day window ${fee.sameDayWindow}.`,
                 }
               : undefined,
           },
@@ -111,7 +114,7 @@ export default async function MarketLandingPage({ params }: Props) {
         {fee ? (
           <p className="mt-6 text-sm font-semibold text-ink">
             {"label" in fee && fee.label
-              ? `${fee.label} · window ${fee.sameDayWindow}`
+              ? `${fee.label} · ${fee.sameDayWindow}`
               : `Delivery fee $${fee.fee} · same-day window ${fee.sameDayWindow}`}{" "}
             · order by{" "}
             {page.cityName === "Los Angeles"

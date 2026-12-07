@@ -55,7 +55,10 @@ export function LocalNap({ className = "", compact = false }: LocalNapProps) {
         </p>
         <p className="mt-2">
           Hours:{" "}
-          <span itemProp="openingHours" content="Mo-Su 08:00-20:00">
+          <span
+            itemProp="openingHours"
+            content={`Mo-Su ${site.openingHours.opens24}-${site.openingHours.closes24}`}
+          >
             {site.openingHours.days} {site.openingHours.opens}–
             {site.openingHours.closes} ET
           </span>

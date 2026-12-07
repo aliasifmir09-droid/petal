@@ -1,6 +1,6 @@
-/** SEO title target: 50–60 characters (SEOptimer / audit). */
+/** SEO title target: 50–60 characters (SEOptimer / audit). Include CTR hook. */
 export const defaultTitle =
-  "Same-Day Flower Delivery New York City | Petalswift";
+  "Petalswift — Same-Day NYC Flowers, Free Delivery $100+";
 
 export const site = {
   name: "Petalswift",
@@ -14,11 +14,11 @@ export const site = {
   phoneDisplay: "(917) 460-5550",
   locale: "en_US",
   tagline: "Flowers for New York City and Los Angeles.",
-  /** Meta description target: 120–160 characters (audit). */
+  /** Meta description target: 120–160 characters (audit). Lead with benefit + CTA. */
   description:
-    "Same-day flower delivery in New York City and Los Angeles from May 1, 2027. Free delivery $100+. Under $100: $15. Order by 2:00pm local.",
+    "Same-day flower delivery NYC (and LA with a local partner). FREE at $100+. $15 under $100. Order by 2:00pm local. Opens May 1, 2027.",
   shortDescription:
-    "Same-day flower delivery NYC & LA. Free delivery on $100+. Orders open May 1, 2027.",
+    "Same-day NYC flowers. FREE delivery $100+. Opens May 1, 2027.",
   address: {
     /** Keep ASCII hyphen for NAP consistency (GBP, citations, schema). */
     streetAddress: "37-68 74th Street",

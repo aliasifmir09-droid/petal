@@ -63,7 +63,10 @@ export default function ChristmasPage() {
           christmasFaqSchema(),
           howToOrderSchema(),
           flowerDeliveryServiceSchema(),
-          speakableSchema([".xmas-headline", ".xmas-summary", ".xmas-ops"]),
+          speakableSchema([".xmas-headline", ".xmas-summary", ".xmas-ops"], {
+            name: "Petalswift Christmas Flowers NYC",
+            path: "/christmas",
+          }),
           itemListSchema(christmasProducts.map((p) => p.slug)),
         ]}
       />

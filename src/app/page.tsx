@@ -26,7 +26,7 @@ import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Same-Day Flower Delivery New York City | Petalswift",
+    absolute: "Petalswift — Same-Day NYC Flowers, Free Delivery $100+",
   },
   description: site.description,
   alternates: {

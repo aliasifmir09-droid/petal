@@ -16,11 +16,11 @@ export function MarketSeoCopy() {
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
             Petalswift is a New York City florist for same-day flower delivery
             across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island.
-            We compose Classic, Signature, and Grand bouquets—hatboxes,
-            lily-free gifts, and corporate lobby florals—with published borough
-            fees. Los Angeles same-day uses a local City of Los Angeles florist
-            partner (not overnight shipping from Queens). Orders open{" "}
-            {site.ordersStartDate}. Nationwide delivery is not available yet.{" "}
+            FREE same-day hand delivery on orders ${site.freeDeliveryThreshold}+;
+            flat ${site.deliveryFeeFrom} under ${site.freeDeliveryThreshold}. Order
+            by {site.orderCutoff} for hand delivery by 7:00pm. Los Angeles same-day
+            uses a local City of Los Angeles florist partner (not overnight shipping
+            from Queens). Orders open {site.ordersStartDate}.{" "}
             <Link href="/readiness" className="font-semibold text-leaf hover:underline">
               See market readiness
             </Link>
@@ -28,36 +28,80 @@ export function MarketSeoCopy() {
           </p>
           <ul className="mt-6 space-y-2 text-sm text-ink-soft md:text-base">
             <li>
-              <Link href="/flower-bouquets" className="font-semibold text-leaf hover:underline">
-                Flower bouquets
+              <Link
+                href="/same-day-flower-delivery-nyc"
+                className="font-semibold text-leaf hover:underline"
+              >
+                Same-day flower delivery NYC
               </Link>{" "}
-              — hand-tied, rose, birthday, and luxury bunches for New York City and Los Angeles.
+              — five boroughs, FREE at ${site.freeDeliveryThreshold}+, order by{" "}
+              {site.orderCutoff}.
             </li>
             <li>
-              <Link href="/christmas" className="font-semibold text-leaf hover:underline">
-                Christmas flower delivery NYC
+              <Link
+                href="/flower-delivery-nyc"
+                className="font-semibold text-leaf hover:underline"
+              >
+                Flower delivery NYC
               </Link>{" "}
-              — holiday bouquets through Dec 23, Eve cutoff{" "}
-              {site.christmasEveCutoff}.
+              — transparent fees, SMS updates, and phone ordering from{" "}
+              {site.ordersStartDate}.
             </li>
             <li>
-              <Link href="/arrangements" className="font-semibold text-leaf hover:underline">
-                Shop all arrangements
+              <Link href="/mothers-day" className="font-semibold text-leaf hover:underline">
+                Mother&apos;s Day flower delivery NYC
               </Link>{" "}
-              — filter by style, color, bloom, and recipient.
+              — orders open {site.ordersStartDate} for Mother&apos;s Day{" "}
+              {site.mothersDayDate}.
+            </li>
+            <li>
+              <Link
+                href="/flower-delivery-brooklyn-ny"
+                className="font-semibold text-leaf hover:underline"
+              >
+                Flower delivery Brooklyn
+              </Link>
+              {" · "}
+              <Link
+                href="/flower-delivery-manhattan-ny"
+                className="font-semibold text-leaf hover:underline"
+              >
+                Manhattan
+              </Link>
+              {" · "}
+              <Link
+                href="/florist-queens-ny"
+                className="font-semibold text-leaf hover:underline"
+              >
+                Queens florist
+              </Link>
+              {" — "}
+              neighborhood pages with the same $15 / free $100+ pricing.
+            </li>
+            <li>
+              <Link
+                href="/flower-bouquets"
+                className="font-semibold text-leaf hover:underline"
+              >
+                Flower bouquet delivery NYC
+              </Link>{" "}
+              — hand-tied, rose, birthday, and luxury bunches from $78.
             </li>
             <li>
               <Link href="/delivery" className="font-semibold text-leaf hover:underline">
                 NYC delivery fees &amp; windows
               </Link>{" "}
               — ${site.deliveryFeeFrom} under ${site.freeDeliveryThreshold} · FREE
-              at ${site.freeDeliveryThreshold}+ · order by {site.orderCutoff}.
+              at ${site.freeDeliveryThreshold}+ · Express +$20 until {site.rushCutoff}.
             </li>
             <li>
-              <Link href="/los-angeles" className="font-semibold text-leaf hover:underline">
-                Los Angeles flower delivery
+              <Link
+                href="/same-day-flower-delivery-los-angeles"
+                className="font-semibold text-leaf hover:underline"
+              >
+                Same-day flower delivery Los Angeles
               </Link>{" "}
-              — City of Los Angeles neighborhoods, fees from $16, order by 2:00pm PT.
+              — City of Los Angeles only, with a local partner florist.
             </li>
             <li>
               <Link href="/nyc" className="font-semibold text-leaf hover:underline">

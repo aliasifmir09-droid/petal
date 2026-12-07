@@ -9,16 +9,18 @@ import { site } from "@/lib/site";
 
 const departments = [
   { href: "/mothers-day", label: "Mother’s Day" },
+  { href: "/same-day-flower-delivery-nyc", label: "Same-day NYC" },
+  { href: "/flower-delivery-nyc", label: "Flower delivery NYC" },
+  { href: "/flower-delivery-brooklyn-ny", label: "Brooklyn" },
+  { href: "/flower-delivery-manhattan-ny", label: "Manhattan" },
+  { href: "/florist-queens-ny", label: "Queens florist" },
+  { href: "/flower-bouquets", label: "Bouquets" },
   { href: "/categories", label: "Categories" },
   { href: "/arrangements", label: "All flowers" },
   { href: "/flowers/roses", label: "Roses" },
   { href: "/occasions/birthday", label: "Birthday" },
   { href: "/occasions/anniversary", label: "Anniversary" },
-  { href: "/occasions/romance", label: "Romance" },
-  { href: "/styles/gift-box", label: "Flowers in a box" },
-  { href: "/styles/hatbox", label: "Hatboxes" },
-  { href: "/for/her", label: "For her" },
-  { href: "/delivery", label: "Same-day" },
+  { href: "/same-day-flower-delivery-los-angeles", label: "Same-day LA" },
   { href: "/nyc", label: "NYC boroughs" },
   { href: "/sell", label: "Sell on Petalswift" },
   { href: "/blog", label: "Blog" },
@@ -48,13 +50,11 @@ export function SiteHeader() {
           />
 
           <Link
-            href="/delivery"
-            className="hidden min-w-[132px] shrink-0 rounded-full px-3 py-2 text-xs leading-tight text-porcelain/95 hover:bg-white/10 xl:block"
+            href="/same-day-flower-delivery-nyc"
+            className="hidden min-w-[148px] shrink-0 rounded-full px-3 py-2 text-xs leading-tight text-porcelain/95 hover:bg-white/10 xl:block"
           >
-            <span className="block font-semibold">Same-day delivery</span>
-            <span className="block text-porcelain/75">
-              to New York City &amp; Los Angeles
-            </span>
+            <span className="block font-semibold">Same-day NYC flowers</span>
+            <span className="block text-porcelain/75">FREE delivery at $100+</span>
           </Link>
 
           <form

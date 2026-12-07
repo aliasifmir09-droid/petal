@@ -14,9 +14,11 @@ import { boroughs, site } from "@/lib/site";
 import { breadcrumbSchema, faqSchemaFrom } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Same-Day Flower Delivery Fees & Cutoffs",
+  title: {
+    absolute: "NYC Same-Day Delivery Fees — Free at $100+ | Petalswift",
+  },
   description:
-    "Petalswift delivery: FREE on orders $100+, $15 under $100, Express +$20 until 6:30pm. Order by 2:00pm local for hand delivery by 7:00pm. No service fees.",
+    "FREE same-day hand delivery at $100+. Flat $15 under $100. Express +$20 until 6:30pm. Order by 2:00pm local for delivery by 7:00pm. No service fees.",
   alternates: { canonical: "/delivery" },
 };
 

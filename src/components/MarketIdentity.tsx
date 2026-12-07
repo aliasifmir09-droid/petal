@@ -118,9 +118,46 @@ export function MarketIdentity() {
             . Email: <ContactEmail className="font-semibold text-leaf hover:underline" />.
             Nationwide delivery is not available yet.
           </p>
-          <p className="mt-4 text-sm">
+          <p className="mt-4 text-sm leading-relaxed">
+            <Link
+              href="/same-day-flower-delivery-nyc"
+              className="font-semibold text-leaf hover:underline"
+            >
+              Same-day NYC
+            </Link>
+            {" · "}
+            <Link href="/flower-delivery-nyc" className="font-semibold text-leaf hover:underline">
+              Flower delivery NYC
+            </Link>
+            {" · "}
+            <Link href="/mothers-day" className="font-semibold text-leaf hover:underline">
+              Mother&apos;s Day
+            </Link>
+            {" · "}
+            <Link
+              href="/flower-delivery-brooklyn-ny"
+              className="font-semibold text-leaf hover:underline"
+            >
+              Brooklyn
+            </Link>
+            {" · "}
+            <Link
+              href="/flower-delivery-manhattan-ny"
+              className="font-semibold text-leaf hover:underline"
+            >
+              Manhattan
+            </Link>
+            {" · "}
+            <Link href="/florist-queens-ny" className="font-semibold text-leaf hover:underline">
+              Queens florist
+            </Link>
+            {" · "}
+            <Link href="/flower-bouquets" className="font-semibold text-leaf hover:underline">
+              Bouquets
+            </Link>
+            {" · "}
             <Link href="/nyc" className="font-semibold text-leaf hover:underline">
-              New York City
+              NYC guides
             </Link>
             {" · "}
             <Link href="/los-angeles" className="font-semibold text-leaf hover:underline">

@@ -195,7 +195,7 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-astoria-queens-ny",
     title: "Flower Delivery Astoria, Queens",
     description:
-      "Same-day Astoria flower delivery. FREE at $100+. $15 under $100. Ditmars & Steinway. Order by 2:00pm local.",
+      "Same-day Astoria flower delivery. FREE at $100+. $15 under $100. Ditmars and Steinway. Order by 2:00pm local.",
     h1: "Flower delivery in Astoria, Queens.",
     kicker: "Astoria · free delivery $100+",
     boroughSlug: "queens",

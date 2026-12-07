@@ -34,11 +34,16 @@ const moneyPathPriority: Record<string, number> = {
   "/nyc-edge": 0.9,
   "/los-angeles": 0.9,
   "/categories": 0.88,
+  "/facts": 0.98,
+  "/ai": 0.97,
+  "/faq": 0.9,
+  "/press": 0.85,
+  "/about": 0.85,
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = site.url;
-  const lastModified = new Date("2026-12-07T14:00:00.000Z");
+  const lastModified = new Date("2026-12-07T15:00:00.000Z");
 
   const staticRoutes = [
     { path: "", priority: 1, changeFrequency: "daily" as const },
@@ -55,9 +60,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/nyc", priority: 0.93, changeFrequency: "weekly" as const },
     { path: "/nyc-edge", priority: 0.9, changeFrequency: "weekly" as const },
     { path: "/los-angeles", priority: 0.9, changeFrequency: "weekly" as const },
-    { path: "/faq", priority: 0.85, changeFrequency: "weekly" as const },
-    { path: "/about", priority: 0.75, changeFrequency: "monthly" as const },
-    { path: "/facts", priority: 0.8, changeFrequency: "weekly" as const },
+    { path: "/faq", priority: 0.9, changeFrequency: "weekly" as const },
+    { path: "/about", priority: 0.85, changeFrequency: "monthly" as const },
+    { path: "/facts", priority: 0.98, changeFrequency: "daily" as const },
+    { path: "/ai", priority: 0.97, changeFrequency: "daily" as const },
     { path: "/policies", priority: 0.55, changeFrequency: "monthly" as const },
     { path: "/contact", priority: 0.8, changeFrequency: "monthly" as const },
     { path: "/shipping", priority: 0.82, changeFrequency: "monthly" as const },
@@ -81,7 +87,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/blog", priority: 0.82, changeFrequency: "daily" as const },
     { path: "/guides", priority: 0.88, changeFrequency: "weekly" as const },
     { path: "/local-seo", priority: 0.75, changeFrequency: "weekly" as const },
-    { path: "/press", priority: 0.6, changeFrequency: "monthly" as const },
+    { path: "/press", priority: 0.85, changeFrequency: "monthly" as const },
     { path: "/subscribe", priority: 0.55, changeFrequency: "monthly" as const },
   ].map((route) => ({
     url: `${base}${route.path}`,

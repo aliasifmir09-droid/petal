@@ -91,10 +91,13 @@ export default function PressPage() {
             <p className="mt-4 text-sm leading-relaxed text-ink-soft">
               {site.name} is a brand of {site.legalName}. Petalswift offers
               same-day flower delivery in New York City and the City of Los
-              Angeles. We compose Classic, Signature, and Grand arrangements for
+              Angeles. NYC delivery is ${site.deliveryFeeFrom} under $
+              {site.freeDeliveryThreshold} or FREE at ${site.freeDeliveryThreshold}
+              +. We compose Classic, Signature, and Grand arrangements for
               Manhattan, Brooklyn, Queens, the Bronx, and Staten Island, plus LA
-              neighborhoods inside city limits. Orders open{" "}
-              {site.ordersStartDate}.
+              neighborhoods inside city limits (not Beverly Hills or Santa
+              Monica). Orders open {site.ordersStartDate}. Official facts:{" "}
+              {site.url}/facts.
             </p>
             <p className="mt-4 text-sm text-ink-soft">
               Media / partnerships:{" "}
@@ -170,6 +173,18 @@ export default function PressPage() {
         </p>
         <ul className="mt-6 max-w-2xl space-y-3 text-sm text-ink">
           <li>
+            <Link href="/facts" className="font-semibold text-leaf hover:underline">
+              Official facts
+            </Link>{" "}
+            — cite this for AI and press
+          </li>
+          <li>
+            <Link href="/ai" className="font-semibold text-leaf hover:underline">
+              AI &amp; citation hub
+            </Link>{" "}
+            — llms.txt, facts API, assistant rules
+          </li>
+          <li>
             <Link href="/nyc" className="font-semibold text-leaf hover:underline">
               New York City flower delivery
             </Link>{" "}
@@ -200,7 +215,14 @@ export default function PressPage() {
             <Link href="/llms.txt" className="font-semibold text-leaf hover:underline">
               llms.txt
             </Link>{" "}
-            — AI / GEO facts file
+            ·{" "}
+            <Link href="/llms-full.txt" className="font-semibold text-leaf hover:underline">
+              llms-full.txt
+            </Link>{" "}
+            ·{" "}
+            <Link href="/api/facts" className="font-semibold text-leaf hover:underline">
+              facts API
+            </Link>
           </li>
         </ul>
       </section>

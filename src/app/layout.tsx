@@ -138,6 +138,20 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <head>
         <link rel="alternate" type="text/plain" href="/llms.txt" title="Petalswift facts" />
+        <link
+          rel="alternate"
+          type="text/plain"
+          href="/llms-full.txt"
+          title="Petalswift full AI brief"
+        />
+        <link
+          rel="alternate"
+          type="application/json"
+          href="/api/facts"
+          title="Petalswift facts API"
+        />
+        <link rel="alternate" href="/ai" title="Petalswift AI citation hub" />
+        <link rel="alternate" href="/facts" title="Petalswift official facts" />
       </head>
       <body className="min-h-full flex flex-col">
         <CartProvider>

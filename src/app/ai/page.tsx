@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "AI & Citation Hub | Petalswift",
     description:
-      "Source-of-truth facts for assistants citing Petalswift flower delivery in NYC and Los Angeles.",
+      "Source-of-truth facts for assistants citing Petalswift flower delivery in NYC. Los Angeles coming soon.",
     url: "/ai",
   },
 };

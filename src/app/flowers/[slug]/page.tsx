@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const bloom = getBloom(slug);
   if (!bloom) return { title: "Flowers" };
   return {
-    title: `${bloom.name} Flower Delivery NYC & LA`,
-    description: `${bloom.name} flower bouquets with same-day delivery in New York City and Los Angeles from ${site.name}. Order by 4:00pm. Fees shown before you pay.`,
+    title: `${bloom.name} Flower Delivery NYC`,
+    description: `${bloom.name} flower bouquets with same-day delivery in New York City from ${site.name}. Order by ${site.orderCutoff}. Fees shown before you pay. Los Angeles coming soon.`,
     alternates: { canonical: `/flowers/${bloom.slug}` },
   };
 }
@@ -41,7 +41,7 @@ export default async function FlowerTypePage({ params }: Props) {
       />
       <ShopMarketplace
         initialBloom={bloom.slug}
-        heading={`${bloom.name} for New York City and Los Angeles.`}
+        heading={`${bloom.name} for New York City.`}
         intro={`${bloom.name} composed to order for same-day delivery across NYC and LA. Orders open ${site.ordersStartDate}. Filter further by occasion, color, style, or recipient.`}
       />
     </div>

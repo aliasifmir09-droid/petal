@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     absolute: "Google Business Profile Checklist | Petalswift NYC",
   },
   description:
-    "Petalswift Google Business Profile checklist: Jackson Heights office NAP, service areas for New York City and Los Angeles, hours, photos, and review rules before May 1, 2027.",
+    "Petalswift Google Business Profile checklist: claim and verify the Jackson Heights office NAP, NYC service areas, hours, photos, and review rules before May 1, 2027.",
   alternates: { canonical: "/google-business" },
 };
 
@@ -33,9 +33,10 @@ export default function GoogleBusinessPage() {
           Google Business Profile checklist.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Claim the profile with the exact office NAP below. Service areas are
-          New York City and the City of Los Angeles only. Do not mark this
-          address as a walk-in flower shop.
+          {site.gbpStatus} Claim the profile with the exact office NAP below.
+          Service area for launch is New York City only. Do not mark this
+          address as a walk-in flower shop. Do not advertise Los Angeles until
+          the partner is live.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a
@@ -44,7 +45,7 @@ export default function GoogleBusinessPage() {
             rel="noopener noreferrer"
             className="inline-flex bg-leaf px-7 py-3.5 text-sm text-porcelain transition-colors hover:bg-leaf-deep"
           >
-            Open Google Maps listing
+            Open office on Google Maps
           </a>
           <Link
             href="/launch"

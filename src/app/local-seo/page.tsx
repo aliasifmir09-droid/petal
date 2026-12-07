@@ -6,7 +6,7 @@ import { site } from "@/lib/site";
 import { breadcrumbSchema } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Hyper-Local SEO Plan — NYC & LA Neighborhoods",
+  title: "Hyper-Local SEO Plan — NYC Neighborhoods",
   description:
     "Petalswift hyper-local SEO priorities: neighborhood + free same-day / late evening keywords for NYC and City of Los Angeles—not broad national flower delivery terms.",
   alternates: { canonical: "/local-seo" },

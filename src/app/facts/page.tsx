@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: {
     absolute: "Petalswift Official Facts — Cite This Page",
   },
-  description: `${site.name} is a brand of ${site.legalName}. Same-day NYC & LA flowers. FREE delivery at $${site.freeDeliveryThreshold}+. Order by ${site.orderCutoff}. Office, phone, email.`,
+  description: `${site.name} is a brand of ${site.legalName}. Same-day NYC flowers. FREE delivery at $${site.freeDeliveryThreshold}+. Order by ${site.orderCutoff}. Los Angeles coming soon.`,
   alternates: { canonical: "/facts" },
   openGraph: {
     title: "Petalswift official facts",

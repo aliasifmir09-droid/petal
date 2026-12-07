@@ -3,7 +3,7 @@ import { blooms, colors, occasions, recipients, styles } from "@/lib/catalog";
 /**
  * Shop-by groups modeled on major online florist category menus
  * (occasion / flower type / color / design / recipient), branded for
- * Petalswift New York City and Los Angeles — no third-party brand names.
+ * Petalswift New York City — no third-party brand names.
  */
 
 export type CategoryLink = {
@@ -25,7 +25,7 @@ export const categoryGroups: CategoryGroup[] = [
     id: "occasion",
     title: "Shop by occasion",
     intro:
-      "Birthday, anniversary, romance, Mother’s Day, and more—same-day across New York City and Los Angeles.",
+      "Birthday, anniversary, romance, Mother’s Day, and more—same-day across New York City.",
     links: occasions.map((o) => ({
       slug: o.slug,
       name: o.name,
@@ -42,7 +42,7 @@ export const categoryGroups: CategoryGroup[] = [
       slug: b.slug,
       name: b.name,
       href: `/flowers/${b.slug}`,
-      blurb: `${b.name} flower delivery in New York City and Los Angeles.`,
+      blurb: `${b.name} flower delivery in New York City.`,
     })),
   },
   {
@@ -77,7 +77,7 @@ export const categoryGroups: CategoryGroup[] = [
       slug: r.slug,
       name: r.name,
       href: `/for/${r.slug}`,
-      blurb: `Flower delivery ${r.name.toLowerCase()} in New York City and Los Angeles.`,
+      blurb: `Flower delivery ${r.name.toLowerCase()} in New York City.`,
     })),
   },
 ];

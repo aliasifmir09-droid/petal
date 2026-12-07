@@ -11,6 +11,8 @@ type CityEntityGuideProps = {
   campuses: LocalPlace[];
   faqs: CityDeliveryFaq[];
   secondaryLinks?: { href: string; label: string }[];
+  /** When true, do not present the city as orderable. */
+  comingSoon?: boolean;
 };
 
 export function CityEntityGuide({
@@ -22,6 +24,7 @@ export function CityEntityGuide({
   campuses,
   faqs,
   secondaryLinks = [],
+  comingSoon = false,
 }: CityEntityGuideProps) {
   const servedHospitals = hospitals.filter(
     (h) => !/not served|outside/i.test(h.area) && !/outside/i.test(h.note ?? ""),
@@ -34,16 +37,29 @@ export function CityEntityGuide({
     <div className="space-y-16">
       <section className="site-shell border border-line bg-porcelain/70 px-6 py-8 md:px-10">
         <p className="text-[0.7rem] uppercase tracking-[0.18em] text-ink-soft/75">
-          Same-day rules · {cityLabel}
+          {comingSoon ? `Coming soon · ${cityLabel}` : `Same-day rules · ${cityLabel}`}
         </p>
         <p className="mt-4 max-w-3xl text-base leading-relaxed text-ink md:text-lg">
-          Order by <strong>{cutoff}</strong> for same-day delivery. Orders open{" "}
-          {site.ordersStartDate}. Fees publish after ZIP entry—before you pay.
-          Call{" "}
-          <a href={`tel:${site.phone}`} className="font-semibold text-leaf hover:underline">
-            {site.phoneDisplay}
-          </a>{" "}
-          for hospital desks, hotels, and timed lobby handoffs.
+          {comingSoon ? (
+            <>
+              {site.comingSoonLa} {site.laFulfillment} Planned cutoff when live:{" "}
+              <strong>{cutoff}</strong>. Call{" "}
+              <a href={`tel:${site.phone}`} className="font-semibold text-leaf hover:underline">
+                {site.phoneDisplay}
+              </a>{" "}
+              or use the contact form to join the launch list.
+            </>
+          ) : (
+            <>
+              Order by <strong>{cutoff}</strong> for same-day delivery. Orders open{" "}
+              {site.ordersStartDate}. Fees publish after ZIP entry—before you pay.
+              Call{" "}
+              <a href={`tel:${site.phone}`} className="font-semibold text-leaf hover:underline">
+                {site.phoneDisplay}
+              </a>{" "}
+              for hospital desks, hotels, and timed lobby handoffs.
+            </>
+          )}
         </p>
         {secondaryLinks.length > 0 ? (
           <div className="mt-6 flex flex-wrap gap-3">

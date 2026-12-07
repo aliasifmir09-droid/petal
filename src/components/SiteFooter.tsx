@@ -10,8 +10,8 @@ export function SiteFooter() {
         <div>
           <BrandLogo variant="on-dark" size="lg" href="/" />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-porcelain/72">
-            Luxury flowers and composed bouquets for New York City and Los
-            Angeles.
+            Luxury flowers and composed bouquets for New York City. Los Angeles
+            coming soon.
           </p>
         </div>
 
@@ -66,8 +66,8 @@ export function SiteFooter() {
               </Link>
             </li>
             <li>
-              <Link href="/same-day-flower-delivery-los-angeles" className="hover:text-porcelain">
-                Same-day flower delivery Los Angeles
+              <Link href="/los-angeles" className="hover:text-porcelain">
+                Los Angeles coming soon
               </Link>
             </li>
             <li>
@@ -103,11 +103,6 @@ export function SiteFooter() {
             <li>
               <Link href="/nyc" className="hover:text-porcelain">
                 NYC delivery guide
-              </Link>
-            </li>
-            <li>
-              <Link href="/los-angeles" className="hover:text-porcelain">
-                Los Angeles delivery guide
               </Link>
             </li>
             <li>
@@ -292,8 +287,8 @@ export function SiteFooter() {
               </li>
             ))}
             <li>
-              <Link href="/los-angeles" className="font-semibold hover:text-porcelain">
-                Los Angeles
+              <Link href="/los-angeles" className="hover:text-porcelain">
+                Los Angeles coming soon
               </Link>
             </li>
           </ul>

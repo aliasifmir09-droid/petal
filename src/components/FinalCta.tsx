@@ -19,9 +19,8 @@ export function FinalCta() {
           </p>
           <p className="relative mt-6 max-w-xl text-base leading-relaxed text-ink-soft md:text-lg">
             Orders open {site.ordersStartDate}. Shop Mother&apos;s Day early,
-            browse arrangements now, or call the atelier when checkout goes live.
-            Los Angeles same-day uses a local partner. Nationwide delivery is not
-            available yet.
+            browse arrangements now, or call the atelier when checkout goes live.{" "}
+            {site.nycFulfillment} {site.comingSoonLa}
           </p>
           <div className="relative mt-11 flex flex-wrap gap-4">
             <Link href="/mothers-day" className="btn-spark">

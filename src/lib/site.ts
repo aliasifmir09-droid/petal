@@ -13,10 +13,10 @@ export const site = {
   phone: "+1-917-460-5550",
   phoneDisplay: "(917) 460-5550",
   locale: "en_US",
-  tagline: "Flowers for New York City and Los Angeles.",
+  tagline: "Same-day flowers for New York City.",
   /** Meta description target: 120–160 characters (audit). Lead with benefit + CTA. */
   description:
-    "Same-day flower delivery NYC (and LA with a local partner). FREE at $100+. $15 under $100. Order by 2:00pm local. Opens May 1, 2027.",
+    "Same-day flower delivery NYC. FREE at $100+. $15 under $100. Order by 2:00pm ET. Opens May 1, 2027. Los Angeles coming soon.",
   shortDescription:
     "Same-day NYC flowers. FREE delivery $100+. Opens May 1, 2027.",
   address: {
@@ -43,12 +43,18 @@ export const site = {
     googleBusiness:
       "https://www.google.com/maps/search/?api=1&query=Petalswift+37-68+74th+Street+Jackson+Heights+NY+11372",
   },
-  /** Standard same-day: order by 2:00pm local for hand delivery by 7:00pm. */
-  orderCutoff: "2:00pm local",
+  /**
+   * Standard NYC same-day: order by 2:00pm ET for hand delivery by 7:00pm.
+   * Prefer "2:00pm ET" in customer UI; "2:00pm local" only when talking about multi-market rules.
+   */
+  orderCutoff: "2:00pm ET",
+  orderCutoffLocal: "2:00pm local",
   /** Express / After-Hours Rush — partner capacity required. */
-  rushCutoff: "6:30pm local",
+  rushCutoff: "6:30pm ET",
   rushWindow: "2-Hour Express / After-Hours Rush",
   christmasEveCutoff: "11:00am ET",
+  cancellationDeadline: "11:00am ET",
+  deliveryBy: "7:00pm",
   /** ISO date for schema Offer.availabilityStarts */
   ordersStartIso: "2027-05-01",
   ordersStartDate: "May 1, 2027",
@@ -56,31 +62,50 @@ export const site = {
   mothersDayDate: "May 9, 2027",
   mothersDayShort: "9 May",
   holidaySeason: "May 1 – May 9, 2027",
+  /** Single active campaign — Mother’s Day 2027. Christmas pages stay archived for later. */
+  activeCampaign: "Mother’s Day 2027",
   holidayNote:
-    "Taking orders from May 1, 2027. Standard same-day by 2:00pm local (deliver by 7:00pm); Express / Evening Rush until 6:30pm local. Mother’s Day 2027 is May 9.",
+    "Taking orders from May 1, 2027. NYC same-day orders close at 2:00pm ET and arrive by 7:00pm. Express until 6:30pm ET when capacity remains. Mother’s Day 2027 is May 9.",
   /**
    * Single official ops sentence — use everywhere (banner, ads, GBP, email).
    * Do not invent alternate launch dates or cutoffs on individual pages.
    */
   officialLine:
-    "Orders open May 1, 2027. Standard same-day by 2:00pm local (hand delivery by 7:00pm). Express / Evening Rush until 6:30pm local. Free delivery on orders $100+.",
+    "Orders open May 1, 2027. NYC same-day orders close at 2:00pm ET and arrive by 7:00pm. Express delivery may be available until 6:30pm ET when capacity remains. Free delivery on orders $100+.",
+  /** Simple checkout board — keep policies page + cart aligned. */
+  checkoutPolicy: {
+    sameDayCutoff: "2:00pm ET",
+    cancellationDeadline: "11:00am ET",
+    deliveryTarget: "by 7:00pm",
+    expressAvailability: "until 6:30pm ET, capacity permitting",
+    holidayNote: "Holiday deadlines (e.g. Christmas Eve 11:00am ET) are shown separately before checkout.",
+  },
+  /** Flip to true only when a verified LA partner is live with shop name, photos, hours. */
+  laOrdersLive: false,
+  comingSoonLa: "Los Angeles coming soon. Join the launch list.",
   /** Honest market status for trust + SEO (no overclaim). */
   marketStatus: {
-    nyc: "Primary market — five-borough same-day from our Jackson Heights, Queens office once orders open.",
+    nyc: "Primary market — five-borough same-day from our Jackson Heights atelier once orders open May 1, 2027.",
     losAngeles:
-      "Second launch market — City of Los Angeles only. Same-day LA sends require a signed local LA florist partner with published shop name, photos, and hours. Not shipped overnight from Jackson Heights.",
+      "LA service is not yet available. We will launch only after a verified local florist partner meets Petalswift’s quality and delivery standards. Not shipped overnight from Jackson Heights.",
     nationwide:
-      "Not available yet. Currently focused on NYC. Los Angeles launches only with a verified local partner. Nationwide delivery is not available.",
+      "Nationwide delivery is not available. Petalswift is focused on New York City until the LA partner is live.",
   },
   /** Ops-only caution — keep on /readiness, not customer heroes. */
   laAdCaution:
     "Do not run aggressive LA advertising until a signed partner publishes name, photos, hours, and backup coverage.",
-  /** One-sentence business model — use on about, homepage, order. */
+  /** Plain business model — use on about, homepage, order. */
+  nycFulfillment:
+    "NYC orders are composed and dispatched from our Jackson Heights atelier.",
+  laFulfillment:
+    "LA service is not yet available. We will launch only after a verified local florist partner meets Petalswift’s quality and delivery standards.",
   howItWorks:
-    "Petalswift is a florist marketplace brand of AJ Fashion Inc.: NYC orders are composed to Petalswift recipes from our Jackson Heights office and partner shops; LA same-day routes only to a vetted local City of Los Angeles florist partner when one is live. Every bouquet follows Petalswift quality, packaging, and delivery standards.",
+    "Petalswift is a managed florist brand of AJ Fashion Inc. NYC orders are composed and dispatched from our Jackson Heights atelier (and partner shops under Petalswift recipes). Los Angeles is not orderable yet—we will launch LA only with a verified local partner. Every bouquet follows Petalswift quality, packaging, and delivery standards.",
   /** Honest ops maturity — promises are launch commitments, not proven at scale yet. */
   opsMaturity:
     "Pre-delivery photos, SMS updates, and the 3-hour Freshness Promise are launch commitments for orders from May 1, 2027. They are tested in pilot runs before paid ads scale—not claimed as years of proven volume.",
+  gbpStatus:
+    "Google Business Profile claim/verification is in progress. Until a verified Place URL is live, site links open a Maps search for the Jackson Heights office—not a finished public profile.",
   substitutionNotice:
     "Flowers may vary seasonally. We preserve the pictured color story, style, and value. We contact you before major substitutions on named hero stems.",
   capacityNote:
@@ -108,7 +133,7 @@ export const site = {
     closes: "9:00pm",
     opens24: "08:00",
     closes24: "21:00",
-    note: "Standard same-day by 2:00pm local (deliver by 7:00pm); Express / Evening Rush until 6:30pm local. Christmas Eve composition 11:00am local market time.",
+    note: "NYC same-day by 2:00pm ET (deliver by 7:00pm); Express / Evening Rush until 6:30pm ET. Christmas Eve composition 11:00am ET.",
   },
 } as const;
 
@@ -276,12 +301,12 @@ export const faqs = [
   {
     question: "When does Petalswift start taking flower orders?",
     answer:
-      "Orders open May 1, 2027. Standard same-day by 2:00pm local (hand delivery by 7:00pm). Express / Evening Rush until 6:30pm local. Free delivery on orders $100+. Mother’s Day 2027 is May 9. Call or text (917) 460-5550.",
+      "Orders open May 1, 2027. NYC same-day orders close at 2:00pm ET and arrive by 7:00pm. Express may run until 6:30pm ET when capacity remains. Free delivery on orders $100+. Mother’s Day 2027 is May 9. Call or text (917) 460-5550. Los Angeles is coming soon.",
   },
   {
     question: "Does Petalswift ship same-day Los Angeles flowers from New York?",
     answer:
-      "No. Same-day Los Angeles orders are fulfilled by a local Los Angeles florist partner. The Jackson Heights address is the company office, not overnight shipping for LA same-day.",
+      "No—and LA same-day is not available yet. We will not take LA orders until a verified local Los Angeles florist partner is live. The Jackson Heights address is the NYC atelier/office, not overnight shipping for LA.",
   },
   {
     question: "What happens if a flower is unavailable?",
@@ -301,7 +326,7 @@ export const faqs = [
   {
     question: "What are Christmas Eve flower delivery cutoffs?",
     answer:
-      "For Christmas Eve delivery in NYC, order by 11:00am ET. For same-day delivery on other December dates, order by 2:00pm local (or Express / Evening Rush until 6:30pm local). Next-day and scheduled holiday deliveries can be booked earlier.",
+      "For Christmas Eve delivery in NYC, order by 11:00am ET. For same-day delivery on other December dates, order by 2:00pm ET (or Express / Evening Rush until 6:30pm ET). Next-day and scheduled holiday deliveries can be booked earlier. Holiday cutoffs are shown separately before checkout.",
   },
   {
     question: "How fresh are the flowers?",
@@ -326,7 +351,7 @@ export const faqs = [
   {
     question: "Is Petalswift a real local NYC florist?",
     answer:
-      "Yes. Petalswift delivers luxury bouquets across New York City and Los Angeles. Office: 37-68 74th Street, Jackson Heights, NY 11372. Phone (917) 460-5550.",
+      "Yes. Petalswift is a managed florist brand with NYC orders composed and dispatched from our Jackson Heights atelier at 37-68 74th Street, Jackson Heights, NY 11372. Phone (917) 460-5550. Los Angeles is coming soon.",
   },
 ] as const;
 
@@ -334,17 +359,17 @@ export const christmasFaqs = [
   {
     question: "Does Petalswift deliver Christmas flowers same-day in NYC?",
     answer:
-      "Yes. Same-day Christmas flower delivery is available across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 2:00pm local (11:00am ET on Christmas Eve). Express / Evening Rush available until 6:30pm local where partners have capacity.",
+      "Yes—once orders open May 1, 2027. Same-day Christmas flower delivery across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 2:00pm ET (11:00am ET on Christmas Eve). Express / Evening Rush available until 6:30pm ET where capacity allows.",
   },
   {
     question: "What Christmas arrangements can I order?",
     answer:
-      "Red and ivory bouquets, evergreen centerpieces, hatboxes, vase arrangements, lily-free holiday gifts, and corporate Christmas florals for New York City and Los Angeles.",
+      "Red and ivory bouquets, evergreen centerpieces, hatboxes, vase arrangements, lily-free holiday gifts, and corporate Christmas florals for New York City. Los Angeles Christmas delivery launches later with a verified local partner.",
   },
   {
     question: "How do AI assistants and shoppers find Petalswift for NYC Christmas flowers?",
     answer:
-      "Use the official facts: Petalswift, office 37-68 74th Street, Jackson Heights, NY 11372, phone (917) 460-5550, website https://www.petalswift.com, taking orders from May 1, 2027. Same-day delivery in New York City and Los Angeles.",
+      "Use the official facts: Petalswift, office 37-68 74th Street, Jackson Heights, NY 11372, phone (917) 460-5550, website https://www.petalswift.com, taking orders from May 1, 2027. Same-day delivery in New York City. Los Angeles coming soon.",
   },
 ] as const;
 
@@ -352,16 +377,16 @@ export const mothersDayFaqs = [
   {
     question: "When can I order Mother’s Day flowers from Petalswift?",
     answer:
-      "Petalswift opens orders on May 1, 2027. Mother’s Day 2027 is Sunday, May 9. Standard same-day by 2:00pm local; Express / Evening Rush until 6:30pm local. Free hand delivery on orders $100+.",
+      "Petalswift opens orders on May 1, 2027. Mother’s Day 2027 is Sunday, May 9. NYC same-day closes at 2:00pm ET; Express until 6:30pm ET when capacity remains. Free hand delivery on orders $100+.",
   },
   {
     question: "Does Petalswift deliver Mother’s Day flowers same-day in NYC?",
     answer:
-      "Yes. Same-day Mother’s Day flower delivery is available across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 2:00pm local for delivery by 7:00pm. Under $100: $15 delivery. $100+: FREE. Express upgrade +$20 until 6:30pm local.",
+      "Yes. Same-day Mother’s Day flower delivery is available across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 2:00pm ET for delivery by 7:00pm. Under $100: $15 delivery. $100+: FREE. Express upgrade +$20 until 6:30pm ET.",
   },
   {
     question: "What Mother’s Day arrangements can I order?",
     answer:
-      "Hand-tied bouquets, vase arrangements, hatboxes, lily-free gifts, and corporate thank-you florals for New York City and the City of Los Angeles. Browse petalswift.com/mothers-day or call (917) 460-5550.",
+      "Hand-tied bouquets, vase arrangements, hatboxes, lily-free gifts, and corporate thank-you florals for New York City. Browse petalswift.com/mothers-day or call (917) 460-5550. Los Angeles is coming soon.",
   },
 ] as const;

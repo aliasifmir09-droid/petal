@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     absolute: "Christmas Flower Delivery in NYC | Same-Day Bouquets",
   },
   description:
-    "Taking Christmas flower orders from May 1, 2027. Same-day bouquets, centerpieces, and hatboxes in New York City and Los Angeles. Call (917) 460-5550.",
+    "Taking Christmas flower orders from May 1, 2027. Same-day bouquets, centerpieces, and hatboxes in New York City. Los Angeles coming soon. Call (917) 460-5550.",
   keywords: [
     "Christmas flower delivery NYC",
     "same day Christmas flowers New York",

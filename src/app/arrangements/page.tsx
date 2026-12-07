@@ -8,9 +8,9 @@ import { blooms, colors, occasions, recipients, styles } from "@/lib/catalog";
 import { breadcrumbSchema, itemListSchema } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Flower Bouquets for NYC and Los Angeles",
+  title: "Flower Bouquets for New York City",
   description:
-    "Flower bouquets for New York City and Los Angeles: hand-tied, vase, hatbox, lily-free, by occasion, color, bloom, and recipient. Same-day by 2:00pm local (NYC) / 2:00pm PT (LA). Orders open May 1, 2027.",
+    "Flower bouquets for New York City: hand-tied, vase, hatbox, lily-free, by occasion, color, bloom, and recipient. Same-day by 2:00pm ET. Orders open May 1, 2027. Los Angeles coming soon.",
   alternates: { canonical: "/arrangements" },
   openGraph: {
     title: "All Floral Arrangements | Petalswift NYC",

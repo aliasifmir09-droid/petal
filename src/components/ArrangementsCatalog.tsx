@@ -14,8 +14,8 @@ export function ArrangementsCatalog() {
       initialStyle={params.get("style") ?? "all"}
       initialOccasion={params.get("occasion") ?? "all"}
       initialQuery={params.get("q") ?? ""}
-      heading="Flower bouquets for New York City and Los Angeles."
-      intro="Hand-tied bouquets, vase bouquets, hatboxes, lily-free bunches, and mixed blooms. Same-day in both cities when you order by 4:00pm. Filter by style, color, bloom, recipient, and occasion."
+      heading="Flower bouquets for New York City."
+      intro="Hand-tied bouquets, vase bouquets, hatboxes, lily-free bunches, and mixed blooms. Same-day NYC when you order by 2:00pm ET. Los Angeles coming soon. Filter by style, color, bloom, recipient, and occasion."
     />
   );
 }

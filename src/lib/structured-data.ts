@@ -59,25 +59,25 @@ export function organizationSchema() {
     hasMap: site.googleBusinessUrl,
     areaServed: [
       { "@type": "City", name: "New York City" },
-      { "@type": "City", name: "Los Angeles" },
       ...boroughs.map((b) => ({
         "@type": "AdministrativeArea",
         name: `${b.name}, New York City`,
       })),
+      // Los Angeles stays out of areaServed until site.laOrdersLive is true.
     ],
     contactPoint: [
       {
         "@type": "ContactPoint",
         telephone: site.phone,
         contactType: "customer service",
-        areaServed: ["New York City", "Los Angeles"],
+        areaServed: ["New York City"],
         availableLanguage: ["English"],
       },
       {
         "@type": "ContactPoint",
         telephone: site.phone,
         contactType: "sales",
-        areaServed: ["New York City", "Los Angeles"],
+        areaServed: ["New York City"],
         availableLanguage: ["English"],
       },
     ],
@@ -329,9 +329,9 @@ export function howToOrderSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "HowTo",
-    name: "How to order flowers from Petalswift in NYC and Los Angeles",
+    name: "How to order flowers from Petalswift in New York City",
     description:
-      "Start a same-day or scheduled flower delivery across New York City and Los Angeles.",
+      "Start a same-day or scheduled flower delivery across New York City. Los Angeles is coming soon.",
     totalTime: "PT5M",
     estimatedCost: {
       "@type": "MonetaryAmount",
@@ -365,12 +365,11 @@ export function flowerDeliveryServiceSchema() {
   return {
     "@context": "https://schema.org",
     "@type": "Service",
-    name: "Same-Day Flower Delivery in New York City and Los Angeles",
+    name: "Same-Day Flower Delivery in New York City",
     serviceType: "Flower delivery",
     provider: { "@id": `${site.url}/#organization` },
     areaServed: [
       { "@type": "City", name: "New York City" },
-      { "@type": "City", name: "Los Angeles" },
       ...boroughs.map((b) => ({
         "@type": "AdministrativeArea",
         name: `${b.name}, New York City`,

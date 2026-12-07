@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { JsonLd } from "@/components/JsonLd";
 import { ShopMarketplace } from "@/components/ShopMarketplace";
 import { getOccasion, occasions } from "@/lib/catalog";
+import { site } from "@/lib/site";
 import { breadcrumbSchema } from "@/lib/structured-data";
 
 type Props = {
@@ -19,7 +20,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!occasion) return { title: "Occasions" };
   return {
     title: occasion.seoTitle,
-    description: `${occasion.name} flower bouquets with same-day delivery in New York City and Los Angeles. Order by 4:00pm. Fees shown before you pay.`,
+    description: `${occasion.name} flower bouquets with same-day delivery in New York City. Order by ${site.orderCutoff}. Fees shown before you pay. Los Angeles coming soon.`,
     alternates: { canonical: `/occasions/${occasion.slug}` },
   };
 }

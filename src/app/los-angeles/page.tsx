@@ -24,13 +24,13 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Same-Day Flower Delivery Los Angeles | Petalswift",
+    absolute: "Los Angeles Flower Delivery — Coming Soon | Petalswift",
   },
   description:
-    "City of Los Angeles coverage from Petalswift—same-day only with a verified local partner. Order by 2:00pm PT. Beverly Hills and Santa Monica not included.",
+    "Los Angeles coming soon. Petalswift will launch City of LA same-day only after a verified local florist partner meets our standards. Join the launch list. Beverly Hills and Santa Monica not included.",
   alternates: { canonical: "/los-angeles" },
   keywords: [
-    "same day flower delivery Los Angeles",
+    "Los Angeles flower delivery coming soon",
     "LA florist delivery",
     "Hollywood flower delivery",
     "Silver Lake flowers",
@@ -54,34 +54,34 @@ export default function LosAngelesIndexPage() {
 
       <section className="site-shell pb-12">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          City of Los Angeles · partner required
+          City of Los Angeles · not orderable yet
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          Los Angeles same-day—only with a verified local partner.
+          Los Angeles coming soon.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          {site.marketStatus.losAngeles} Until that partner is published on this
-          site, these pages are neighborhood coverage maps for planning—not a
-          claim that an LA atelier is already operating. Beverly Hills and Santa
-          Monica are outside City of LA limits. NYC remains the primary market.{" "}
+          {site.laFulfillment} These pages are neighborhood coverage maps for
+          planning—not an active order surface. Beverly Hills and Santa Monica
+          are outside City of LA limits. NYC is the only orderable market.{" "}
           {site.officialLine}
         </p>
         <p className="mt-4 max-w-2xl rounded-xl border border-line bg-porcelain/70 p-4 text-sm text-ink-soft">
-          What you should see before ordering LA same-day: partner shop name,
-          local photos, hours, and support coverage on this page.
+          Before LA goes live you will see: partner shop name, local photos,
+          hours, and support coverage on this page. Until then, do not expect
+          same-day LA checkout.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link
-            href="/order"
+            href="/contact"
             className="inline-flex bg-leaf px-7 py-3.5 text-sm text-porcelain transition-colors hover:bg-leaf-deep"
           >
-            How to order
+            Join the LA launch list
           </Link>
           <Link
-            href="/same-day-flower-delivery-los-angeles"
+            href="/order"
             className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-leaf hover:text-leaf"
           >
-            Same-day LA guide
+            Order NYC instead
           </Link>
         </div>
       </section>
@@ -125,10 +125,11 @@ export default function LosAngelesIndexPage() {
         hospitals={laHospitals}
         campuses={laCampuses}
         faqs={laFaqs}
+        comingSoon
         secondaryLinks={[
-          { href: "/occasions/get-well", label: "Get well" },
-          { href: "/occasions/sympathy", label: "Sympathy" },
-          { href: "/mothers-day", label: "Mother’s Day" },
+          { href: "/contact", label: "Join launch list" },
+          { href: "/order", label: "Order NYC" },
+          { href: "/mothers-day", label: "Mother’s Day NYC" },
           { href: "/google-business", label: "Google Business" },
         ]}
       />

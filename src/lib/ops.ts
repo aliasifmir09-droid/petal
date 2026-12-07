@@ -52,46 +52,47 @@ export type StudioPhoto = {
   caption: string;
 };
 
+/** Citywide NYC fee is always $15 under $100 / FREE at $100+ — keep zone fees aligned. */
 export const deliveryZones: DeliveryZone[] = [
   {
     borough: "Queens",
     slug: "queens",
-    fee: 12,
-    sameDayWindow: "4:00–8:00pm ET",
+    fee: 15,
+    sameDayWindow: "by 7:00pm ET",
     nextDayWindow: "10:00am–6:00pm ET",
-    notes: "Includes Astoria, Long Island City, Forest Hills, and Flushing.",
+    notes: "Includes Astoria, Long Island City, Forest Hills, and Flushing. $15 under $100 · FREE at $100+.",
   },
   {
     borough: "Manhattan",
     slug: "manhattan",
-    fee: 18,
-    sameDayWindow: "5:00–9:00pm ET",
+    fee: 15,
+    sameDayWindow: "by 7:00pm ET",
     nextDayWindow: "10:00am–7:00pm ET",
-    notes: "Lobby and doorman handoffs included with clear recipient notes.",
+    notes: "Lobby and doorman handoffs included with clear recipient notes. $15 under $100 · FREE at $100+.",
   },
   {
     borough: "Brooklyn",
     slug: "brooklyn",
-    fee: 16,
-    sameDayWindow: "5:00–9:00pm ET",
+    fee: 15,
+    sameDayWindow: "by 7:00pm ET",
     nextDayWindow: "10:00am–7:00pm ET",
-    notes: "Brownstones, walk-ups, and office buildings across core Brooklyn.",
+    notes: "Brownstones, walk-ups, and office buildings across core Brooklyn. $15 under $100 · FREE at $100+.",
   },
   {
     borough: "The Bronx",
     slug: "bronx",
-    fee: 18,
-    sameDayWindow: "5:00–8:30pm ET",
+    fee: 15,
+    sameDayWindow: "by 7:00pm ET",
     nextDayWindow: "11:00am–6:00pm ET",
-    notes: "Riverdale to Mott Haven—confirm buzzer/building access in notes.",
+    notes: "Riverdale to Mott Haven—confirm buzzer/building access in notes. $15 under $100 · FREE at $100+.",
   },
   {
     borough: "Staten Island",
     slug: "staten-island",
-    fee: 24,
-    sameDayWindow: "5:00–8:00pm ET",
+    fee: 15,
+    sameDayWindow: "by 7:00pm ET",
     nextDayWindow: "11:00am–6:00pm ET",
-    notes: "Same-day available most weekdays; next-day recommended for peak weekends.",
+    notes: "Same-day available most weekdays; next-day recommended for peak weekends. $15 under $100 · FREE at $100+.",
   },
 ];
 
@@ -210,7 +211,8 @@ export const policies: PolicySection[] = [
     title: "Cancellation policy",
     summary: "Cancel free before the arrangement is composed.",
     points: [
-      "Full cancellation is free until 2 hours before your delivery window opens. For same-day orders, cancel by 11:00am local market time (ET in NYC, PT in LA)—this is a cancellation deadline, not the 2:00pm same-day order cutoff.",
+      "Full cancellation is free until 2 hours before your delivery window opens. For same-day NYC orders, cancel by 11:00am ET—this is a cancellation deadline so we can stop composition, not the 2:00pm ET same-day order cutoff.",
+      "You can still place a same-day order until 2:00pm ET, but after 11:00am ET that order is locked for composition and cannot be fully cancelled for free.",
       "Once composition has started, we can reschedule to another NYC address/date when capacity allows.",
       "Christmas Eve and peak holiday slots may require earlier notice—call us as soon as plans change.",
       "No-shows with incorrect address or blocked building access are not refundable after a completed courier attempt; we will hold for a short redelivery window when possible.",
@@ -255,10 +257,10 @@ export const policies: PolicySection[] = [
     title: "2-Hour Express / After-Hours Rush",
     summary: "Available until 6:30pm local time.",
     points: [
-      "Standard same-day: order by 2:00pm local for hand delivery by 7:00pm.",
-      "Missed 2:00pm? Choose Express / Evening Rush up to 6:30pm local for same-night delivery.",
+      "Standard same-day NYC: order by 2:00pm ET for hand delivery by 7:00pm.",
+      "Missed 2:00pm ET? Choose Express / Evening Rush up to 6:30pm ET for same-night delivery when capacity remains.",
       "Rush is a published +$20 upgrade—never a hidden service fee.",
-      "If rush capacity is full, we offer the next available window when possible.",
+      "If rush capacity is full, we offer the next available window when possible. Los Angeles is not orderable yet.",
     ],
   },
   {

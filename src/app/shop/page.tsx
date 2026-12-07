@@ -40,7 +40,7 @@ export default function ShopPage() {
         </p>
       </div>
       <ShopMarketplace
-        heading="A flower marketplace for New York City and Los Angeles."
+        heading="A flower marketplace for New York City."
         intro="Browse every arrangement option—occasion, style, color, bloom, recipient, same-day and next-day—then send something considered."
       />
       <div className="site-shell pb-24">

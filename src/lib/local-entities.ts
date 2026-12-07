@@ -1,4 +1,3 @@
-import { losAngeles } from "@/lib/los-angeles";
 import { site } from "@/lib/site";
 
 export type LocalPlace = {
@@ -130,7 +129,7 @@ export const nycHospitals: LocalPlace[] = [
   {
     name: "NewYork-Presbyterian Brooklyn Methodist",
     area: "Park Slope",
-    note: "Brooklyn same-day when ordered by 2:00pm local (Express until 6:30pm).",
+    note: "Brooklyn same-day when ordered by 2:00pm ET (Express until 6:30pm).",
   },
   {
     name: "Mount Sinai Queens",
@@ -231,26 +230,26 @@ export const laCampuses: LocalPlace[] = [
 
 export const laFaqs: CityDeliveryFaq[] = [
   {
-    question: "What time do I order for same-day flower delivery in Los Angeles?",
-    answer: `Order by ${losAngeles.orderCutoff} for same-day delivery inside the City of Los Angeles. ${site.officialLine}`,
+    question: "Can I order same-day flower delivery in Los Angeles today?",
+    answer: `${site.comingSoonLa} ${site.laFulfillment} ${site.officialLine}`,
   },
   {
     question: "Are Los Angeles same-day flowers shipped from New York?",
     answer:
-      "No. Same-day Los Angeles orders are fulfilled by a local Los Angeles florist partner. The Jackson Heights address is the company office, not overnight shipping for LA same-day.",
+      "No. When LA launches, same-day orders will be fulfilled by a local Los Angeles florist partner—not overnight shipping from Jackson Heights. LA is not orderable yet.",
   },
   {
-    question: "Which Los Angeles neighborhoods does Petalswift serve?",
+    question: "Which Los Angeles neighborhoods will Petalswift serve?",
     answer:
-      "City of Los Angeles neighborhoods including Downtown, Silver Lake, Hollywood, Venice, Sherman Oaks, and Studio City. Beverly Hills and Santa Monica are not included in this launch.",
+      "Planned City of Los Angeles coverage includes Downtown, Silver Lake, Hollywood, Venice, Sherman Oaks, and Studio City. Beverly Hills and Santa Monica will not be included.",
   },
   {
     question: "Can you deliver to Los Angeles hospitals?",
-    answer: `Yes for City of LA hospital lobbies when policy allows. Call ${site.phoneDisplay} with desk instructions. Confirm the address is inside the city before ordering.`,
+    answer: `Not yet. After LA launch, City of LA hospital lobbies may be available when policy allows. Call ${site.phoneDisplay} to join the launch list.`,
   },
   {
     question: "How much is Los Angeles flower delivery?",
     answer:
-      "Central and Eastside from $16; Westside and Valley neighborhoods in the city $18. Fees show before you pay.",
+      "LA fees will publish when the partner is live (planned from about $16–$18 by area). Until then, LA checkout is closed.",
   },
 ];

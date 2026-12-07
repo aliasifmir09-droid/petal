@@ -90,13 +90,14 @@ export default function MothersDayPage() {
           {site.ordersStartDate}
         </p>
         <h1 className="md-headline font-display mt-4 max-w-5xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          Mother&apos;s Day flower delivery across New York City and Los Angeles.
+          Mother&apos;s Day flower delivery across New York City.
         </h1>
         <p className="md-summary mt-6 max-w-3xl text-base leading-relaxed text-ink-soft md:text-lg">
           Petalswift opens orders on {site.ordersStartDate}—eight days before
           Mother&apos;s Day {site.mothersDayDate}. Same-day bouquets, hatboxes,
-          vase arrangements, and lily-free gifts for all five NYC boroughs and
-          the City of Los Angeles. Order by {site.orderCutoff} for same-day.
+          vase arrangements, and lily-free gifts for all five NYC boroughs.
+          Order by {site.orderCutoff} for delivery by {site.deliveryBy}.{" "}
+          {site.comingSoonLa}
         </p>
         <div className="md-ops mt-8 flex flex-wrap gap-3">
           <Link
@@ -147,7 +148,11 @@ export default function MothersDayPage() {
             </li>
             <li>
               <strong className="text-ink">Same-day cutoff:</strong>{" "}
-              {site.orderCutoff} (NYC) · 2:00pm PT (Los Angeles)
+              {site.orderCutoff} (NYC) · Express until {site.rushCutoff}
+            </li>
+            <li>
+              <strong className="text-ink">Los Angeles:</strong>{" "}
+              {site.comingSoonLa}
             </li>
             <li>
               <strong className="text-ink">Delivery fees:</strong> from $

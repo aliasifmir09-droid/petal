@@ -15,12 +15,12 @@ export function MarketSeoCopy() {
           </h2>
           <p className="mt-5 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
             Petalswift is a New York City florist for same-day flower delivery
-            across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island.
-            FREE same-day hand delivery on orders ${site.freeDeliveryThreshold}+;
-            flat ${site.deliveryFeeFrom} under ${site.freeDeliveryThreshold}. Order
-            by {site.orderCutoff} for hand delivery by 7:00pm. Los Angeles same-day
-            uses a local City of Los Angeles florist partner (not overnight shipping
-            from Queens). Orders open {site.ordersStartDate}.{" "}
+            across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island.{" "}
+            {site.nycFulfillment} FREE same-day hand delivery on orders $
+            {site.freeDeliveryThreshold}+; flat ${site.deliveryFeeFrom} under $
+            {site.freeDeliveryThreshold}. Order by {site.orderCutoff} for hand
+            delivery by {site.deliveryBy}. Orders open {site.ordersStartDate}.{" "}
+            {site.comingSoonLa}{" "}
             <Link href="/readiness" className="font-semibold text-leaf hover:underline">
               See market readiness
             </Link>
@@ -95,13 +95,10 @@ export function MarketSeoCopy() {
               at ${site.freeDeliveryThreshold}+ · Express +$20 until {site.rushCutoff}.
             </li>
             <li>
-              <Link
-                href="/same-day-flower-delivery-los-angeles"
-                className="font-semibold text-leaf hover:underline"
-              >
-                Same-day flower delivery Los Angeles
+              <Link href="/los-angeles" className="font-semibold text-leaf hover:underline">
+                Los Angeles flower delivery
               </Link>{" "}
-              — City of Los Angeles only, with a local partner florist.
+              — {site.comingSoonLa}
             </li>
             <li>
               <Link href="/nyc" className="font-semibold text-leaf hover:underline">

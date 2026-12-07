@@ -8,7 +8,7 @@ const promos = [
     badge: "Free delivery $100+",
     title: "Same-day flower delivery NYC",
     support:
-      "Order by 2:00pm local. Flat $15 under $100 · FREE at $100+. Los Angeles same-day via a local partner.",
+      "Order by 2:00pm ET for delivery by 7:00pm. Flat $15 under $100 · FREE at $100+. Express until 6:30pm ET when capacity remains.",
     cta: "Shop same-day NYC",
     tone: "light" as const,
     image:
@@ -58,7 +58,7 @@ export function Hero() {
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3 md:mb-5">
           <p className="text-sm text-ink-soft">
             <span className="font-semibold text-ink">{site.name}</span> · Orders
-            open {site.ordersStartDate} · New York City &amp; Los Angeles
+            open {site.ordersStartDate} · New York City · {site.activeCampaign}
           </p>
           <Link
             href="/order"

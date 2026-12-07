@@ -21,6 +21,16 @@ export function SiteFooter() {
           </p>
           <ul className="mt-4 space-y-2.5 text-sm text-porcelain/85">
             <li>
+              <Link href="/ai" className="hover:text-porcelain">
+                AI &amp; citation hub
+              </Link>
+            </li>
+            <li>
+              <Link href="/facts" className="hover:text-porcelain">
+                Official facts
+              </Link>
+            </li>
+            <li>
               <Link href="/mothers-day" className="hover:text-porcelain">
                 Mother&apos;s Day flower delivery NYC
               </Link>

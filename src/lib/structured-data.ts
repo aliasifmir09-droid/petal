@@ -17,6 +17,17 @@ export function organizationSchema() {
     name: site.name,
     legalName: site.legalName,
     url: site.url,
+    brand: {
+      "@type": "Brand",
+      name: site.name,
+      logo: `${site.url}/logo.png`,
+      slogan: site.tagline,
+    },
+    parentOrganization: {
+      "@type": "Organization",
+      name: site.legalName,
+    },
+    slogan: site.tagline,
     logo: {
       "@type": "ImageObject",
       url: `${site.url}/icon.png`,
@@ -30,6 +41,8 @@ export function organizationSchema() {
     priceRange: site.priceRange,
     currenciesAccepted: "USD",
     paymentAccepted: site.paymentMethods.join(", "),
+    publishingPrinciples: `${site.url}/facts`,
+    knowsLanguage: "en-US",
     address: {
       "@type": "PostalAddress",
       streetAddress: site.address.streetAddress,
@@ -94,6 +107,14 @@ export function organizationSchema() {
       "New York City florist",
       "Los Angeles florist",
       "luxury bouquets Manhattan Brooklyn Queens Bronx Staten Island",
+      "pre-delivery bouquet photo",
+      "doorman flower delivery NYC",
+      "no relay flower fees",
+    ],
+    subjectOf: [
+      { "@type": "WebPage", name: "Official facts", url: `${site.url}/facts` },
+      { "@type": "WebPage", name: "AI & citation hub", url: `${site.url}/ai` },
+      { "@type": "WebPage", name: "NYC edge", url: `${site.url}/nyc-edge` },
     ],
     potentialAction: {
       "@type": "OrderAction",
@@ -157,7 +178,14 @@ export function websiteSchema() {
     name: site.name,
     description: site.shortDescription,
     publisher: { "@id": `${site.url}/#organization` },
+    about: { "@id": `${site.url}/#organization` },
     inLanguage: "en-US",
+    relatedLink: [
+      `${site.url}/facts`,
+      `${site.url}/ai`,
+      `${site.url}/llms.txt`,
+      `${site.url}/api/facts`,
+    ],
     potentialAction: {
       "@type": "SearchAction",
       target: {

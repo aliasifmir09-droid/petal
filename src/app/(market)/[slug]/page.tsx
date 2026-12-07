@@ -111,7 +111,7 @@ export default async function MarketLandingPage({ params }: Props) {
         {fee ? (
           <p className="mt-6 text-sm font-semibold text-ink">
             {"label" in fee && fee.label
-              ? `${fee.label} · window ${fee.sameDayWindow}`
+              ? `${fee.label} · ${fee.sameDayWindow}`
               : `Delivery fee $${fee.fee} · same-day window ${fee.sameDayWindow}`}{" "}
             · order by{" "}
             {page.cityName === "Los Angeles"

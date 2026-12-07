@@ -1,6 +1,6 @@
 /** SEO title target: 50–60 characters (SEOptimer / audit). Include CTR hook. */
 export const defaultTitle =
-  "Same-Day Flower Delivery NYC — Free at $100+ | Petalswift";
+  "Petalswift — Same-Day NYC Flowers, Free Delivery $100+";
 
 export const site = {
   name: "Petalswift",

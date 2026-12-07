@@ -51,13 +51,13 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Mother’s Day Flower Delivery NYC | Petalswift",
+    title: "Mother’s Day Flower Delivery NYC — Free at $100+ | Petalswift",
     description: site.holidayNote,
     url: "/mothers-day",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mother’s Day Flower Delivery NYC | Petalswift",
+    title: "Mother’s Day Flower Delivery NYC — Free at $100+ | Petalswift",
     description: site.holidayNote,
   },
 };

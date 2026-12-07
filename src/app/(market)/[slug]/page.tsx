@@ -83,7 +83,10 @@ export default async function MarketLandingPage({ params }: Props) {
                   "@type": "Offer",
                   priceCurrency: "USD",
                   price: fee.fee.toFixed(2),
-                  description: `Delivery fee $${fee.fee}. Same-day window ${fee.sameDayWindow}.`,
+                  description:
+                    "label" in fee && fee.label
+                      ? `${fee.label}. Same-day window ${fee.sameDayWindow}.`
+                      : `Delivery fee $${fee.fee}. Same-day window ${fee.sameDayWindow}.`,
                 }
               : undefined,
           },

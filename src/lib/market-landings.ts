@@ -118,7 +118,7 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "florist-queens-ny",
-    title: "Queens Florist — Same-Day Delivery Free at $100+",
+    title: "Queens Florist — Same-Day, Free at $100+",
     description:
       "Queens florist near Jackson Heights. Same-day flower delivery FREE at $100+. $15 under $100. Order by 2:00pm local.",
     h1: "Queens florist for same-day flower delivery.",
@@ -133,7 +133,7 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-brooklyn-ny",
-    title: "Flower Delivery Brooklyn — Same-Day, Free at $100+",
+    title: "Brooklyn Flower Delivery — Free at $100+",
     description:
       "Same-day flower delivery Brooklyn. FREE at $100+. $15 under $100. Williamsburg, Park Slope, Heights, DUMBO, Bushwick.",
     h1: "Same-day flower delivery in Brooklyn.",
@@ -148,7 +148,7 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-manhattan-ny",
-    title: "Flower Delivery Manhattan — Same-Day, Free at $100+",
+    title: "Manhattan Flower Delivery — Free at $100+",
     description:
       "Same-day flower delivery Manhattan. FREE at $100+. Midtown, UES, West Village, Chelsea, Harlem. Order by 2:00pm local.",
     h1: "Same-day flower delivery in Manhattan.",
@@ -163,9 +163,9 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-bronx-ny",
-    title: "Flower Delivery Bronx — Same-Day, Free at $100+",
+    title: "Bronx Flower Delivery — Free at $100+",
     description:
-      "Same-day flower delivery Bronx. FREE at $100+. $15 under $100. Riverdale, Mott Haven. Order by 2:00pm local.",
+      "Same-day flower delivery Bronx. FREE at $100+. $15 under $100. Riverdale & Mott Haven. Order by 2:00pm local.",
     h1: "Same-day flower delivery in the Bronx.",
     kicker: "The Bronx · free delivery $100+",
     boroughSlug: "bronx",
@@ -195,12 +195,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-astoria-queens-ny",
     title: "Flower Delivery Astoria, Queens",
     description:
-      "Astoria flower delivery. Queens fee from $12, same-day when ordered by 2:00pm local.",
+      "Same-day Astoria flower delivery. FREE at $100+. $15 under $100. Ditmars & Steinway. Order by 2:00pm local.",
     h1: "Flower delivery in Astoria, Queens.",
-    kicker: "Astoria · Queens",
+    kicker: "Astoria · free delivery $100+",
     boroughSlug: "queens",
     neighborhoodSlug: "astoria",
-    lead: "Astoria is a short run from the atelier. Walk-ups need a buzzer and floor. The Queens fee starts at $12.",
+    lead: "Astoria is a short run from the atelier. Walk-ups need a buzzer and floor. Citywide pricing: $15 under $100 or FREE at $100+.",
     details: [
       "Ditmars, Steinway, and Astoria Park-area addresses are in range.",
       "Same-day when ordered by 2:00pm local.",
@@ -211,12 +211,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-long-island-city-queens-ny",
     title: "Flower Delivery Long Island City",
     description:
-      "Long Island City flower delivery for waterfront towers and offices. Queens fee from $12. Lobby notes help the handoff.",
+      "LIC flower delivery for towers and offices. FREE at $100+. $15 under $100. Lobby notes help the handoff.",
     h1: "Flower delivery in Long Island City.",
-    kicker: "Long Island City · Queens",
+    kicker: "Long Island City · free delivery $100+",
     boroughSlug: "queens",
     neighborhoodSlug: "long-island-city",
-    lead: "LIC towers want a building name and a package-room or desk contact. Petalswift sends lobby-ready bouquets on the Queens fee.",
+    lead: "LIC towers want a building name and a package-room or desk contact. Petalswift sends lobby-ready bouquets with citywide $15 / free $100+ pricing.",
     details: [
       "Court Square and Vernon Boulevard addresses are covered.",
       "Signature size is the usual office and host gift.",
@@ -227,12 +227,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-williamsburg-brooklyn-ny",
     title: "Flower Delivery Williamsburg",
     description:
-      "Williamsburg flower delivery, Brooklyn fee $16. Same-day 5:00–9:00pm ET for lofts and walk-ups. Order by 2:00pm local.",
+      "Same-day Williamsburg flower delivery. FREE at $100+. $15 under $100. Lofts and walk-ups. Order by 2:00pm local.",
     h1: "Flower delivery in Williamsburg, Brooklyn.",
-    kicker: "Williamsburg · Brooklyn",
+    kicker: "Williamsburg · free delivery $100+",
     boroughSlug: "brooklyn",
     neighborhoodSlug: "williamsburg",
-    lead: "Lofts and walk-ups along Bedford and the waterfront. Add the courier code. Brooklyn delivery is $16.",
+    lead: "Lofts and walk-ups along Bedford and the waterfront. Add the courier code. Citywide pricing: $15 under $100 or FREE at $100+.",
     details: [
       "Garden-style and lily-free bouquets are common weekend sends.",
       "Order by 2:00pm local for same-day.",
@@ -243,12 +243,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-park-slope-brooklyn-ny",
     title: "Flower Delivery Park Slope",
     description:
-      "Park Slope flower delivery for brownstones and stoops. Brooklyn fee $16, same-day window 5:00–9:00pm ET.",
+      "Park Slope flower delivery for brownstones and stoops. FREE at $100+. $15 under $100. Same-day by 2:00pm local.",
     h1: "Flower delivery in Park Slope.",
-    kicker: "Park Slope · Brooklyn",
+    kicker: "Park Slope · free delivery $100+",
     boroughSlug: "brooklyn",
     neighborhoodSlug: "park-slope",
-    lead: "Stoops along Prospect Park West and 7th Avenue need a leave-versus-buzzer note. Petalswift delivers on the Brooklyn fee.",
+    lead: "Stoops along Prospect Park West and 7th Avenue need a leave-versus-buzzer note. Citywide pricing: $15 under $100 or FREE at $100+.",
     details: [
       "Classic and Signature sizes fit most Slope rooms.",
       "Teacher gifts and family celebrations are typical.",
@@ -259,14 +259,14 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-upper-west-side-nyc",
     title: "Flower Delivery Upper West Side",
     description:
-      "Upper West Side flower delivery, Manhattan fee $18. Same-day 5:00–9:00pm ET for doorman buildings and walk-ups.",
+      "Upper West Side flower delivery. FREE at $100+. $15 under $100. Doorman buildings and walk-ups. Order by 2:00pm local.",
     h1: "Flower delivery on the Upper West Side.",
-    kicker: "Upper West Side · Manhattan",
+    kicker: "Upper West Side · free delivery $100+",
     boroughSlug: "manhattan",
     neighborhoodSlug: "upper-west-side",
-    lead: "Central Park West, Amsterdam, and the blocks near Lincoln Center. Doorman desks need the resident’s name. Walk-ups need a floor and buzzer.",
+    lead: "Central Park West, Amsterdam, and the blocks near Lincoln Center. Doorman desks need the resident’s name. Walk-ups need a floor and buzzer. Citywide: $15 under $100 or FREE at $100+.",
     details: [
-      "Manhattan fee $18. Window 5:00–9:00pm ET.",
+      "Typical same-day window 5:00–9:00pm ET.",
       "Signature size is the usual host and birthday send.",
       "Order by 2:00pm local for same-day.",
     ],
@@ -275,12 +275,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-upper-east-side-nyc",
     title: "Flower Delivery Upper East Side",
     description:
-      "Upper East Side flower delivery for doorman buildings. Manhattan fee $18, same-day when ordered by 2:00pm local.",
+      "Upper East Side flower delivery for doorman buildings. FREE at $100+. $15 under $100. Order by 2:00pm local.",
     h1: "Flower delivery on the Upper East Side.",
-    kicker: "Upper East Side · Manhattan",
+    kicker: "Upper East Side · free delivery $100+",
     boroughSlug: "manhattan",
     neighborhoodSlug: "upper-east-side",
-    lead: "Park Avenue and Museum Mile buildings want the name on the desk list and the apartment number. Petalswift routes these on the Manhattan fee.",
+    lead: "Park Avenue and Museum Mile buildings want the name on the desk list and the apartment number. Citywide pricing: $15 under $100 or FREE at $100+.",
     details: [
       "Anniversary and sympathy sends are common. Lily-free is available.",
       "Same-day window 5:00–9:00pm ET.",
@@ -291,12 +291,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-dumbo-brooklyn-ny",
     title: "Flower Delivery DUMBO, Brooklyn",
     description:
-      "DUMBO flower delivery for lofts and offices. Brooklyn fee $16. Add the suite and reception contact for a clean handoff.",
+      "DUMBO flower delivery for lofts and offices. FREE at $100+. $15 under $100. Add suite and reception notes.",
     h1: "Flower delivery in DUMBO.",
-    kicker: "DUMBO · Brooklyn",
+    kicker: "DUMBO · free delivery $100+",
     boroughSlug: "brooklyn",
     neighborhoodSlug: "dumbo",
-    lead: "Waterfront lofts and Jay Street offices. Put the suite and the front-desk name in the note. Brooklyn fee is $16.",
+    lead: "Waterfront lofts and Jay Street offices. Put the suite and the front-desk name in the note. Citywide: $15 under $100 or FREE at $100+.",
     details: [
       "Architectural arrangements suit loft rooms.",
       "Same-day when ordered by 2:00pm local.",
@@ -307,12 +307,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-west-village-nyc",
     title: "Flower Delivery West Village",
     description:
-      "West Village flower delivery for townhouses and walk-ups. Manhattan fee $18. Add stoop or intercom notes.",
+      "West Village flower delivery for townhouses and walk-ups. FREE at $100+. $15 under $100. Add stoop notes.",
     h1: "Flower delivery in the West Village.",
-    kicker: "West Village · Manhattan",
+    kicker: "West Village · free delivery $100+",
     boroughSlug: "manhattan",
     neighborhoodSlug: "west-village",
-    lead: "Townhouses around Bleecker and Hudson need a stoop-versus-intercom note. Petalswift delivers hand-tied bouquets on the Manhattan fee.",
+    lead: "Townhouses around Bleecker and Hudson need a stoop-versus-intercom note. Citywide pricing: $15 under $100 or FREE at $100+.",
     details: [
       "Romance and thank-you sends are the usual order.",
       "Friday same-day needs the 2:00pm local cutoff.",
@@ -323,12 +323,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-chelsea-nyc",
     title: "Flower Delivery Chelsea, NYC",
     description:
-      "Chelsea flower delivery for galleries, lofts, and homes. Manhattan fee $18, same-day window 5:00–9:00pm ET.",
+      "Chelsea flower delivery for galleries, lofts, and homes. FREE at $100+. $15 under $100. Order by 2:00pm local.",
     h1: "Flower delivery in Chelsea.",
-    kicker: "Chelsea · Manhattan",
+    kicker: "Chelsea · free delivery $100+",
     boroughSlug: "manhattan",
     neighborhoodSlug: "chelsea",
-    lead: "Gallery openings and loft dinners in Chelsea. Name the front desk if it is an office or gallery. Manhattan delivery is $18.",
+    lead: "Gallery openings and loft dinners in Chelsea. Name the front desk if it is an office or gallery. Citywide: $15 under $100 or FREE at $100+.",
     details: [
       "Architectural whites are a common Chelsea choice.",
       "High Line residences are in the Manhattan window.",
@@ -339,12 +339,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-brooklyn-heights-ny",
     title: "Flower Delivery Brooklyn Heights",
     description:
-      "Brooklyn Heights flower delivery for co-ops and the Promenade blocks. Brooklyn fee $16. List the resident as the desk has them.",
+      "Brooklyn Heights flower delivery for co-ops and the Promenade. FREE at $100+. $15 under $100.",
     h1: "Flower delivery in Brooklyn Heights.",
-    kicker: "Brooklyn Heights · Brooklyn",
+    kicker: "Brooklyn Heights · free delivery $100+",
     boroughSlug: "brooklyn",
     neighborhoodSlug: "brooklyn-heights",
-    lead: "Promenade residences and Montague Street. Co-op desks need the resident’s name as listed. The Brooklyn fee is $16.",
+    lead: "Promenade residences and Montague Street. Co-op desks need the resident’s name as listed. Citywide: $15 under $100 or FREE at $100+.",
     details: [
       "Sympathy and congratulations are frequent. Ask for lily-free if needed.",
       "Same-day window 5:00–9:00pm ET.",
@@ -355,12 +355,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-forest-hills-queens-ny",
     title: "Flower Delivery Forest Hills",
     description:
-      "Forest Hills flower delivery for homes and co-ops. Queens fee from $12, same-day window 4:00–8:00pm ET.",
+      "Forest Hills flower delivery for homes and co-ops. FREE at $100+. $15 under $100. Order by 2:00pm local.",
     h1: "Flower delivery in Forest Hills.",
-    kicker: "Forest Hills · Queens",
+    kicker: "Forest Hills · free delivery $100+",
     boroughSlug: "queens",
     neighborhoodSlug: "forest-hills",
-    lead: "Co-ops near Austin Street and homes toward Forest Hills Gardens. Use the resident’s name as the desk has it. Queens fee from $12.",
+    lead: "Co-ops near Austin Street and homes toward Forest Hills Gardens. Use the resident’s name as the desk has it. Citywide: $15 under $100 or FREE at $100+.",
     details: [
       "Holiday centerpieces and sympathy designs are available.",
       "Same-day cutoff is 2:00pm local.",
@@ -371,12 +371,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-flushing-queens-ny",
     title: "Flower Delivery Flushing, Queens",
     description:
-      "Flushing flower delivery. Queens fee from $12. Grand sizes for family gatherings. Order by 2:00pm local.",
+      "Flushing flower delivery. FREE at $100+. $15 under $100. Grand sizes for family gatherings. Order by 2:00pm local.",
     h1: "Flower delivery in Flushing.",
-    kicker: "Flushing · Queens",
+    kicker: "Flushing · free delivery $100+",
     boroughSlug: "queens",
     neighborhoodSlug: "flushing",
-    lead: "Family celebrations around Main Street and the residential towers. Petalswift routes these on the Queens fee.",
+    lead: "Family celebrations around Main Street and the residential towers. Citywide pricing: $15 under $100 or FREE at $100+.",
     details: [
       "A short note for building staff helps the handoff.",
       "Grand size is the usual family-gathering choice.",
@@ -387,12 +387,12 @@ export const marketLandings: MarketLanding[] = [
     slug: "flower-delivery-harlem-nyc",
     title: "Flower Delivery Harlem, NYC",
     description:
-      "Harlem flower delivery, Manhattan fee $18. Same-day 5:00–9:00pm ET for brownstones and residences. Order by 2:00pm local.",
+      "Harlem flower delivery for brownstones and residences. FREE at $100+. $15 under $100. Order by 2:00pm local.",
     h1: "Flower delivery in Harlem.",
-    kicker: "Harlem · Manhattan",
+    kicker: "Harlem · free delivery $100+",
     boroughSlug: "manhattan",
     neighborhoodSlug: "harlem",
-    lead: "Brownstones and residences across Harlem. Put the buzzer or doorman instruction in the note. Manhattan fee is $18.",
+    lead: "Brownstones and residences across Harlem. Put the buzzer or doorman instruction in the note. Citywide: $15 under $100 or FREE at $100+.",
     details: [
       "Celebrations and sympathy sends are both common.",
       "Lily-free on request.",

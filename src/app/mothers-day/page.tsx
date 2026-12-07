@@ -31,7 +31,7 @@ const featuredSlugs = () => {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Mother’s Day Flower Delivery NYC — Free at $100+ | Petalswift",
+    absolute: "Mother’s Day Flowers NYC — Free at $100+ | Petalswift",
   },
   description:
     "Mother’s Day flower delivery NYC. Orders open May 1, 2027. Same-day by 2:00pm local · FREE delivery at $100+. Call (917) 460-5550.",
@@ -51,13 +51,13 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Mother’s Day Flower Delivery NYC — Free at $100+ | Petalswift",
+    title: "Mother’s Day Flowers NYC — Free at $100+ | Petalswift",
     description: site.holidayNote,
     url: "/mothers-day",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Mother’s Day Flower Delivery NYC — Free at $100+ | Petalswift",
+    title: "Mother’s Day Flowers NYC — Free at $100+ | Petalswift",
     description: site.holidayNote,
   },
 };

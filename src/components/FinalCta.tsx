@@ -5,15 +5,20 @@ export function FinalCta() {
   return (
     <section className="section-gap">
       <div className="site-shell">
-        <div className="relative overflow-hidden border border-line bg-porcelain px-8 py-20 md:px-16 md:py-28">
+        <div className="precious-sheen relative overflow-hidden border border-line bg-porcelain px-8 py-20 md:px-16 md:py-28">
           <div
             aria-hidden
-            className="pointer-events-none absolute -right-16 top-0 h-72 w-72 rounded-full bg-petal/30 blur-3xl"
+            className="precious-glow-breathe pointer-events-none absolute -right-16 top-0 h-72 w-72 rounded-full bg-petal/30 blur-3xl"
           />
           <div
             aria-hidden
-            className="pointer-events-none absolute -left-20 bottom-0 h-64 w-64 rounded-full bg-leaf/15 blur-3xl"
+            className="precious-glow-breathe pointer-events-none absolute -left-20 bottom-0 h-64 w-64 rounded-full bg-leaf/15 blur-3xl"
           />
+          <div className="precious-ambient" aria-hidden>
+            <span />
+            <span />
+            <span />
+          </div>
           <p className="font-display relative text-4xl tracking-[-0.035em] text-ink md:text-6xl">
             Same-day flowers for New York City.
           </p>

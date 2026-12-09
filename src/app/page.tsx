@@ -8,6 +8,7 @@ import { Hero } from "@/components/Hero";
 import { HowItWorks } from "@/components/HowItWorks";
 import { JsonLd } from "@/components/JsonLd";
 import { MarketSeoCopy } from "@/components/MarketSeoCopy";
+import { MotionReveal } from "@/components/MotionReveal";
 import { NycPromise } from "@/components/NycPromise";
 import { OccasionsStrip } from "@/components/OccasionsStrip";
 import { PhotoStrip } from "@/components/PhotoStrip";
@@ -53,25 +54,51 @@ export default function Home() {
         ]}
       />
       <Hero />
-      <TrustBar />
-      <HowItWorks />
-      <OccasionsStrip />
-      <Craft />
-      <Collection />
-      <SizeGuide />
-      <FloristsStrip />
-      <PhotoStrip
-        title="Atelier craft and delivery photography."
-        intro="Florist work and delivery handoffs—operational proof, not decoration."
-        photos={[...atelierPhotos.slice(0, 2), ...deliveryPhotos.slice(0, 2)]}
-      />
-      <Reviews />
-      <NycPromise />
-      <MarketSeoCopy />
-      <section className="site-shell pb-24 md:pb-28">
-        <DeliveryChecker />
-      </section>
-      <FinalCta />
+      <MotionReveal>
+        <TrustBar />
+      </MotionReveal>
+      <MotionReveal delay={1} variant="soft">
+        <HowItWorks />
+      </MotionReveal>
+      <MotionReveal delay={1}>
+        <OccasionsStrip />
+      </MotionReveal>
+      <MotionReveal variant="soft">
+        <Craft />
+      </MotionReveal>
+      <MotionReveal delay={1}>
+        <Collection />
+      </MotionReveal>
+      <MotionReveal>
+        <SizeGuide />
+      </MotionReveal>
+      <MotionReveal delay={1} variant="soft">
+        <FloristsStrip />
+      </MotionReveal>
+      <MotionReveal>
+        <PhotoStrip
+          title="Atelier craft and delivery photography."
+          intro="Florist work and delivery handoffs—operational proof, not decoration."
+          photos={[...atelierPhotos.slice(0, 2), ...deliveryPhotos.slice(0, 2)]}
+        />
+      </MotionReveal>
+      <MotionReveal delay={1}>
+        <Reviews />
+      </MotionReveal>
+      <MotionReveal variant="soft">
+        <NycPromise />
+      </MotionReveal>
+      <MotionReveal>
+        <MarketSeoCopy />
+      </MotionReveal>
+      <MotionReveal delay={1}>
+        <section className="site-shell pb-24 md:pb-28">
+          <DeliveryChecker />
+        </section>
+      </MotionReveal>
+      <MotionReveal variant="soft">
+        <FinalCta />
+      </MotionReveal>
     </>
   );
 }

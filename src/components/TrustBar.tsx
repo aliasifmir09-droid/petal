@@ -36,7 +36,7 @@ export function TrustBar() {
           <Link
             key={item.title}
             href={item.href}
-            className="rounded-xl border border-line bg-canvas/40 p-4 transition-colors hover:border-leaf"
+            className="precious-card rounded-xl border border-line bg-canvas/40 p-4"
           >
             <p className="text-sm font-semibold text-ink">{item.title}</p>
             <p className="mt-2 text-xs leading-relaxed text-ink-soft md:text-sm">

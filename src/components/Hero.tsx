@@ -53,8 +53,8 @@ export function Hero() {
           </Link>
         </div>
 
-        <div className="grid gap-4 md:grid-cols-12 md:gap-5 lg:gap-6">
-          <div className="relative overflow-hidden rounded-xl bg-gradient-to-br from-porcelain via-canvas to-mist/40 md:col-span-5 md:min-h-[420px]">
+        <div className="hero-stagger grid gap-4 md:grid-cols-12 md:gap-5 lg:gap-6">
+          <div className="precious-sheen relative overflow-hidden rounded-xl bg-gradient-to-br from-porcelain via-canvas to-mist/40 md:col-span-5 md:min-h-[420px]">
             <div className="astronaut-hero-glow" aria-hidden />
             <div className="relative z-[1] grid h-full min-h-[360px] grid-rows-[1fr_auto] md:min-h-[420px]">
               <div className="flex items-end justify-center px-3 pt-4 md:px-5 md:pt-5">
@@ -93,7 +93,7 @@ export function Hero() {
               <Link
                 key={promo.href}
                 href={promo.href}
-                className={`group flex min-h-[280px] flex-col overflow-hidden rounded-xl md:min-h-[420px] ${
+                className={`precious-card group flex min-h-[280px] flex-col overflow-hidden rounded-xl md:min-h-[420px] ${
                   promo.tone === "blue"
                     ? "bg-leaf-deep text-porcelain"
                     : "bg-porcelain text-ink"

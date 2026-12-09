@@ -17,11 +17,17 @@ import {
   neighborhoodPath,
   neighborhoods,
   neighborhoodsInBorough,
+  productSlugsForNeighborhood,
 } from "@/lib/neighborhoods";
 import { marketLandings } from "@/lib/market-landings";
 import { getFeaturedSellersForBorough } from "@/lib/sellers";
 import { site } from "@/lib/site";
-import { breadcrumbSchema, faqSchemaFrom } from "@/lib/structured-data";
+import {
+  breadcrumbSchema,
+  faqSchemaFrom,
+  itemListSchema,
+  productSchema,
+} from "@/lib/structured-data";
 
 type Props = {
   params: Promise<{ borough: string; neighborhood: string }>;
@@ -76,12 +82,27 @@ export default async function NeighborhoodPage({ params }: Props) {
     (s) => s.slug !== n.slug,
   );
   const faqs = nycNeighborhoodFaqs(n.name);
-  const featured = products.filter((p) => p.bestseller).slice(0, 3);
+  const preferredSlugs = productSlugsForNeighborhood(n);
+  const featured =
+    preferredSlugs.length > 0
+      ? preferredSlugs
+          .map((slug) => products.find((p) => p.slug === slug))
+          .filter((p): p is (typeof products)[number] => Boolean(p))
+          .slice(0, 3)
+      : products.filter((p) => p.bestseller).slice(0, 3);
   const shops = getFeaturedSellersForBorough(n.boroughSlug).slice(0, 2);
   const keywordLanding = marketLandings.find(
     (page) =>
       page.boroughSlug === n.boroughSlug && page.neighborhoodSlug === n.slug,
   );
+  const listSlugs =
+    preferredSlugs.length > 0 ? preferredSlugs : featured.map((p) => p.slug);
+  const productSchemas = listSlugs
+    .map((slug) => productSchema(slug))
+    .filter(
+      (schema): schema is NonNullable<ReturnType<typeof productSchema>> =>
+        Boolean(schema),
+    );
 
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -125,12 +146,15 @@ export default async function NeighborhoodPage({ params }: Props) {
           ]),
           serviceSchema,
           faqSchemaFrom(faqs),
+          itemListSchema(listSlugs),
+          ...productSchemas,
         ]}
       />
 
       <section className="site-shell pb-12">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          {borough.name} · {n.name} flower delivery · same-day
+          {borough.name} · {n.name} flower delivery · same-day · orders{" "}
+          {site.ordersStartDate}
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
           {n.headline}
@@ -178,16 +202,22 @@ export default async function NeighborhoodPage({ params }: Props) {
         </dl>
 
         <div className="mt-8 flex flex-wrap gap-3">
-          <Link href="/arrangements" className="btn-brand">
-            Shop arrangements
-          </Link>
+          {n.boroughSlug === "manhattan" ? (
+            <Link href="/nyc/manhattan" className="btn-brand">
+              Order Manhattan same-day
+            </Link>
+          ) : (
+            <Link href="/arrangements" className="btn-brand">
+              Shop arrangements
+            </Link>
+          )}
           {keywordLanding ? (
             <Link href={`/${keywordLanding.slug}`} className="btn-spark">
               {n.name} flower delivery
             </Link>
           ) : (
             <Link href="/cart" className="btn-spark">
-              See shipping options
+              Checkout / cart
             </Link>
           )}
           <a
@@ -197,6 +227,18 @@ export default async function NeighborhoodPage({ params }: Props) {
             Call {site.phoneDisplay}
           </a>
         </div>
+        {n.boroughSlug === "manhattan" ? (
+          <p className="mt-4 text-sm text-ink-soft">
+            Manhattan ordering hub:{" "}
+            <Link
+              href="/nyc/manhattan"
+              className="font-semibold text-leaf hover:underline"
+            >
+              Same-Day Flower Delivery Manhattan
+            </Link>
+            — fees, ZIP checker, and checkout.
+          </p>
+        ) : null}
       </section>
 
       <NeighborhoodOccasionLinks placeName={n.name} />

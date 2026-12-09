@@ -174,11 +174,11 @@ export const boroughs: Borough[] = [
   {
     slug: "manhattan",
     name: "Manhattan",
-    headline: "Same-day flowers across Manhattan.",
+    headline: "Same-Day Flower Delivery Manhattan",
     blurb:
       "From Midtown boardrooms to West Village stoops, Petalswift delivers composed bouquets across Manhattan the same day—fresh stems, careful handoff.",
     seoExtra:
-      "Order same-day and scheduled flower delivery in Manhattan with clear delivery fees, SMS tracking, and lobby-ready presentation.",
+      "Same-day flower delivery Manhattan with published fees, ZIP confirmation before pay, SMS tracking, and lobby-ready presentation. Orders open May 1, 2027.",
     heroImage:
       "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1600&q=80",
     neighborhoods: [

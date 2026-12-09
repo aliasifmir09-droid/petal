@@ -6,7 +6,6 @@ import { FloristsStrip } from "@/components/FloristsStrip";
 import { FreshnessGuarantee } from "@/components/FreshnessGuarantee";
 import { HowItWorks } from "@/components/HowItWorks";
 import { JsonLd } from "@/components/JsonLd";
-import { OpsTruthBar } from "@/components/OpsTruthBar";
 import { PhotoStrip } from "@/components/PhotoStrip";
 import { atelierPhotos } from "@/lib/ops";
 import { site } from "@/lib/site";
@@ -15,7 +14,7 @@ import { breadcrumbSchema } from "@/lib/structured-data";
 export const metadata: Metadata = {
   title: "About Petalswift",
   description:
-    "How Petalswift works: NYC-only same-day from Jackson Heights until a verified LA partner is live. Orders May 1, 2027. Order by 2:00pm ET. Office: 37-68 74th Street, Jackson Heights, NY 11372.",
+    "How Petalswift works: NYC florist marketplace from Jackson Heights; LA only with a vetted local partner. Office: 37-68 74th Street, Jackson Heights, NY 11372.",
   alternates: { canonical: "/about" },
 };
 
@@ -43,8 +42,8 @@ export default function AboutPage() {
             {site.address.postalCode}.
           </p>
           <p className="mt-4 text-base leading-relaxed text-ink-soft md:text-lg">
-            {site.opsTruth.oneLiner}. When someone receives a Petalswift
-            arrangement, they should feel the care before they read the card.
+            When someone receives a Petalswift arrangement, they should feel the
+            care before they read the card.
           </p>
           <div className="mt-8 space-y-2 text-sm text-ink-soft">
             <p>
@@ -90,10 +89,6 @@ export default function AboutPage() {
           />
         </div>
       </section>
-
-      <div className="site-shell pb-12">
-        <OpsTruthBar compact />
-      </div>
 
       <HowItWorks />
 

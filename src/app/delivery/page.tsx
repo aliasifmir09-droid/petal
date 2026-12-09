@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { DeliveryChecker } from "@/components/DeliveryChecker";
 import { JsonLd } from "@/components/JsonLd";
-import { OpsTruthBar } from "@/components/OpsTruthBar";
 import {
   FREE_DELIVERY_THRESHOLD,
   RUSH_UPGRADE_FEE,
@@ -57,10 +56,6 @@ export default function DeliveryPage() {
           entry. {site.opsMaturity}
         </p>
       </section>
-
-      <div className="site-shell pb-10">
-        <OpsTruthBar compact />
-      </div>
 
       <section className="site-shell grid gap-4 pb-16 md:grid-cols-3">
         {[

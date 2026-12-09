@@ -11,7 +11,6 @@ import { MarketSeoCopy } from "@/components/MarketSeoCopy";
 import { MotionReveal } from "@/components/MotionReveal";
 import { NycPromise } from "@/components/NycPromise";
 import { OccasionsStrip } from "@/components/OccasionsStrip";
-import { OpsTruthBar } from "@/components/OpsTruthBar";
 import { PhotoStrip } from "@/components/PhotoStrip";
 import { Reviews } from "@/components/Reviews";
 import { SizeGuide } from "@/components/SizeGuide";
@@ -55,7 +54,6 @@ export default function Home() {
         ]}
       />
       <Hero />
-      <OpsTruthBar />
       <MotionReveal>
         <TrustBar />
       </MotionReveal>

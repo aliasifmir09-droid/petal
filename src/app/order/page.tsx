@@ -3,7 +3,6 @@ import Link from "next/link";
 import { ContactEmail } from "@/components/ContactEmail";
 import { HowItWorks } from "@/components/HowItWorks";
 import { JsonLd } from "@/components/JsonLd";
-import { OpsTruthBar } from "@/components/OpsTruthBar";
 import { site } from "@/lib/site";
 import {
   breadcrumbSchema,
@@ -75,9 +74,6 @@ export default function OrderPage() {
         </p>
         <div className="mt-8">
           <HowItWorks compact />
-        </div>
-        <div className="mt-8">
-          <OpsTruthBar compact />
         </div>
         <div className="mt-8 flex flex-wrap gap-3">
           <a

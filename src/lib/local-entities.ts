@@ -82,6 +82,7 @@ export const nycNeighborhoodsHighlight = [
   "Chelsea",
   "West Village",
   "SoHo",
+  "Harlem",
   "Tribeca",
   "Financial District",
   "Williamsburg",

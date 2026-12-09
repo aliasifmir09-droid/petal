@@ -52,26 +52,69 @@ export const marketLandings: MarketLanding[] = [
       "Same-day flower delivery NYC across five boroughs. FREE at $100+. $15 under $100. Order by 2:00pm ET for hand delivery by 7:00pm.",
     h1: "Same-day flower delivery NYC — free at $100+.",
     kicker: "Exact-match · five boroughs · 2:00pm local",
+    match: { sameDay: true },
     lead: `Petalswift composes bouquets to order at ${site.address.streetAddress}, ${site.address.addressLocality}, and delivers them the same day across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by ${site.orderCutoff}.`,
     details: [
       "Delivery: $15 under $100, FREE same-day hand delivery at $100+, Express / Evening Rush +$20 until 6:30pm ET.",
       "Classic, Signature, and Grand sizes, plus hatboxes and lily-free gifts.",
       `Taking orders from ${site.ordersStartDate}. Christmas Eve cutoff is ${site.christmasEveCutoff}.`,
+      "Pre-delivery bouquet photo by SMS. Arrangements leave in water—never a dry overnight box.",
+    ],
+    faqs: [
+      {
+        question: "Is same-day flower delivery available in NYC?",
+        answer:
+          "Yes across all five boroughs when you order by 2:00pm ET. Express / Evening Rush extends until 6:30pm ET.",
+      },
+      {
+        question: "How much is same-day flower delivery NYC?",
+        answer:
+          "Flat $15 under $100. FREE at $100+. Express upgrade +$20. No service or relay fees.",
+      },
+      {
+        question: "What is the difference between this page and flower delivery NYC?",
+        answer:
+          "This page is the same-day cutoff page. The flower delivery NYC page covers citywide fees, phone ordering, and borough handoffs.",
+      },
     ],
   },
   {
     slug: "flower-delivery-nyc",
     title: "Flower Delivery NYC — Same-Day, Free at $100+",
     description:
-      "Flower delivery NYC with same-day handoffs. FREE at $100+. Flat $15 under $100. Call (917) 460-5550. Orders open May 1, 2027.",
-    h1: "Flower delivery NYC with transparent same-day pricing.",
+      "Flower delivery NYC across five boroughs. Same-day handoffs, FREE at $100+, flat $15 under $100. Order by 2:00pm ET. Call (917) 460-5550.",
+    h1: "Flower delivery NYC — same-day across five boroughs.",
     kicker: "New York City · free delivery $100+",
-    lead: "Petalswift is a New York City flower delivery marketplace. The Jackson Heights office is not a walk-in shop. We compose to order, then hand off across the city with $15 / free $100+ delivery.",
+    match: { sameDay: true },
+    lead: `Petalswift handles flower delivery NYC from ${site.address.streetAddress}, ${site.address.addressLocality}. The office is not a walk-in shop. Bouquets are composed to order, then handed off same-day across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island with $15 under $100 or FREE at $100+.`,
     details: [
-      `Phone ${site.phoneDisplay}. Email ${site.email}.`,
-      "Add doorman, buzzer, or lobby notes so the first handoff sticks.",
-      "Shop arrangements online or start an order by phone from May 1, 2027.",
-      "Order by 2:00pm ET for hand delivery by 7:00pm; Express until 6:30pm ET.",
+      `Phone ${site.phoneDisplay}. Email ${site.email}. Orders open ${site.ordersStartDate}.`,
+      "Standard same-day: order by 2:00pm ET for hand delivery by 7:00pm. Express / Evening Rush +$20 until 6:30pm ET.",
+      "Add doorman, buzzer, suite, or lobby notes so the first handoff sticks—especially Midtown hotels and Harlem brownstones.",
+      "Pre-delivery bouquet photo by SMS on every hand delivery. Arrangements leave in water, never a dry overnight box.",
+      "Borough guides cover fees and windows; neighborhood pages cover desk and buzzer details.",
+    ],
+    faqs: [
+      {
+        question: "Does Petalswift do flower delivery in NYC?",
+        answer:
+          "Yes. Petalswift delivers flowers same-day across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 2:00pm ET (Express until 6:30pm ET).",
+      },
+      {
+        question: "How much is flower delivery NYC?",
+        answer:
+          "Flat $15 under $100. FREE same-day hand delivery at $100+. Express / Evening Rush is +$20. No service, relay, or holiday surge fees.",
+      },
+      {
+        question: "What is the same-day cutoff for flower delivery NYC?",
+        answer:
+          "Order by 2:00pm ET for hand delivery by 7:00pm. Christmas Eve cutoff is 11:00am ET. Express is available until 6:30pm ET when partners have capacity.",
+      },
+      {
+        question: "Is flower delivery free in New York City?",
+        answer:
+          "Yes on carts of $100 or more. Under $100, delivery is a single flat $15.",
+      },
     ],
   },
   {
@@ -154,11 +197,30 @@ export const marketLandings: MarketLanding[] = [
     h1: "Same-day flower delivery in Manhattan.",
     kicker: "Manhattan · free delivery $100+",
     boroughSlug: "manhattan",
-    lead: "Hotel desks, doorman buildings, and downtown walk-ups. Citywide pricing: $15 under $100 or FREE at $100+. Typical same-day window 5:00–9:00pm ET when ordered by 2:00pm ET.",
+    match: { sameDay: true },
+    lead: "Hotel desks, doorman buildings, Harlem brownstones, and downtown walk-ups. Citywide pricing: $15 under $100 or FREE at $100+. Typical same-day window 5:00–9:00pm ET when ordered by 2:00pm ET.",
     details: [
       "Name the recipient the way the desk has them listed.",
       "Lobby, suite, and mobile number shorten Midtown handoffs.",
       "Guides cover the Upper East Side, Upper West Side, West Village, Chelsea, Midtown, SoHo, FiDi, and Harlem.",
+      "Birthday, corporate, and sympathy sends are frequent—lily-free options are in the catalog.",
+    ],
+    faqs: [
+      {
+        question: "Do you deliver flowers same-day in Manhattan?",
+        answer:
+          "Yes. Order by 2:00pm ET for hand delivery by 7:00pm across Midtown, UES, UWS, Harlem, Chelsea, West Village, SoHo, and FiDi. Express until 6:30pm ET.",
+      },
+      {
+        question: "How much is flower delivery in Manhattan?",
+        answer:
+          "Flat $15 under $100. FREE at $100+. Express / Evening Rush +$20. No relay or service fees.",
+      },
+      {
+        question: "Can I send birthday flowers in Manhattan today?",
+        answer:
+          "Yes when you order by the same-day cutoff. Add doorman or buzzer notes so the first handoff sticks.",
+      },
     ],
   },
   {
@@ -385,18 +447,37 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-harlem-nyc",
-    title: "Flower Delivery Harlem, NYC",
+    title: "Harlem Flower Delivery — Same-Day NYC",
     description:
-      "Harlem flower delivery for brownstones and residences. FREE at $100+. $15 under $100. Order by 2:00pm ET.",
-    h1: "Flower delivery in Harlem.",
+      "Harlem flower delivery for brownstones and residences. Same-day FREE at $100+, $15 under $100. Order by 2:00pm ET. Call (917) 460-5550.",
+    h1: "Same-day flower delivery in Harlem, NYC.",
     kicker: "Harlem · free delivery $100+",
     boroughSlug: "manhattan",
     neighborhoodSlug: "harlem",
-    lead: "Brownstones and residences across Harlem. Put the buzzer or doorman instruction in the note. Citywide: $15 under $100 or FREE at $100+.",
+    match: { sameDay: true },
+    lead: "Petalswift delivers same-day flowers across Harlem—125th Street corridors, brownstone blocks, and residential avenues. Put the buzzer or doorman instruction in the note. Citywide pricing: $15 under $100 or FREE at $100+.",
     details: [
-      "Celebrations and sympathy sends are both common.",
-      "Lily-free on request.",
-      "Same-day window 5:00–9:00pm ET.",
+      "Order by 2:00pm ET for hand delivery by 7:00pm; Express until 6:30pm ET.",
+      "Celebrations, housewarmings, and sympathy sends are all common—lily-free on request.",
+      "Pre-delivery bouquet photo by SMS before the courier leaves.",
+      "See the Harlem neighborhood guide for handoff notes, or the Manhattan borough page for citywide fees.",
+    ],
+    faqs: [
+      {
+        question: "Do you deliver flowers same-day in Harlem?",
+        answer:
+          "Yes. Petalswift delivers same-day flower delivery in Harlem when you order by 2:00pm ET. Express / Evening Rush is available until 6:30pm ET.",
+      },
+      {
+        question: "How much is Harlem florist delivery?",
+        answer:
+          "Flat $15 under $100. FREE same-day hand delivery at $100+. No service or relay fees.",
+      },
+      {
+        question: "Is there a Harlem flower shop I can walk into?",
+        answer:
+          "Petalswift’s office is in Jackson Heights and is not a walk-in Harlem shop. Bouquets are composed to order and delivered to Harlem addresses same-day.",
+      },
     ],
   },
   {
@@ -481,7 +562,7 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "no-hidden-fee-flower-delivery-los-angeles",
-    title: "Los Angeles Flower Delivery — Coming Soon | Petalswift",
+    title: "Los Angeles Flower Delivery — Coming Soon",
     description:
       "Los Angeles coming soon. Petalswift will publish City of LA area fees with no relay charges after a verified local partner is live. Join the launch list.",
     h1: "Los Angeles flower delivery — coming soon.",

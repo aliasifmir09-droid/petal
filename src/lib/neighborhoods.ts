@@ -384,16 +384,34 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "harlem",
     name: "Harlem",
     boroughSlug: "manhattan",
-    headline: "Harlem same-day flower delivery.",
+    seoPhase: 1,
+    headline: "Harlem same-day flower delivery — free at $100+.",
     blurb:
-      "Brownstones and residences across Harlem—Petalswift delivers same-day bouquets with Manhattan fees, doorman notes, and a 2:00pm local order cutoff most days.",
+      "Brownstones and residences across Harlem—Petalswift delivers same-day bouquets with Manhattan fees ($15 under $100 · FREE at $100+), doorman notes, and a 2:00pm local order cutoff most days.",
+    localDetail:
+      "Harlem orders often land on brownstone stoops near 125th Street, residential avenues, and campus-adjacent buildings. Couriers need a clear buzzer or doorman note—walk-ups without a code stall the first attempt. Celebrations, housewarmings, and sympathy sends are all common; lily-free options are available when fragrance matters indoors.",
     tips: [
-      "Include buzzer or doorman instructions for the first handoff.",
+      "Include buzzer, floor, or doorman instructions for the first handoff.",
       "Celebrations and sympathy sends are common—lily-free on request.",
-      "Manhattan same-day window is shown before you pay.",
+      "Order by 2:00pm ET for hand delivery by 7:00pm; Express until 6:30pm ET.",
+      "Pre-delivery bouquet photo by SMS before the courier leaves.",
     ],
-    landmarks: ["125th Street corridor", "Brownstone blocks", "Residential avenues"],
-    keywords: ["Harlem flower delivery", "same-day florist Harlem NYC"],
+    landmarks: [
+      "125th Street corridor",
+      "Brownstone blocks",
+      "Residential avenues",
+      "Morningside Heights edge",
+    ],
+    hospitals: ["Harlem Hospital Center", "Mount Sinai (nearby UES hospital sends)"],
+    offices: ["125th Street commercial corridor", "Residential co-op desks"],
+    keywords: [
+      "Harlem flower delivery",
+      "same-day florist Harlem NYC",
+      "flower delivery Harlem",
+      "Harlem florist",
+      "flower shop Harlem",
+      "flower delivery Harlem NYC",
+    ],
   },
 ];
 

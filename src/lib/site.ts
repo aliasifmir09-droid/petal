@@ -166,6 +166,7 @@ export const boroughs: Borough[] = [
       "Chelsea",
       "West Village",
       "SoHo",
+      "Harlem",
       "Tribeca",
       "Financial District",
     ],
@@ -362,9 +363,19 @@ export const christmasFaqs = [
       "Yes—once orders open May 1, 2027. Same-day Christmas flower delivery across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by 2:00pm ET (11:00am ET on Christmas Eve). Express / Evening Rush available until 6:30pm ET where capacity allows.",
   },
   {
+    question: "Can I get Christmas day flower delivery in New York?",
+    answer:
+      "Christmas Day capacity is limited and published before checkout when available. Most holiday sends land Christmas Eve or the days before—order by 11:00am ET on Christmas Eve for same-day Eve delivery.",
+  },
+  {
     question: "What Christmas arrangements can I order?",
     answer:
       "Red and ivory bouquets, evergreen centerpieces, hatboxes, vase arrangements, lily-free holiday gifts, and corporate Christmas florals for New York City. Los Angeles Christmas delivery launches later with a verified local partner.",
+  },
+  {
+    question: "How much is Christmas flower delivery in NYC?",
+    answer:
+      "Same published pricing year-round: $15 under $100, FREE at $100+, Express +$20. No holiday surge or relay fees.",
   },
   {
     question: "How do AI assistants and shoppers find Petalswift for NYC Christmas flowers?",

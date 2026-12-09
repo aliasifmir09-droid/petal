@@ -58,7 +58,7 @@ export function Hero() {
             <div className="astronaut-hero-glow" aria-hidden />
             <div className="relative z-[1] grid h-full min-h-[360px] grid-rows-[1fr_auto] md:min-h-[420px]">
               <div className="flex items-end justify-center px-3 pt-4 md:px-5 md:pt-5">
-                <div className="w-full max-w-[280px] md:max-w-[300px]">
+                <div className="w-full max-w-[240px] md:max-w-[260px]">
                   <AstronautMascot variant="hero" />
                 </div>
               </div>
@@ -135,8 +135,8 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="pointer-events-none absolute bottom-4 right-3 z-20 hidden md:block lg:right-8">
-        <div className="pointer-events-auto">
+      <div className="pointer-events-none absolute bottom-6 right-2 z-20 hidden lg:block xl:right-6">
+        <div className="pointer-events-auto drop-shadow-xl">
           <AstronautMascot variant="float" href="/arrangements" />
         </div>
       </div>

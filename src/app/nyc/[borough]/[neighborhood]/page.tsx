@@ -17,6 +17,7 @@ import {
   neighborhoods,
   neighborhoodsInBorough,
 } from "@/lib/neighborhoods";
+import { marketLandings } from "@/lib/market-landings";
 import { getFeaturedSellersForBorough } from "@/lib/sellers";
 import { site } from "@/lib/site";
 import { breadcrumbSchema, faqSchemaFrom } from "@/lib/structured-data";
@@ -36,7 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { borough: boroughSlug, neighborhood: neighborhoodSlug } = await params;
   const n = getNeighborhood(boroughSlug, neighborhoodSlug);
   if (!n) return {};
-  const title = `${n.name} Same-Day Flower Delivery`;
+  const title = `${n.name} Delivery Guide — Fees, Buzzers & Windows`;
   const description =
     n.blurb.length > 155 ? `${n.blurb.slice(0, 152).trim()}…` : n.blurb;
   return {
@@ -72,6 +73,10 @@ export default async function NeighborhoodPage({ params }: Props) {
   const faqs = nycNeighborhoodFaqs(n.name);
   const featured = products.filter((p) => p.bestseller).slice(0, 3);
   const shops = getFeaturedSellersForBorough(n.boroughSlug).slice(0, 2);
+  const keywordLanding = marketLandings.find(
+    (page) =>
+      page.boroughSlug === n.boroughSlug && page.neighborhoodSlug === n.slug,
+  );
 
   const serviceSchema = {
     "@context": "https://schema.org",
@@ -120,8 +125,7 @@ export default async function NeighborhoodPage({ params }: Props) {
 
       <section className="site-shell pb-12">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          {borough.name} · {n.name}
-          {n.seoPhase ? ` · SEO Phase ${n.seoPhase}` : ""}
+          {borough.name} · {n.name} · same-day handoffs
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
           {n.headline}
@@ -161,9 +165,15 @@ export default async function NeighborhoodPage({ params }: Props) {
           <Link href="/arrangements" className="btn-brand">
             Shop arrangements
           </Link>
-          <Link href="/cart" className="btn-spark">
-            See shipping options
-          </Link>
+          {keywordLanding ? (
+            <Link href={`/${keywordLanding.slug}`} className="btn-spark">
+              {n.name} flower delivery
+            </Link>
+          ) : (
+            <Link href="/cart" className="btn-spark">
+              See shipping options
+            </Link>
+          )}
           <a
             href={`tel:${site.phone}`}
             className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink hover:border-ink/35"

@@ -19,16 +19,18 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "NYC Flower Delivery — 5 Boroughs, Free at $100+ | Petalswift",
+    absolute: "NYC Flower Delivery Guides — 5 Boroughs | Petalswift",
   },
   description:
-    "Same-day flower delivery across Manhattan, Brooklyn, Queens, the Bronx & Staten Island. FREE at $100+. $15 under $100. Order by 2:00pm local.",
+    "Borough and neighborhood flower delivery guides for NYC. Fees, windows, hospitals, and handoff notes. Order hub: flower delivery NYC — FREE at $100+.",
   alternates: { canonical: "/nyc" },
   keywords: [
+    "NYC flower delivery guides",
     "same day flower delivery NYC",
     "flower delivery Manhattan",
     "Brooklyn flower delivery",
     "Queens florist",
+    "Harlem flower delivery",
     "NYC hospital flower delivery",
   ],
 };
@@ -52,17 +54,31 @@ export default function NycIndexPage() {
           New York City · five boroughs
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          Same-day flower delivery across New York City.
+          New York City flower delivery guides by borough.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
           {site.officialLine} {site.marketStatus.nyc} Delivery is $
           {site.deliveryFeeFrom} under ${site.freeDeliveryThreshold}, FREE at $
           {site.freeDeliveryThreshold}+, with Express +$20 until {site.rushCutoff}.
+          For the main commercial page, see{" "}
+          <Link
+            href="/flower-delivery-nyc"
+            className="font-semibold text-leaf hover:underline"
+          >
+            flower delivery NYC
+          </Link>
+          .
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link
-            href="/order"
+            href="/flower-delivery-nyc"
             className="inline-flex bg-leaf px-7 py-3.5 text-sm text-porcelain transition-colors hover:bg-leaf-deep"
+          >
+            Flower delivery NYC
+          </Link>
+          <Link
+            href="/order"
+            className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-leaf hover:text-leaf"
           >
             How to order
           </Link>
@@ -110,9 +126,11 @@ export default function NycIndexPage() {
         campuses={nycCampuses}
         faqs={nycFaqs}
         secondaryLinks={[
-          { href: "/occasions/get-well", label: "Get well" },
-          { href: "/occasions/sympathy", label: "Sympathy" },
+          { href: "/flower-delivery-nyc", label: "Flower delivery NYC" },
+          { href: "/flower-delivery-harlem-nyc", label: "Harlem" },
+          { href: "/christmas", label: "Christmas" },
           { href: "/mothers-day", label: "Mother’s Day" },
+          { href: "/occasions/get-well", label: "Get well" },
           { href: "/google-business", label: "Google Business" },
         ]}
       />

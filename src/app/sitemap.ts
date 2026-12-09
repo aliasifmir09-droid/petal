@@ -21,8 +21,10 @@ const moneyPathPriority: Record<string, number> = {
   "/mothers-day": 1,
   "/same-day-flower-delivery-nyc": 1,
   "/flower-delivery-nyc": 0.99,
+  "/christmas": 0.98,
   "/flower-delivery-brooklyn-ny": 0.98,
   "/flower-delivery-manhattan-ny": 0.98,
+  "/flower-delivery-harlem-nyc": 0.97,
   "/florist-queens-ny": 0.97,
   "/flower-bouquets": 0.97,
   "/same-day-flower-delivery-los-angeles": 0.96,
@@ -43,7 +45,7 @@ const moneyPathPriority: Record<string, number> = {
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = site.url;
-  const lastModified = new Date("2026-12-07T15:00:00.000Z");
+  const lastModified = new Date("2026-12-09T15:00:00.000Z");
 
   const staticRoutes = [
     { path: "", priority: 1, changeFrequency: "daily" as const },
@@ -51,7 +53,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/categories", priority: 0.88, changeFrequency: "weekly" as const },
     { path: "/google-business", priority: 0.7, changeFrequency: "monthly" as const },
     { path: "/readiness", priority: 0.65, changeFrequency: "weekly" as const },
-    { path: "/christmas", priority: 0.55, changeFrequency: "weekly" as const },
+    { path: "/christmas", priority: 0.98, changeFrequency: "daily" as const },
     { path: "/launch", priority: 0.7, changeFrequency: "weekly" as const },
     { path: "/order", priority: 0.94, changeFrequency: "daily" as const },
     { path: "/arrangements", priority: 0.95, changeFrequency: "daily" as const },

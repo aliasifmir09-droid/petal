@@ -212,7 +212,7 @@ export const bouquetLandings: MarketLanding[] = [
     lead: "Flower bouquets for New York City doormen, walk-ups, and office desks. Petalswift delivers across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island.",
     details: [
       "Order by 2:00pm ET. Christmas Eve is 11:00am ET.",
-      "Queens delivery starts at $12. Manhattan and the Bronx are $18.",
+      "Delivery is $15 under $100 · FREE at $100+ citywide. Express +$20 until 6:30pm ET.",
       "Put the buzzer, suite, or desk name in the note.",
     ],
   }),

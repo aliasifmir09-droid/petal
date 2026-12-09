@@ -18,12 +18,15 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Christmas Flower Delivery in NYC | Same-Day Bouquets",
+    absolute: "Christmas Flower Delivery NYC — Same-Day, Free at $100+",
   },
   description:
-    "Taking Christmas flower orders from May 1, 2027. Same-day bouquets, centerpieces, and hatboxes in New York City. Los Angeles coming soon. Call (917) 460-5550.",
+    "Christmas flower delivery NYC: same-day bouquets, centerpieces, and hatboxes. FREE at $100+. Eve cutoff 11:00am ET. Orders from May 1, 2027. Call (917) 460-5550.",
   keywords: [
     "Christmas flower delivery NYC",
+    "flower delivery on Christmas day",
+    "Christmas day flower delivery",
+    "christmas flowers nyc",
     "same day Christmas flowers New York",
     "Christmas Eve flower delivery Manhattan",
     "holiday centerpiece Brooklyn",
@@ -38,14 +41,16 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: "Christmas Flower Delivery NYC | Petalswift",
-    description: site.holidayNote,
+    title: "Christmas Flower Delivery NYC — Same-Day | Petalswift",
+    description:
+      "Same-day Christmas flower delivery across five NYC boroughs. FREE at $100+. Christmas Eve cutoff 11:00am ET.",
     url: "/christmas",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Christmas Flower Delivery NYC | Petalswift",
-    description: site.holidayNote,
+    title: "Christmas Flower Delivery NYC — Same-Day | Petalswift",
+    description:
+      "Same-day Christmas flower delivery across five NYC boroughs. FREE at $100+. Christmas Eve cutoff 11:00am ET.",
   },
 };
 
@@ -72,27 +77,20 @@ export default function ChristmasPage() {
       />
 
       <section className="site-shell pb-12">
-        <p className="mt-0 max-w-3xl rounded-xl border border-line bg-porcelain/70 p-4 text-sm text-ink-soft">
-          Current campaign focus is Mother&apos;s Day {site.mothersDayDate}.
-          Christmas pages stay for seasonal SEO; paid orders still open{" "}
-          {site.ordersStartDate}.{" "}
-          <Link href="/mothers-day" className="font-semibold text-leaf hover:underline">
-            Shop Mother&apos;s Day
-          </Link>
-          .
-        </p>
-        <p className="mt-8 text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
+        <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
           Christmas florals · Orders from {site.ordersStartDate}
         </p>
         <h1 className="xmas-headline font-display mt-4 max-w-5xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
           Christmas flower delivery across New York City.
         </h1>
         <p className="xmas-summary mt-6 max-w-3xl text-base leading-relaxed text-ink-soft md:text-lg">
-          Petalswift takes Christmas orders from {site.ordersStartDate} onward
+          Same-day Christmas flower delivery NYC for apartments, brownstones,
+          hotels, and offices. Petalswift takes orders from {site.ordersStartDate}{" "}
           for later holiday seasons. Office: {site.address.streetAddress},{" "}
-          {site.address.addressLocality}, NY {site.address.postalCode}. Same-day
-          holiday bouquets use the same cutoffs: order by {site.orderCutoff}{" "}
-          (hand delivery by 7:00pm); Christmas Eve {site.christmasEveCutoff}.
+          {site.address.addressLocality}, NY {site.address.postalCode}. Order by{" "}
+          {site.orderCutoff} for hand delivery by 7:00pm; Christmas Eve{" "}
+          {site.christmasEveCutoff}. Delivery ${site.deliveryFeeFrom} under $
+          {site.freeDeliveryThreshold} · FREE at ${site.freeDeliveryThreshold}+.
         </p>
         <div className="xmas-ops mt-8 flex flex-wrap gap-3">
           <Link
@@ -107,8 +105,21 @@ export default function ChristmasPage() {
           >
             Call {site.phoneDisplay}
           </a>
+          <Link
+            href="/qa/christmas-flower-delivery-nyc"
+            className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-leaf hover:text-leaf"
+          >
+            Christmas delivery Q&amp;A
+          </Link>
         </div>
-        <p className="mt-5 text-sm text-ink-soft">{site.holidayNote}</p>
+        <p className="mt-5 text-sm text-ink-soft">
+          {site.holidayNote} Mother&apos;s Day {site.mothersDayDate} is the
+          primary launch season—{" "}
+          <Link href="/mothers-day" className="font-semibold text-leaf hover:underline">
+            shop Mother&apos;s Day
+          </Link>
+          .
+        </p>
       </section>
 
       <section className="site-shell grid gap-8 pb-16 lg:grid-cols-[1.1fr_0.9fr]">
@@ -161,6 +172,46 @@ export default function ChristmasPage() {
           >
             Full how-to-order guide →
           </Link>
+        </div>
+      </section>
+
+      <section className="site-shell pb-16">
+        <h2 className="font-display text-3xl tracking-[-0.03em] text-ink md:text-4xl">
+          Christmas Eve, Christmas Day, and borough windows
+        </h2>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          <article className="border-t border-line pt-5">
+            <h3 className="text-lg font-semibold text-ink">Christmas Eve</h3>
+            <p className="mt-2 text-sm leading-relaxed text-ink-soft md:text-base">
+              Order by {site.christmasEveCutoff} for same-day Eve handoffs.
+              Add doorman, buzzer, or lobby notes—holiday desks move slowly.
+            </p>
+          </article>
+          <article className="border-t border-line pt-5">
+            <h3 className="text-lg font-semibold text-ink">Christmas Day</h3>
+            <p className="mt-2 text-sm leading-relaxed text-ink-soft md:text-base">
+              Limited Christmas Day capacity publishes before checkout when
+              available. Most sends land Eve or the days before for reliability.
+            </p>
+          </article>
+          <article className="border-t border-line pt-5">
+            <h3 className="text-lg font-semibold text-ink">Five boroughs</h3>
+            <p className="mt-2 text-sm leading-relaxed text-ink-soft md:text-base">
+              Manhattan through Staten Island use the same $15 / free $100+
+              pricing. See{" "}
+              <Link href="/nyc" className="font-semibold text-leaf hover:underline">
+                NYC guides
+              </Link>{" "}
+              or{" "}
+              <Link
+                href="/flower-delivery-nyc"
+                className="font-semibold text-leaf hover:underline"
+              >
+                flower delivery NYC
+              </Link>
+              .
+            </p>
+          </article>
         </div>
       </section>
 

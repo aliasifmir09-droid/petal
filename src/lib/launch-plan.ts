@@ -84,6 +84,20 @@ export const keywordTargets: KeywordTarget[] = [
     primaryUrl: "/flower-delivery-nyc",
   },
   {
+    keyword: "Christmas flower delivery NYC",
+    market: "us-seasonal",
+    monthlySearches: 2400,
+    may1RankGoal: "Top 20",
+    primaryUrl: "/christmas",
+  },
+  {
+    keyword: "Harlem flower delivery",
+    market: "nyc",
+    monthlySearches: 480,
+    may1RankGoal: "Top 10",
+    primaryUrl: "/flower-delivery-harlem-nyc",
+  },
+  {
     keyword: "Mother’s Day flower delivery NYC",
     market: "us-seasonal",
     monthlySearches: 1600,

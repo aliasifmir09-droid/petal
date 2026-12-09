@@ -259,13 +259,19 @@ export const laNeighborhoods: LaNeighborhood[] = [
     listLabel: "Sherman Oaks",
     headline: "Coming soon — Sherman Oaks flower delivery.",
     blurb:
-      "Sherman Oaks is in the City of Los Angeles. Houses and condos here use the Valley fee of $18.",
+      "Sherman Oaks is in the City of Los Angeles. Houses and condos near Ventura Boulevard will use the planned Valley fee of $18 once a verified partner is live—not overnight shipping from NYC.",
     tips: [
       "Add a gate or buzzer when the building has one.",
-      "LA coming soon (planned cutoff 2:00pm PT).",
-      "Window 5:00–9:00pm PT.",
+      "ZIPs 91423 and 91403 are in the planned range.",
+      "LA coming soon (planned cutoff 2:00pm PT, window 5:00–9:00pm PT).",
+      "Need flowers today? NYC same-day is the orderable market from May 1, 2027.",
     ],
-    landmarks: ["Ventura Boulevard area", "Residential streets", "Condo buildings"],
+    landmarks: [
+      "Ventura Boulevard area",
+      "Residential streets",
+      "Condo buildings",
+      "Sherman Oaks Galleria corridor",
+    ],
   },
   {
     slug: "studio-city",
@@ -470,19 +476,37 @@ export const laMarketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-sherman-oaks",
-    title: "Flower Delivery Sherman Oaks",
+    title: "Sherman Oaks Flower Delivery — Coming Soon",
     description:
-      "Sherman Oaks flower delivery in the City of Los Angeles. Valley fee $18. Same-day window 5:00–9:00pm PT.",
-    h1: "Flower delivery in Sherman Oaks.",
-    kicker: "Sherman Oaks · Valley",
+      "Sherman Oaks flower delivery is coming soon in the City of Los Angeles. Planned Valley fee $18, same-day 5:00–9:00pm PT. Join the launch list.",
+    h1: "Sherman Oaks flower delivery — coming soon.",
+    kicker: "Sherman Oaks · Valley · coming soon",
     cityName: "Los Angeles",
     areaSlug: "valley",
     neighborhoodSlug: "sherman-oaks",
-    lead: "Sherman Oaks is inside Los Angeles. Houses and condos here use the $18 Valley fee.",
+    lead: "Sherman Oaks (91423 / 91403) is inside the City of Los Angeles. Petalswift will deliver here only after a verified Valley partner is live—not overnight shipping. Planned Valley fee is $18 with a 5:00–9:00pm PT window.",
     details: [
-      "91423 and 91403 are in range.",
-      "Add a gate code when there is one.",
-      "LA coming soon (planned cutoff 2:00pm PT).",
+      "Houses, condos, and Ventura Boulevard-area addresses are in the planned range.",
+      "Add a gate or buzzer code when the building has one.",
+      "Planned same-day cutoff 2:00pm PT once LA orders open.",
+      "Need flowers today? New York City same-day delivery is live for order intake from May 1, 2027.",
+    ],
+    faqs: [
+      {
+        question: "Can I order same-day flower delivery in Sherman Oaks today?",
+        answer:
+          "Not yet. Los Angeles / Sherman Oaks is coming soon. Join the launch list on /contact, or order New York City delivery instead.",
+      },
+      {
+        question: "How much will Sherman Oaks flower delivery cost?",
+        answer:
+          "Planned Valley fee is $18 once a verified partner is live. Exact fees will publish before you pay—no relay charges.",
+      },
+      {
+        question: "Is Sherman Oaks in Petalswift’s Los Angeles coverage?",
+        answer:
+          "Yes—Sherman Oaks is inside the City of Los Angeles. Beverly Hills and Santa Monica are not included.",
+      },
     ],
   },
   {

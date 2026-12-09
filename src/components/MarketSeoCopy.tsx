@@ -70,6 +70,13 @@ export function MarketSeoCopy() {
               </Link>
               {" · "}
               <Link
+                href="/flower-delivery-harlem-nyc"
+                className="font-semibold text-leaf hover:underline"
+              >
+                Harlem
+              </Link>
+              {" · "}
+              <Link
                 href="/florist-queens-ny"
                 className="font-semibold text-leaf hover:underline"
               >
@@ -77,6 +84,13 @@ export function MarketSeoCopy() {
               </Link>
               {" — "}
               neighborhood pages with the same $15 / free $100+ pricing.
+            </li>
+            <li>
+              <Link href="/christmas" className="font-semibold text-leaf hover:underline">
+                Christmas flower delivery NYC
+              </Link>{" "}
+              — Eve cutoff {site.christmasEveCutoff}, FREE at $
+              {site.freeDeliveryThreshold}+.
             </li>
             <li>
               <Link

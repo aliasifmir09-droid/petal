@@ -656,7 +656,7 @@ body {
   position: relative;
   width: 100%;
   height: 100%;
-  min-height: 220px;
+  min-height: 248px;
   overflow: hidden;
   border-radius: 0.75rem;
 }
@@ -726,10 +726,10 @@ body {
 
 .orbit-delivery__station {
   position: absolute;
-  left: 2%;
-  top: 8%;
-  width: 46%;
-  max-width: 180px;
+  left: 1%;
+  top: 4%;
+  width: 42%;
+  max-width: 168px;
   z-index: 2;
 }
 
@@ -785,13 +785,21 @@ body {
 
 .orbit-delivery__astronaut {
   position: absolute;
-  left: 18%;
-  top: 22%;
-  width: 38%;
-  max-width: 150px;
+  left: 14%;
+  top: 8%;
+  width: 46%;
+  max-width: 176px;
   animation: orbit-exit-delivery 12s cubic-bezier(0.45, 0.05, 0.25, 1) infinite;
   transform-origin: 50% 80%;
   will-change: transform, opacity;
+}
+
+@media (max-width: 639px) {
+  .orbit-delivery__astronaut {
+    width: 40%;
+    max-width: 132px;
+    animation-name: orbit-exit-delivery-mobile;
+  }
 }
 
 .orbit-delivery__astronaut-img {
@@ -843,10 +851,10 @@ body {
 .orbit-delivery__destination {
   position: absolute;
   right: 4%;
-  bottom: 18%;
+  bottom: 20%;
   width: 28%;
-  max-width: 110px;
-  z-index: 2;
+  max-width: 112px;
+  z-index: 4;
   animation: orbit-destination-wait 12s ease-in-out infinite;
 }
 
@@ -894,12 +902,13 @@ body {
 }
 
 .orbit-delivery__customer {
-  margin-top: 0.2rem;
+  margin-bottom: 0.25rem;
   font-size: 0.62rem;
   font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--ink-soft);
+  text-align: center;
 }
 
 .orbit-delivery__arrive-petal {
@@ -931,16 +940,18 @@ body {
 
 .orbit-delivery__caption {
   position: absolute;
-  left: 4%;
-  right: 4%;
-  bottom: 2%;
+  left: 3%;
+  right: 3%;
+  bottom: 1.5%;
   z-index: 4;
-  font-size: 0.65rem;
+  font-size: 0.62rem;
   font-weight: 600;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--ink-soft);
   text-align: center;
+  line-height: 1.35;
+  text-wrap: balance;
 }
 
 @keyframes orbit-star {
@@ -999,32 +1010,65 @@ body {
   0%,
   8% {
     opacity: 0;
-    transform: translate3d(-8%, 8%, 0) scale(0.42);
+    transform: translate3d(-4%, 16%, 0) scale(0.38);
   }
   16% {
     opacity: 1;
-    transform: translate3d(6%, 2%, 0) scale(0.62);
+    transform: translate3d(8%, 6%, 0) scale(0.58);
+  }
+  32% {
+    opacity: 1;
+    transform: translate3d(40%, -4%, 0) scale(0.84) rotate(3deg);
+  }
+  52% {
+    opacity: 1;
+    transform: translate3d(86%, 0%, 0) scale(0.96) rotate(-2deg);
+  }
+  68% {
+    opacity: 1;
+    transform: translate3d(104%, 4%, 0) scale(0.9) rotate(0deg);
+  }
+  80% {
+    opacity: 0.88;
+    transform: translate3d(106%, 5%, 0) scale(0.88);
+  }
+  90%,
+  100% {
+    opacity: 0;
+    transform: translate3d(-4%, 16%, 0) scale(0.38);
+  }
+}
+
+@keyframes orbit-exit-delivery-mobile {
+  0%,
+  8% {
+    opacity: 0;
+    transform: translate3d(-2%, 14%, 0) scale(0.4);
+  }
+  16% {
+    opacity: 1;
+    transform: translate3d(10%, 6%, 0) scale(0.6);
   }
   34% {
     opacity: 1;
-    transform: translate3d(38%, -6%, 0) scale(0.86) rotate(4deg);
+    transform: translate3d(36%, -2%, 0) scale(0.82) rotate(3deg);
   }
-  58% {
+  55% {
     opacity: 1;
-    transform: translate3d(78%, 10%, 0) scale(0.95) rotate(-2deg);
+    transform: translate3d(62%, 2%, 0) scale(0.9) rotate(-1deg);
   }
-  72% {
+  70% {
     opacity: 1;
-    transform: translate3d(92%, 18%, 0) scale(0.9) rotate(0deg);
+    transform: translate3d(72%, 6%, 0) scale(0.86);
   }
-  84% {
+  82% {
     opacity: 0.85;
-    transform: translate3d(96%, 20%, 0) scale(0.88);
+    transform: translate3d(74%, 7%, 0) scale(0.84);
   }
   92%,
   100% {
     opacity: 0;
-    transform: translate3d(-8%, 8%, 0) scale(0.42);
+    transform: translate3d(-2%, 14%, 0) scale(0.4);
   }
 }
 
@@ -1344,7 +1388,7 @@ a.precious-card:hover {
 
   .orbit-delivery__astronaut {
     opacity: 1 !important;
-    transform: translate3d(70%, 8%, 0) scale(0.9) !important;
+    transform: translate3d(100%, 10%, 0) scale(0.9) !important;
   }
 
   .orbit-delivery__hatch-door {

@@ -57,7 +57,7 @@ export function Hero() {
           <div className="precious-sheen relative overflow-hidden rounded-xl bg-gradient-to-br from-[#eef4fb] via-porcelain to-[#fff7e8] md:col-span-5 md:min-h-[420px]">
             <div className="astronaut-hero-glow" aria-hidden />
             <div className="relative z-[1] grid h-full min-h-[380px] grid-rows-[1.15fr_auto] md:min-h-[420px]">
-              <div className="relative min-h-[220px] px-2 pt-3 md:min-h-[250px] md:px-3 md:pt-4">
+              <div className="relative min-h-[248px] px-2 pt-3 md:min-h-[270px] md:px-3 md:pt-4">
                 <OrbitDeliveryScene />
               </div>
               <div className="relative z-[2] p-5 pt-1 md:p-7 md:pt-2">

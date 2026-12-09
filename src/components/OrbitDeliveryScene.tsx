@@ -94,20 +94,20 @@ export function OrbitDeliveryScene() {
             height={1152}
             priority
             className="orbit-delivery__astronaut-img"
-            sizes="(max-width: 768px) 55vw, 220px"
+            sizes="(max-width: 768px) 60vw, 280px"
           />
           <span className="orbit-delivery__bouquet-glow" aria-hidden />
         </div>
       </div>
 
       <div className="orbit-delivery__destination" aria-hidden>
+        <p className="orbit-delivery__customer">Customer door</p>
         <div className="orbit-delivery__city">
           <span className="orbit-delivery__building orbit-delivery__building--a" />
           <span className="orbit-delivery__building orbit-delivery__building--b" />
           <span className="orbit-delivery__building orbit-delivery__building--c" />
           <span className="orbit-delivery__door" />
         </div>
-        <p className="orbit-delivery__customer">Customer door</p>
         <span className="orbit-delivery__arrive-petal orbit-delivery__arrive-petal--a" />
         <span className="orbit-delivery__arrive-petal orbit-delivery__arrive-petal--b" />
         <span className="orbit-delivery__arrive-petal orbit-delivery__arrive-petal--c" />

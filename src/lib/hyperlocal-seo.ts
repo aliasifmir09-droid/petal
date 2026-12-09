@@ -167,11 +167,42 @@ export function nycNeighborhoodFaqs(neighborhoodName: string) {
     },
     {
       question: `Do you deliver late evening flowers to ${neighborhoodName}?`,
-      answer: `Yes when you select 2-Hour Express / After-Hours Rush (available until ${site.rushCutoff}). Arrangements leave in water with a pre-delivery bouquet photo by SMS—never a dry overnight box.`,
+      answer: `Choose 2-Hour Express / After-Hours Rush (available until ${site.rushCutoff}) for later same-day handoffs when capacity allows. Arrangements leave in water with a pre-delivery bouquet photo by SMS—never a dry overnight box.`,
     },
     {
       question: `Is free same-day flower delivery available in ${neighborhoodName}?`,
       answer: `Yes on carts of $${FREE_DELIVERY_THRESHOLD} or more. Under $${FREE_DELIVERY_THRESHOLD}, delivery is a simple flat $${STANDARD_DELIVERY_FEE}.`,
+    },
+    {
+      question: `Can I order birthday or anniversary flowers for ${neighborhoodName} same day?`,
+      answer: `Yes for New York City once orders open ${site.ordersStartDate}, when you order by ${site.orderCutoff}. Shop birthday, anniversary, and romance collections, then enter the ${neighborhoodName} ZIP before pay to confirm the window.`,
+    },
+  ] as const;
+}
+
+/** Honest LA neighborhood FAQs — not orderable until partner + checkout. */
+export function laNeighborhoodFaqs(
+  neighborhoodName: string,
+  fee: number,
+  sameDayWindow: string,
+) {
+  return [
+    {
+      question: `Does Petalswift deliver flowers to ${neighborhoodName}, Los Angeles?`,
+      answer: `Not yet. ${neighborhoodName} is inside planned City of LA coverage. Checkout opens only after a verified local florist partner is live. Join the launch list at petalswift.com/contact, or order New York City delivery instead.`,
+    },
+    {
+      question: `What will flower delivery to ${neighborhoodName} cost?`,
+      answer: `Planned fee is $${fee} with a same-day window of ${sameDayWindow} when LA launches (planned cutoff 2:00pm PT). No relay or vague “service” fees. Exact fees publish before you pay.`,
+    },
+    {
+      question: `Is there a same-day cutoff for ${neighborhoodName} today?`,
+      answer: `No live LA cutoff yet. When the partner launches, same-day orders are planned through 2:00pm PT. NYC same-day is the orderable market now—order by ${site.orderCutoff}.`,
+    },
+    {
+      question: "Do you deliver to Beverly Hills or Santa Monica?",
+      answer:
+        "Those cities are outside City of Los Angeles limits and are not in the planned launch coverage.",
     },
   ] as const;
 }

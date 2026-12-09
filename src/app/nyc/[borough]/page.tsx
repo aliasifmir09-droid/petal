@@ -35,8 +35,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!borough) return { title: "NYC Delivery" };
   const zone = deliveryFeeForBorough(slug);
   return {
-    title: `${borough.name} Flower Delivery — Free at $100+`,
-    description: `${borough.blurb} ${borough.seoExtra} Delivery $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}.`,
+    title: {
+      absolute: `${borough.name} Flower Delivery NYC — Same-Day | Petalswift`,
+    },
+    description: `${borough.name} same-day flower delivery. $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}. ${borough.blurb}`.slice(
+      0,
+      160,
+    ),
     alternates: { canonical: `/nyc/${borough.slug}` },
     openGraph: {
       title: `Same-Day Flower Delivery in ${borough.name} | Petalswift`,
@@ -101,7 +106,7 @@ export default async function BoroughPage({ params }: Props) {
           <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ink-soft md:text-base">
             {borough.seoExtra}
           </p>
-          <dl className="mt-8 grid gap-3 border border-line bg-porcelain/70 p-5 text-sm sm:grid-cols-3">
+          <dl className="mt-8 grid gap-3 border border-line bg-porcelain/70 p-5 text-sm sm:grid-cols-2 lg:grid-cols-4">
             <div>
               <dt className="text-ink-soft/70">Delivery</dt>
               <dd className="mt-1 text-lg text-ink">
@@ -112,6 +117,12 @@ export default async function BoroughPage({ params }: Props) {
               <dt className="text-ink-soft/70">Same-day window</dt>
               <dd className="mt-1 text-ink">
                 {zone?.sameDayWindow ?? "Hand delivery by 7:00pm"}
+              </dd>
+            </div>
+            <div>
+              <dt className="text-ink-soft/70">Cutoff</dt>
+              <dd className="mt-1 text-ink">
+                {site.orderCutoff} · Express {site.rushCutoff}
               </dd>
             </div>
             <div>

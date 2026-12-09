@@ -12,6 +12,8 @@ export type NeighborhoodGuide = {
   keywords: string[];
   /** Hyper-local SEO priority (1 = Phase 1, 2 = Phase 2). */
   seoPhase?: 1 | 2;
+  /** Common delivery ZIPs for this neighborhood (plain HTML for ranking). */
+  zips?: string[];
   hospitals?: string[];
   offices?: string[];
   /** Extra unique paragraphs — keeps pages out of doorway territory. */
@@ -37,9 +39,12 @@ export const neighborhoods: NeighborhoodGuide[] = [
       "For after-5pm arrivals, select 2-Hour Express / After-Hours Rush (+$20).",
     ],
     landmarks: ["Times Square hotels", "Grand Central offices", "Bryant Park area", "Rockefeller Center"],
+    zips: ["10016", "10017", "10018", "10019", "10020", "10022", "10036"],
     hospitals: ["NYU Langone (Midtown East / East 30s)", "Mount Sinai (UES — nearby hospital sends)"],
     offices: ["Grand Central corridor", "Bryant Park towers", "Rockefeller Center"],
     keywords: [
+      "Midtown flower delivery",
+      "same day flower delivery Midtown Manhattan",
       "free same day flower delivery Midtown",
       "late evening flower delivery Midtown",
       "2 hour rush flower delivery Midtown Manhattan",
@@ -63,9 +68,11 @@ export const neighborhoods: NeighborhoodGuide[] = [
       "Order by 2:00pm ET for standard same-day; Express until 6:30pm ET.",
     ],
     landmarks: ["Museum Mile", "Doorman residences", "Park Avenue apartments"],
+    zips: ["10021", "10028", "10065", "10075", "10128"],
     hospitals: ["Mount Sinai Hospital", "Lenox Hill Hospital"],
     offices: ["Park Avenue professional suites", "Madison Avenue offices"],
     keywords: [
+      "Upper East Side flower delivery",
       "free same day flower delivery Upper East Side",
       "same day birthday flowers Upper East Side",
       "late evening flower delivery UES",
@@ -402,6 +409,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
       "Residential avenues",
       "Morningside Heights edge",
     ],
+    zips: ["10026", "10027", "10030", "10037", "10039"],
     hospitals: ["Harlem Hospital Center", "Mount Sinai (nearby UES hospital sends)"],
     offices: ["125th Street commercial corridor", "Residential co-op desks"],
     keywords: [
@@ -411,6 +419,218 @@ export const neighborhoods: NeighborhoodGuide[] = [
       "Harlem florist",
       "flower shop Harlem",
       "flower delivery Harlem NYC",
+    ],
+  },
+  {
+    slug: "tribeca",
+    name: "Tribeca",
+    boroughSlug: "manhattan",
+    seoPhase: 1,
+    headline: "Tribeca flower delivery — same-day, free at $100+.",
+    blurb:
+      "Loft buildings and Tribeca hotels—Petalswift delivers same-day bouquets with freight-elevator notes, concierge handoffs, and Manhattan pricing ($15 under $100 · FREE at $100+).",
+    localDetail:
+      "Tribeca orders often go to converted lofts near Hudson River Park and hotel desks by Chambers Street. Couriers need floor, freight hours, and a mobile for the recipient when the lobby is unstaffed after 6pm.",
+    tips: [
+      "Add freight elevator hours and floor for loft buildings.",
+      "Hotel sends: guest name as registered + hold at front desk.",
+      "Order by 2:00pm ET for hand delivery by 7:00pm; Express until 6:30pm ET.",
+      "Pre-delivery bouquet photo by SMS before dispatch.",
+    ],
+    landmarks: ["Hudson River Park edge", "Chambers Street hotels", "Loft conversions"],
+    zips: ["10007", "10013"],
+    hospitals: ["NewYork-Presbyterian Lower Manhattan vicinity"],
+    offices: ["Tribeca creative offices", "Film and media lofts"],
+    keywords: [
+      "Tribeca flower delivery",
+      "same-day florist Tribeca",
+      "flower delivery Tribeca NYC",
+      "Tribeca florist",
+    ],
+  },
+  {
+    slug: "greenpoint",
+    name: "Greenpoint",
+    boroughSlug: "brooklyn",
+    seoPhase: 2,
+    headline: "Greenpoint flower delivery — same-day Brooklyn handoffs.",
+    blurb:
+      "Walk-ups and waterfront buildings in Greenpoint—Petalswift delivers same-day with buzzer codes, package-room notes, and Brooklyn fees ($15 under $100 · FREE at $100+).",
+    localDetail:
+      "Greenpoint shares last-mile routes with Williamsburg. Couriers need a working buzzer or door code; many buildings lack a staffed desk after early evening.",
+    tips: [
+      "Include buzzer or door code for walk-ups.",
+      "Waterfront towers: name the package room when used.",
+      "Order by 2:00pm ET for standard same-day; Express until 6:30pm ET.",
+      "Hand-tied and hatbox styles suit Greenpoint dinner parties.",
+    ],
+    landmarks: ["Manhattan Avenue", "Waterfront towers", "McCarren Park edge"],
+    zips: ["11222"],
+    keywords: [
+      "Greenpoint flower delivery",
+      "same-day florist Greenpoint Brooklyn",
+      "flower delivery Greenpoint",
+    ],
+  },
+  {
+    slug: "fort-greene",
+    name: "Fort Greene",
+    boroughSlug: "brooklyn",
+    seoPhase: 2,
+    headline: "Fort Greene flower delivery — same-day brownstones.",
+    blurb:
+      "Brownstones and co-ops around Fort Greene Park—Petalswift delivers same-day bouquets with stoop and vestibule notes. $15 under $100 · FREE at $100+.",
+    localDetail:
+      "Fort Greene and nearby Clinton Hill share brownstone stoops and co-op vestibules. Leave a clear phone number; many buildings do not accept unsupervised lobby drops.",
+    tips: [
+      "Name the stoop, vestibule, or co-op desk.",
+      "Celebrations near BAM and Fort Greene Park are common.",
+      "Order by 2:00pm ET; Express until 6:30pm ET when capacity allows.",
+    ],
+    landmarks: ["Fort Greene Park", "BAM corridor", "Brownstone blocks"],
+    zips: ["11205", "11217"],
+    keywords: [
+      "Fort Greene flower delivery",
+      "same-day florist Fort Greene Brooklyn",
+      "flower delivery Fort Greene",
+    ],
+  },
+  {
+    slug: "cobble-hill",
+    name: "Cobble Hill",
+    boroughSlug: "brooklyn",
+    seoPhase: 2,
+    headline: "Cobble Hill flower delivery — same-day Brooklyn.",
+    blurb:
+      "Tree-lined Cobble Hill and nearby Carroll Gardens—same-day vase-ready bouquets with stoop notes and Brooklyn pricing.",
+    localDetail:
+      "Cobble Hill orders often land on brownstone stoops near Court Street. Couriers prefer a mobile for the recipient when no one answers the first buzz.",
+    tips: [
+      "Include stoop or basement entrance notes.",
+      "Anniversary and host gifts are frequent.",
+      "Order by 2:00pm ET for hand delivery by 7:00pm.",
+    ],
+    landmarks: ["Court Street", "Cobble Hill Park", "Brownstone streets"],
+    zips: ["11201", "11231"],
+    keywords: [
+      "Cobble Hill flower delivery",
+      "same-day florist Cobble Hill Brooklyn",
+      "flower delivery Cobble Hill",
+    ],
+  },
+  {
+    slug: "sunnyside",
+    name: "Sunnyside",
+    boroughSlug: "queens",
+    seoPhase: 2,
+    headline: "Sunnyside flower delivery — same-day Queens.",
+    blurb:
+      "Sunnyside Gardens and nearby apartments—Petalswift delivers same-day from our Jackson Heights atelier with Queens fees and clear buzzer notes.",
+    localDetail:
+      "Sunnyside sits a short run from the atelier. Co-ops and garden apartments need accurate entrance notes; many buildings close early on weekends.",
+    tips: [
+      "Add courtyard or garden-apartment entrance details.",
+      "Order by 2:00pm ET for same-day Queens delivery.",
+      "Express until 6:30pm ET when capacity remains.",
+    ],
+    landmarks: ["Sunnyside Gardens", "Queens Boulevard corridor", "Skillman Avenue"],
+    zips: ["11104"],
+    keywords: [
+      "Sunnyside flower delivery",
+      "same-day florist Sunnyside Queens",
+      "flower delivery Sunnyside NYC",
+    ],
+  },
+  {
+    slug: "ridgewood",
+    name: "Ridgewood",
+    boroughSlug: "queens",
+    seoPhase: 2,
+    headline: "Ridgewood flower delivery — same-day Queens.",
+    blurb:
+      "Walk-ups and co-ops across Ridgewood—same-day bouquets with buzzer codes, package rooms, and published Queens delivery fees.",
+    localDetail:
+      "Ridgewood borders Bushwick; couriers need a working intercom. Many buildings lack doormen—recipient mobile numbers prevent failed first attempts.",
+    tips: [
+      "Include intercom code and floor.",
+      "Order by 2:00pm ET for standard same-day.",
+      "Pre-delivery photo by SMS before the courier leaves.",
+    ],
+    landmarks: ["Myrtle Avenue", "Fresh Pond Road", "Residential walk-ups"],
+    zips: ["11385"],
+    keywords: [
+      "Ridgewood flower delivery",
+      "same-day florist Ridgewood Queens",
+      "flower delivery Ridgewood NYC",
+    ],
+  },
+  {
+    slug: "fordham",
+    name: "Fordham",
+    boroughSlug: "bronx",
+    seoPhase: 2,
+    headline: "Fordham flower delivery — same-day Bronx.",
+    blurb:
+      "Campus-area and residential Fordham—Petalswift delivers same-day bouquets with Bronx fees ($15 under $100 · FREE at $100+) and clear lobby notes.",
+    localDetail:
+      "Fordham orders often serve families and campus-adjacent apartments near the Grand Concourse. Building desks need the recipient’s full name as registered.",
+    tips: [
+      "Name the lobby desk or apartment buzzer.",
+      "Order by 2:00pm ET for same-day Bronx delivery.",
+      "Express until 6:30pm ET when capacity allows.",
+    ],
+    landmarks: ["Fordham Road", "Grand Concourse residences", "Campus-adjacent apartments"],
+    zips: ["10458", "10468"],
+    keywords: [
+      "Fordham flower delivery",
+      "same-day florist Fordham Bronx",
+      "flower delivery Fordham NYC",
+    ],
+  },
+  {
+    slug: "todt-hill",
+    name: "Todt Hill",
+    boroughSlug: "staten-island",
+    seoPhase: 2,
+    headline: "Todt Hill flower delivery — same-day Staten Island.",
+    blurb:
+      "Homes across Todt Hill—Petalswift delivers same-day with driveway and gate notes, published Staten Island fees, and SMS updates.",
+    localDetail:
+      "Todt Hill homes often sit behind gates or long driveways. Leave a gate code and a mobile so the courier can confirm the handoff without a second trip.",
+    tips: [
+      "Include gate code and driveway instructions.",
+      "Order by 2:00pm ET for same-day Staten Island delivery.",
+      "Peak holidays may need earlier ordering—confirm before pay.",
+    ],
+    landmarks: ["Residential hills", "Private driveways", "Family homes"],
+    zips: ["10304"],
+    keywords: [
+      "Todt Hill flower delivery",
+      "same-day florist Todt Hill Staten Island",
+      "flower delivery Todt Hill",
+    ],
+  },
+  {
+    slug: "new-dorp",
+    name: "New Dorp",
+    boroughSlug: "staten-island",
+    seoPhase: 2,
+    headline: "New Dorp flower delivery — same-day Staten Island.",
+    blurb:
+      "New Dorp residences and celebrations—same-day bouquets with clear house numbers, published fees, and order-by 2:00pm ET windows.",
+    localDetail:
+      "New Dorp sends are often birthday and family celebrations. House numbers and cross streets help couriers on wider SI blocks.",
+    tips: [
+      "Add house number and nearest cross street.",
+      "Order by 2:00pm ET for same-day delivery.",
+      "Express until 6:30pm ET when capacity remains.",
+    ],
+    landmarks: ["New Dorp Lane", "Residential blocks", "Family homes"],
+    zips: ["10306"],
+    keywords: [
+      "New Dorp flower delivery",
+      "same-day florist New Dorp Staten Island",
+      "flower delivery New Dorp",
     ],
   },
 ];

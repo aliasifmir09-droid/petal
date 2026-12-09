@@ -30,6 +30,10 @@ export type LaNeighborhood = {
   blurb: string;
   tips: string[];
   landmarks: string[];
+  /** Extra unique copy for ranking — not doorway filler. */
+  localDetail?: string;
+  hospitals?: string[];
+  offices?: string[];
 };
 
 export const laAreas: LaArea[] = [
@@ -89,15 +93,19 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Downtown",
     areaSlug: "central",
     listLabel: "Downtown",
-    headline: "Coming soon — Downtown Los Angeles flower delivery (DTLA).",
+    headline: "Downtown Los Angeles flower delivery — coming soon.",
     blurb:
-      "Lofts and hotel desks in Downtown Los Angeles—high-intent searches for no-hidden-fee same-day hand delivery. Name the front desk and the unit so the first handoff sticks. City of LA partner fulfillment only.",
+      "Planned DTLA coverage for loft buildings and hotel desks inside the City of Los Angeles. Not orderable until a verified local florist partner and checkout are live.",
+    localDetail:
+      "Downtown searches often mean Arts District lofts, Financial District towers, and hotel amenity desks. When live, couriers will need building name, suite, and guest name as registered—never overnight dry-box shipping from Queens.",
     tips: [
       "Include the building name and suite.",
-      "Order by 2:00pm PT for same-day Downtown delivery.",
-      "Central Los Angeles fee is $16—published before pay, no relay fees.",
+      "Planned same-day cutoff 2:00pm PT when LA launches.",
+      "Planned Central Los Angeles fee $16—published before pay, no relay fees.",
       "Hotel amenity sends: guest name as registered + hold at front desk.",
     ],
+    hospitals: ["California Hospital Medical Center vicinity"],
+    offices: ["Financial District towers", "Arts District lofts"],
     landmarks: ["Historic Core lofts", "South Park towers", "Hotel desks", "Arts District"],
   },
   {
@@ -105,15 +113,18 @@ export const laNeighborhoods: LaNeighborhood[] = [
     name: "Hollywood",
     areaSlug: "central",
     listLabel: "Hollywood",
-    headline: "Coming soon — Hollywood flower delivery.",
+    headline: "Hollywood flower delivery — coming soon.",
     blurb:
-      "Apartments and production offices in Hollywood. Add the gate or buzzer. Petalswift plans to deliver on the central Los Angeles fee.",
+      "Planned coverage for apartments and production offices in Hollywood inside the City of Los Angeles. Not orderable until a verified local partner is live.",
+    localDetail:
+      "Hollywood orders often target apartment towers and hotel desks near Hollywood Boulevard. When live, include gate codes and lobby hours—many buildings close guest access after evening.",
     tips: [
       "Gate codes belong in the delivery note.",
       "Signature size fits most Hollywood apartments.",
-      "Same-day window 4:00–8:00pm PT.",
+      "Planned same-day window 4:00–8:00pm PT when LA launches.",
     ],
     landmarks: ["Hollywood Boulevard area", "Production offices", "Residential courts"],
+    offices: ["Production offices", "Hotel desks"],
   },
   {
     slug: "koreatown",
@@ -153,6 +164,8 @@ export const laNeighborhoods: LaNeighborhood[] = [
     headline: "Coming soon — Silver Lake flower delivery.",
     blurb:
       "Hillside houses and small buildings in Silver Lake. Stairs and gate codes belong in the note. Eastside fee $16 published before pay—City of Los Angeles partner fulfillment.",
+    localDetail:
+      "Silver Lake hillside streets and stairs need precise entrance notes. Planned Eastside fee is $16 with a 4:00–8:00pm PT window when the partner launches.",
     tips: [
       "Add stair or gate details for the first attempt.",
       "Garden-style bouquets are a frequent host gift.",
@@ -214,6 +227,8 @@ export const laNeighborhoods: LaNeighborhood[] = [
     headline: "Coming soon — Venice Los Angeles flower delivery.",
     blurb:
       "Walk streets and small buildings in Venice. This is the City of Los Angeles, not a separate beach city. Westside fee is $18.",
+    localDetail:
+      "Venice coverage stays inside City of LA limits. Walk-streets and courtyard buildings need clear entrance notes; planned Westside fee is $18 with a later evening window.",
     tips: [
       "Add the walk-street or gate if there is one.",
       "LA coming soon (planned cutoff 2:00pm PT).",
@@ -228,7 +243,9 @@ export const laNeighborhoods: LaNeighborhood[] = [
     listLabel: "Brentwood",
     headline: "Coming soon — Brentwood flower delivery (City of LA).",
     blurb:
-      "Houses and gated entries in Brentwood—Phase 1 Westside SEO focus for luxury same-day hand delivery. Put the gate code in the note. Westside fee $18, published before pay.",
+      "Planned coverage for houses and gated entries in Brentwood inside the City of Los Angeles. Put the gate code in the note when live. Planned Westside fee $18. Not orderable yet.",
+    localDetail:
+      "Brentwood homes and condos sit on the Westside inside City of LA. Gate codes and driveway notes matter. Planned fee $18; Beverly Hills next door is not included.",
     tips: [
       "Gated entries need a code or a call box name.",
       "Signature and Grand sizes suit these rooms.",
@@ -260,6 +277,8 @@ export const laNeighborhoods: LaNeighborhood[] = [
     headline: "Coming soon — Sherman Oaks flower delivery.",
     blurb:
       "Sherman Oaks is in the City of Los Angeles. Houses and condos near Ventura Boulevard will use the planned Valley fee of $18 once a verified partner is live—not overnight shipping from NYC.",
+    localDetail:
+      "Sherman Oaks (91423 / 91403) is inside City of LA Valley coverage. Planned fee $18. Not orderable until a verified Valley partner is live.",
     tips: [
       "Add a gate or buzzer when the building has one.",
       "ZIPs 91423 and 91403 are in the planned range.",
@@ -335,6 +354,14 @@ export function laNeighborhoodsInArea(areaSlug: string) {
 
 export function laNeighborhoodPath(n: LaNeighborhood) {
   return `/los-angeles/${n.areaSlug}/${n.slug}`;
+}
+
+/** ZIPs mapped to this neighborhood label for plain-HTML coverage lists. */
+export function laZipsForNeighborhood(n: LaNeighborhood) {
+  return Object.entries(laZipLabels)
+    .filter(([, hit]) => hit.label === n.name || hit.label === n.listLabel)
+    .map(([zip]) => zip)
+    .sort();
 }
 
 export function lookupLaZip(zip: string) {
@@ -495,7 +522,7 @@ export const laMarketLandings: MarketLanding[] = [
       {
         question: "Can I order same-day flower delivery in Sherman Oaks today?",
         answer:
-          "Not yet. Los Angeles / Sherman Oaks is coming soon. Join the launch list on /contact, or order New York City delivery instead.",
+          "Not yet. Los Angeles / Sherman Oaks is coming soon. Join the launch list at petalswift.com/contact, or order New York City delivery instead.",
       },
       {
         question: "How much will Sherman Oaks flower delivery cost?",

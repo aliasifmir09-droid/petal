@@ -29,14 +29,17 @@ export function AstronautMascot({
     if (!root || isFloat) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+    const clamp = (value: number, min: number, max: number) =>
+      Math.min(max, Math.max(min, value));
+
     const onMove = (event: PointerEvent) => {
       const rect = root.getBoundingClientRect();
-      const x = (event.clientX - rect.left) / rect.width - 0.5;
-      const y = (event.clientY - rect.top) / rect.height - 0.5;
-      root.style.setProperty("--look-x", `${(x * 10).toFixed(2)}deg`);
-      root.style.setProperty("--look-y", `${(y * -6).toFixed(2)}deg`);
-      root.style.setProperty("--arm-x", `${(x * 14).toFixed(2)}deg`);
-      root.style.setProperty("--arm-y", `${(y * 8).toFixed(2)}deg`);
+      const x = clamp((event.clientX - rect.left) / rect.width - 0.5, -0.55, 0.55);
+      const y = clamp((event.clientY - rect.top) / rect.height - 0.5, -0.55, 0.55);
+      root.style.setProperty("--look-x", `${(x * 7).toFixed(2)}deg`);
+      root.style.setProperty("--look-y", `${(y * -4).toFixed(2)}deg`);
+      root.style.setProperty("--arm-x", `${(x * 9).toFixed(2)}deg`);
+      root.style.setProperty("--arm-y", `${(y * 5).toFixed(2)}deg`);
     };
 
     const onLeave = () => {

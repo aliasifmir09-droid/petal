@@ -62,20 +62,22 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = getMarketLanding(slug);
   if (!page) return {};
   const path = marketLandingPath(page);
-  const title = page.title.includes("| Petalswift")
-    ? { absolute: page.title }
-    : page.title;
+  const canonical = page.canonicalPath ?? path;
+  const title =
+    page.title.includes("| Petalswift") || /Petalswift\s*$/i.test(page.title)
+      ? { absolute: page.title }
+      : page.title;
   return {
     title,
     description: page.description,
     alternates: {
-      canonical: path,
-      languages: { "en-US": path, "x-default": path },
+      canonical,
+      languages: { "en-US": canonical, "x-default": canonical },
     },
     openGraph: {
       title: page.title,
       description: page.description,
-      url: `${site.url}${path}`,
+      url: `${site.url}${canonical}`,
     },
   };
 }

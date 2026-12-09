@@ -19,10 +19,10 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: "NYC Flower Delivery | Same-Day Flowers by Petalswift",
+    absolute: "NYC Flower Delivery Guides | Petalswift",
   },
   description:
-    "NYC flower delivery across five boroughs. Same-day by 2:00pm ET. $15 under $100 · FREE at $100+. Borough guides, ZIP check, and order path. Opens May 1, 2027.",
+    "NYC flower delivery guides by borough and neighborhood. Same-day by 2:00pm ET. $15 under $100 · FREE at $100+. ZIP check and order path. Opens May 1, 2027.",
   alternates: { canonical: "/nyc" },
   keywords: [
     "NYC flower delivery guides",
@@ -54,7 +54,7 @@ export default function NycIndexPage() {
           New York City · five boroughs
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          NYC Flower Delivery
+          NYC Flower Delivery Guides
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
           {site.officialLine} {site.marketStatus.nyc} Delivery is $

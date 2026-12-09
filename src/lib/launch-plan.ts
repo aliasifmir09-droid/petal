@@ -123,7 +123,7 @@ export const keywordTargets: KeywordTarget[] = [
     market: "nyc",
     monthlySearches: 880,
     may1RankGoal: "Top 10",
-    primaryUrl: "/flower-delivery-manhattan-ny",
+    primaryUrl: "/nyc/manhattan",
   },
   {
     keyword: "Queens florist",
@@ -138,6 +138,34 @@ export const keywordTargets: KeywordTarget[] = [
     monthlySearches: 590,
     may1RankGoal: "Top 10",
     primaryUrl: "/flower-bouquets",
+  },
+  {
+    keyword: "rose bouquets NYC",
+    market: "nyc",
+    monthlySearches: 320,
+    may1RankGoal: "Top 10",
+    primaryUrl: "/rose-bouquet",
+  },
+  {
+    keyword: "birthday flower bouquet NYC",
+    market: "nyc",
+    monthlySearches: 260,
+    may1RankGoal: "Top 10",
+    primaryUrl: "/birthday-flower-bouquet",
+  },
+  {
+    keyword: "luxury bouquets NYC",
+    market: "nyc",
+    monthlySearches: 210,
+    may1RankGoal: "Top 10",
+    primaryUrl: "/luxury-bouquets-nyc",
+  },
+  {
+    keyword: "flower arrangements NYC",
+    market: "nyc",
+    monthlySearches: 480,
+    may1RankGoal: "Top 20",
+    primaryUrl: "/arrangements",
   },
 ]
 

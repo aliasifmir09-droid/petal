@@ -63,7 +63,7 @@ export function MarketSeoCopy() {
               </Link>
               {" · "}
               <Link
-                href="/flower-delivery-manhattan-ny"
+                href="/nyc/manhattan"
                 className="font-semibold text-leaf hover:underline"
               >
                 Manhattan

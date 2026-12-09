@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     absolute: "Mother’s Day Flowers NYC — Free at $100+ | Petalswift",
   },
   description:
-    "Mother’s Day flower delivery NYC. Orders open May 1, 2027. Same-day by 2:00pm local · FREE delivery at $100+. Call (917) 460-5550.",
+    "Mother’s Day flower delivery NYC. Orders open May 1, 2027. Same-day by 2:00pm ET · FREE delivery at $100+. Call (917) 460-5550. Los Angeles coming soon.",
   keywords: [
     "Mother’s Day flower delivery NYC",
     "Mother’s Day flowers New York",

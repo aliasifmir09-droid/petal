@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { JsonLd } from "@/components/JsonLd";
+import { OpsTruthBar } from "@/components/OpsTruthBar";
 import { site } from "@/lib/site";
 import { breadcrumbSchema } from "@/lib/structured-data";
 
@@ -9,7 +10,7 @@ export const metadata: Metadata = {
     absolute: "Market Readiness | Petalswift NYC First Strategy",
   },
   description:
-    "Honest Petalswift market readiness: NYC first, real LA partner required, nationwide later. Official line: orders May 1, 2027; 2:00pm local standard / 6:30pm Express.",
+    "Honest Petalswift market readiness: NYC only until a real LA partner is live. Official line: orders May 1, 2027; 2:00pm ET standard / 6:30pm ET Express. One NAP, fee, and cutoff everywhere.",
   alternates: { canonical: "/readiness" },
   robots: { index: true, follow: true },
 };
@@ -41,9 +42,10 @@ const markets = [
 ];
 
 const nycNeeds = [
-  "Verified Google Business Profile with owned photos",
+  "Verified Google Business Profile with owned photos (NYC service area only)",
+  "Identical NAP / fees / cutoff on every page, ad, and directory",
   "50–100 verified reviews as an early milestone (never invented)",
-  "Delivery photos and customer-submitted bouquet photos",
+  "Delivery photos and customer-submitted bouquet photos after real handoffs",
   "Courier tracking + delivery confirmation",
   "Borough capacity and substitution clarity on peak days",
   "Corporate accounts (hotels, offices, restaurants, agents)",
@@ -51,7 +53,8 @@ const nycNeeds = [
 ];
 
 const laNeeds = [
-  "Signed Los Angeles florist / fulfillment partner",
+  "Signed Los Angeles florist / fulfillment partner (no LA open date until then)",
+  "Working LA checkout — not just coverage maps",
   "Local flower sourcing and daily inventory in PT",
   "LA courier network and emergency remake plan",
   "LA-specific photography and reviews after real deliveries",
@@ -66,6 +69,40 @@ const techNeeds = [
   "Automatic SMS/email updates (already promised — wire end-to-end)",
   "Review request after every completed delivery",
   "Corporate gifting portal + recurring subscriptions",
+];
+
+/** Competitor-informed trust ladder — structure first, authority earned. */
+const trustLadder = [
+  {
+    title: "1. One answer everywhere",
+    detail:
+      "Active market, ZIP coverage, cutoff, fees, phone, hours, and who fulfills — identical on homepage, About, LA pages, GBP, and checkout. One open date only: May 1, 2027 for NYC orders. Never publish a separate LA open date until a verified partner and checkout are live.",
+  },
+  {
+    title: "2. NYC only until LA is real",
+    detail:
+      "Scotts Flowers, PlantShed, Dottie’s, and Pink Clover win with a live address, cutoffs, and fulfilled orders. Do not advertise LA checkout until a named partner, photos, hours, and payment path exist.",
+  },
+  {
+    title: "3. Directories + Google Business",
+    detail:
+      "Claim and verify GBP with Jackson Heights NAP and five-borough service areas only. Match Yelp, Apple Maps, Bing, and florist directories. Suspend listings that invent LA-live or alternate open dates.",
+  },
+  {
+    title: "4. Earn reviews after deliveries",
+    detail:
+      "Build real NYC order history, then request honest Google reviews and customer photos. Never invent ratings. Competitors’ 1,000+ reviews are years of fulfilled volume—not a page template.",
+  },
+  {
+    title: "5. Useful catalog + local pages",
+    detail:
+      "Expand products, prices, occasion pages, borough pages, FAQs, delivery proof, and local partnerships after facts are locked—not before.",
+  },
+  {
+    title: "6. Earn links",
+    detail:
+      "Venues, hotels, wedding planners, offices, hospitals, and local publications. Authority comes from mentions tied to real service—not more thin SEO URLs.",
+  },
 ];
 
 export default function ReadinessPage() {
@@ -115,6 +152,32 @@ export default function ReadinessPage() {
             Substitution &amp; freshness
           </Link>
         </div>
+      </section>
+
+      <OpsTruthBar />
+
+      <section className="site-shell pb-16 pt-12">
+        <h2 className="font-display text-3xl tracking-[-0.03em] text-ink md:text-4xl">
+          Trust before more SEO pages
+        </h2>
+        <p className="mt-4 max-w-2xl text-sm leading-relaxed text-ink-soft md:text-base">
+          Ranking florists combine live operations, brand history, real reviews,
+          local proof, catalogs, and useful city pages. Petalswift can copy their
+          structure now; authority still has to be earned through fulfilled NYC
+          orders.
+        </p>
+        <ol className="mt-8 grid gap-5 md:grid-cols-2">
+          {trustLadder.map((step) => (
+            <li key={step.title} className="border border-line bg-porcelain/60 p-5">
+              <h3 className="font-display text-xl tracking-[-0.02em] text-ink">
+                {step.title}
+              </h3>
+              <p className="mt-3 text-sm leading-relaxed text-ink-soft">
+                {step.detail}
+              </p>
+            </li>
+          ))}
+        </ol>
       </section>
 
       <section className="site-shell pb-16">

@@ -60,10 +60,11 @@ export default function LosAngelesIndexPage() {
           Los Angeles coming soon.
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
-          {site.laFulfillment} These pages are neighborhood coverage maps for
-          planning—not an active order surface. Beverly Hills and Santa Monica
-          are outside City of LA limits. NYC is the only orderable market.{" "}
-          {site.officialLine}
+          {site.marketStatus.losAngeles} These pages are neighborhood coverage
+          maps for planning—not an active order surface. Beverly Hills and Santa
+          Monica are outside City of LA limits. NYC is the only orderable
+          market. NYC orders open {site.ordersStartDate} with cutoff{" "}
+          {site.orderCutoff}—that date is for New York City, not Los Angeles.
         </p>
         <p className="mt-4 max-w-2xl rounded-xl border border-line bg-porcelain/70 p-4 text-sm text-ink-soft">
           Before LA goes live you will see: partner shop name, local photos,
@@ -97,7 +98,10 @@ export default function LosAngelesIndexPage() {
               </h2>
               <p className="mt-3 text-sm leading-relaxed text-ink-soft">{area.blurb}</p>
               <p className="mt-2 text-sm font-semibold text-ink">
-                ${area.fee} · {area.sameDayWindow}
+                Planned when live: ${area.fee} · {area.sameDayWindow}
+              </p>
+              <p className="mt-1 text-xs text-ink-soft">
+                Not orderable yet — coverage map only.
               </p>
               <ul className="mt-4 space-y-2 text-sm">
                 {laNeighborhoodsInArea(area.slug).map((n) => (

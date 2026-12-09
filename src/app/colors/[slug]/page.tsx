@@ -41,7 +41,7 @@ export default async function ColorPage({ params }: Props) {
       />
       <ShopMarketplace
         initialColor={color.slug}
-        heading={`${color.name} flowers for NYC and LA.`}
+        heading={`${color.name} flowers for New York City.`}
         intro={`Shop ${color.name.toLowerCase()} bouquets and arrangements with same-day windows in New York City. Orders open ${site.ordersStartDate}.`}
       />
     </div>

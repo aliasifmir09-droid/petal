@@ -34,9 +34,14 @@ export default function GoogleBusinessPage() {
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
           {site.gbpStatus} Claim the profile with the exact office NAP below.
-          Service area for launch is New York City only. Do not mark this
-          address as a walk-in flower shop. Do not advertise Los Angeles until
-          the partner is live.
+          Service area for launch is New York City five boroughs only—never add
+          Los Angeles until a verified partner and checkout are live. Do not
+          mark this address as a walk-in flower shop. Directory listings (Yelp,
+          Apple Maps, Bing, florist sites) must match the same name, address,
+          phone, hours, and website.
+        </p>
+        <p className="mt-4 max-w-2xl text-sm font-semibold text-ink">
+          {site.opsTruth.oneLiner}
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a

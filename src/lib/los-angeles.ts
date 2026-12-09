@@ -348,28 +348,28 @@ export function lookupLaZip(zip: string) {
 export const laMarketLandings: MarketLanding[] = [
   {
     slug: "same-day-flower-delivery-los-angeles",
-    title: "Same-Day Flower Delivery LA — Local Partner",
+    title: "Same-Day Flower Delivery LA — Coming Soon",
     description:
-      "Same-day flower delivery Los Angeles (City of LA). Local partner florist. LA coming soon (planned cutoff 2:00pm PT). Fees by area before you pay. Opens May 1, 2027.",
-    h1: "Same-day flower delivery in Los Angeles.",
-    kicker: "City of Los Angeles · order by 2:00pm PT",
+      "Same-day flower delivery Los Angeles (City of LA) — coming soon. Not orderable until a verified local florist partner and checkout are live. Planned cutoff 2:00pm PT. No LA open date until then. Fees by area before you pay.",
+    h1: "Same-day flower delivery in Los Angeles — coming soon.",
+    kicker: "City of Los Angeles · coming soon · not orderable",
     cityName: "Los Angeles",
-    lead: `${site.officialLine} Same-day Los Angeles orders are fulfilled by a local LA florist partner—not shipped overnight from Queens. Fees are published by area before you pay.`,
+    lead: `${site.comingSoonLa} ${site.marketStatus.losAngeles} Planned fees will publish by area before you pay. NYC orders open ${site.ordersStartDate} with cutoff ${site.orderCutoff}.`,
     details: [
-      "Central Los Angeles and the Eastside are $16, window 4:00–8:00pm PT.",
-      "The Westside and San Fernando Valley neighborhoods in the city are $18, window 5:00–9:00pm PT.",
-      "Beverly Hills, Santa Monica, and other separate cities are not in this launch. Nationwide delivery is not available yet.",
+      "Planned: Central Los Angeles and the Eastside $16, window 4:00–8:00pm PT — after a verified partner is live.",
+      "Planned: Westside and San Fernando Valley neighborhoods in the city $18, window 5:00–9:00pm PT.",
+      "Beverly Hills, Santa Monica, and other separate cities are not included. Nationwide delivery is not available. Order NYC today once orders open.",
     ],
   },
   {
     slug: "flower-delivery-los-angeles",
-    title: "Flower Delivery Los Angeles — Same-Day",
+    title: "Flower Delivery Los Angeles — Coming Soon",
     description:
-      "Flower delivery Los Angeles inside city limits. Same-day with a local partner. Neighborhood guides and published fees. Call (917) 460-5550.",
-    h1: "Flower delivery in the City of Los Angeles.",
-    kicker: "Los Angeles · same-day with local partner",
+      "Flower delivery Los Angeles inside city limits — coming soon. Neighborhood guides and planned fees for when a verified local partner is live. Call (917) 460-5550 for the NYC launch list.",
+    h1: "Flower delivery in the City of Los Angeles — coming soon.",
+    kicker: "Los Angeles · coming soon · not orderable",
     cityName: "Los Angeles",
-    lead: "Los Angeles is the second launch city after New York City. Same-day LA sends use a local Los Angeles florist partner inside city limits—not overnight shipping from the Queens office.",
+    lead: "Los Angeles is the planned second market after New York City. It is not orderable yet. When live, same-day LA sends will use a verified local Los Angeles florist partner—not overnight shipping from Queens.",
     details: [
       "Phone (917) 460-5550. Contact form: petalswift.com/contact.",
       "Company office: 37-68 74th Street, Jackson Heights, NY 11372 (not an LA walk-in shop).",

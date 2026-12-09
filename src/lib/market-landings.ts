@@ -51,7 +51,7 @@ export const marketLandings: MarketLanding[] = [
     description:
       "Same-day flower delivery NYC across five boroughs. FREE at $100+. $15 under $100. Order by 2:00pm ET for hand delivery by 7:00pm.",
     h1: "Same-day flower delivery NYC — free at $100+.",
-    kicker: "Exact-match · five boroughs · 2:00pm local",
+    kicker: "Exact-match · five boroughs · 2:00pm ET",
     match: { sameDay: true },
     lead: `Petalswift composes bouquets to order at ${site.address.streetAddress}, ${site.address.addressLocality}, and delivers them the same day across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by ${site.orderCutoff}.`,
     details: [
@@ -377,7 +377,7 @@ export const marketLandings: MarketLanding[] = [
     lead: "Townhouses around Bleecker and Hudson need a stoop-versus-intercom note. Citywide pricing: $15 under $100 or FREE at $100+.",
     details: [
       "Romance and thank-you sends are the usual order.",
-      "Friday same-day needs the 2:00pm local cutoff.",
+      "Friday same-day needs the 2:00pm ET cutoff.",
       "See the West Village guide for block-level notes.",
     ],
   },
@@ -425,7 +425,7 @@ export const marketLandings: MarketLanding[] = [
     lead: "Co-ops near Austin Street and homes toward Forest Hills Gardens. Use the resident’s name as the desk has it. Citywide: $15 under $100 or FREE at $100+.",
     details: [
       "Holiday centerpieces and sympathy designs are available.",
-      "Same-day cutoff is 2:00pm local.",
+      "Same-day cutoff is 2:00pm ET.",
       "Window 4:00–8:00pm ET.",
     ],
   },
@@ -533,7 +533,7 @@ export const marketLandings: MarketLanding[] = [
     kicker: "Express / Evening Rush · until 6:30pm ET",
     lead: "Missed the 2:00pm standard cutoff? Choose 2-Hour Express / After-Hours Rush for same-night hand delivery when partners have capacity.",
     details: [
-      "Standard same-day closes at 2:00pm local (deliver by 7:00pm).",
+      "Standard same-day closes at 2:00pm ET (deliver by 7:00pm).",
       "Express available until 6:30pm ET for +$20 ($35 total under $100).",
       "Ideal for Midtown lobbies, FiDi offices, and West Village dinner parties.",
       "Arrangements leave in water with a pre-delivery SMS photo.",
@@ -542,7 +542,7 @@ export const marketLandings: MarketLanding[] = [
       {
         question: "Can I get same-day flowers after 5pm in Manhattan?",
         answer:
-          "Yes—select Express / Evening Rush when ordering up to 6:30pm local time.",
+          "Yes—select Express / Evening Rush when ordering up to 6:30pm ET time.",
       },
     ],
   },

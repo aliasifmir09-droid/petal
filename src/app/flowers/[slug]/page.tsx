@@ -42,7 +42,7 @@ export default async function FlowerTypePage({ params }: Props) {
       <ShopMarketplace
         initialBloom={bloom.slug}
         heading={`${bloom.name} for New York City.`}
-        intro={`${bloom.name} composed to order for same-day delivery across NYC and LA. Orders open ${site.ordersStartDate}. Filter further by occasion, color, style, or recipient.`}
+        intro={`${bloom.name} composed to order for same-day delivery across New York City. Orders open ${site.ordersStartDate}. Los Angeles coming soon. Filter further by occasion, color, style, or recipient.`}
       />
     </div>
   );

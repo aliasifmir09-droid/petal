@@ -255,7 +255,7 @@ export const policies: PolicySection[] = [
   {
     slug: "rush",
     title: "2-Hour Express / After-Hours Rush",
-    summary: "Available until 6:30pm local time.",
+    summary: "Available until 6:30pm ET (NYC).",
     points: [
       "Standard same-day NYC: order by 2:00pm ET for hand delivery by 7:00pm.",
       "Missed 2:00pm ET? Choose Express / Evening Rush up to 6:30pm ET for same-night delivery when capacity remains.",

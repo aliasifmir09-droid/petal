@@ -24,7 +24,7 @@ export function OccasionsStrip() {
               Shop every category
             </p>
             <h2 className="font-display mt-4 text-3xl tracking-[-0.03em] text-ink md:text-5xl">
-              Occasions, flower types, and designs for NYC and LA.
+              Occasions, flower types, and designs for New York City.
             </h2>
           </div>
           <Link

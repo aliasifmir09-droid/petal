@@ -7,7 +7,7 @@ export function Collection() {
   const featured = products.filter((p) => p.bestseller).slice(0, 3);
 
   return (
-    <section className="section-gap bg-cream">
+    <section className="section-gap">
       <div className="site-shell">
         <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
           <div>

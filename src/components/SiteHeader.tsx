@@ -8,12 +8,22 @@ import { useCart } from "@/lib/cart";
 import { site } from "@/lib/site";
 
 const departments = [
-  { href: "/same-day-flower-delivery-nyc", label: "Same-day NYC" },
-  { href: "/flower-bouquets", label: "Bouquets" },
   { href: "/mothers-day", label: "Mother’s Day" },
-  { href: "/nyc/manhattan", label: "Manhattan" },
-  { href: "/delivery", label: "Delivery" },
-  { href: "/sell", label: "Sell" },
+  { href: "/same-day-flower-delivery-nyc", label: "Same-day NYC" },
+  { href: "/flower-delivery-nyc", label: "Flower delivery NYC" },
+  { href: "/flower-delivery-brooklyn-ny", label: "Brooklyn" },
+  { href: "/flower-delivery-manhattan-ny", label: "Manhattan" },
+  { href: "/florist-queens-ny", label: "Queens florist" },
+  { href: "/flower-bouquets", label: "Bouquets" },
+  { href: "/categories", label: "Categories" },
+  { href: "/arrangements", label: "All flowers" },
+  { href: "/flowers/roses", label: "Roses" },
+  { href: "/occasions/birthday", label: "Birthday" },
+  { href: "/occasions/anniversary", label: "Anniversary" },
+  { href: "/los-angeles", label: "LA coming soon" },
+  { href: "/nyc", label: "NYC boroughs" },
+  { href: "/sell", label: "Sell on Petalswift" },
+  { href: "/blog", label: "Blog" },
 ];
 
 export function SiteHeader() {
@@ -38,6 +48,14 @@ export function SiteHeader() {
             className="shrink-0"
             onClick={() => setOpen(false)}
           />
+
+          <Link
+            href="/same-day-flower-delivery-nyc"
+            className="hidden min-w-[148px] shrink-0 rounded-full px-3 py-2 text-xs leading-tight text-porcelain/95 hover:bg-white/10 xl:block"
+          >
+            <span className="block font-semibold">Same-day NYC flowers</span>
+            <span className="block text-porcelain/75">FREE delivery at $100+</span>
+          </Link>
 
           <form
             onSubmit={onSearch}
@@ -71,15 +89,27 @@ export function SiteHeader() {
           <div className="ml-auto flex items-center gap-1 md:gap-2">
             <a
               href={`tel:${site.phone}`}
-              className="hidden whitespace-nowrap rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 xl:inline"
+              className="hidden rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 xl:inline"
             >
               {site.phoneDisplay}
             </a>
             <Link
               href="/order"
-              className="hidden whitespace-nowrap rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 xl:inline"
+              className="hidden rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 md:inline"
             >
-              How to order
+              Reorder
+            </Link>
+            <Link
+              href="/sell/account"
+              className="hidden rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 lg:inline"
+            >
+              Seller account
+            </Link>
+            <Link
+              href="/updates"
+              className="hidden rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 xl:inline"
+            >
+              Order updates
             </Link>
             <Link
               href="/cart"
@@ -124,13 +154,25 @@ export function SiteHeader() {
         </div>
       </div>
 
-      <nav className="border-b border-line bg-porcelain" aria-label="Primary">
-        <div className="site-shell flex items-center gap-1 overflow-x-auto py-2.5 md:gap-2 md:py-3">
+      <nav className="border-b border-line bg-porcelain" aria-label="Departments">
+        <div className="site-shell flex items-center gap-2 overflow-x-auto py-2.5 md:gap-3 md:py-3">
+          <Link
+            href="/arrangements"
+            className="shrink-0 rounded-full border border-line px-3.5 py-2 text-sm font-semibold text-ink hover:border-leaf hover:text-leaf"
+          >
+            Departments
+          </Link>
+          <Link
+            href="/order"
+            className="shrink-0 rounded-full border border-line px-3.5 py-2 text-sm font-semibold text-ink hover:border-leaf hover:text-leaf"
+          >
+            Services
+          </Link>
           {departments.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="shrink-0 rounded-full px-3.5 py-2 text-sm font-medium text-ink hover:bg-canvas hover:text-leaf"
+              className="shrink-0 rounded-full px-3 py-2 text-sm text-ink-soft hover:bg-canvas hover:text-ink"
             >
               {item.label}
             </Link>

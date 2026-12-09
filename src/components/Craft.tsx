@@ -1,13 +1,14 @@
 export function Craft() {
   return (
-    <section className="section-gap relative overflow-hidden border-y border-line bg-blush">
+    <section className="section-gap relative overflow-hidden border-y border-line bg-porcelain">
       <div
         aria-hidden
-        className="pointer-events-none absolute -left-24 top-1/2 h-56 w-56 -translate-y-1/2 rounded-full bg-soft-green/70 blur-3xl"
+        className="precious-glow-breathe pointer-events-none absolute -left-24 top-1/2 h-56 w-56 -translate-y-1/2 rounded-full bg-petal/25 blur-3xl"
       />
       <div
         aria-hidden
-        className="pointer-events-none absolute -right-16 bottom-0 h-48 w-48 rounded-full bg-leaf/10 blur-3xl"
+        className="precious-glow-breathe pointer-events-none absolute -right-16 bottom-0 h-48 w-48 rounded-full bg-leaf/10 blur-3xl"
+        style={{ animationDelay: "2.5s" }}
       />
       <div className="site-shell relative grid items-end gap-16 md:grid-cols-[1.15fr_0.85fr] md:gap-24">
         <div>

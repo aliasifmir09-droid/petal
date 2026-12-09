@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { AstronautMascot } from "@/components/AstronautMascot";
+import { OrbitDeliveryScene } from "@/components/OrbitDeliveryScene";
 import { site } from "@/lib/site";
 
 const promos = [
@@ -54,13 +54,11 @@ export function Hero() {
         </div>
 
         <div className="hero-stagger grid gap-4 md:grid-cols-12 md:gap-5 lg:gap-6">
-          <div className="precious-sheen relative overflow-hidden rounded-xl bg-gradient-to-br from-porcelain via-canvas to-mist/40 md:col-span-5 md:min-h-[420px]">
+          <div className="precious-sheen relative overflow-hidden rounded-xl bg-gradient-to-br from-[#eef4fb] via-porcelain to-[#fff7e8] md:col-span-5 md:min-h-[420px]">
             <div className="astronaut-hero-glow" aria-hidden />
-            <div className="relative z-[1] grid h-full min-h-[360px] grid-rows-[1fr_auto] md:min-h-[420px]">
-              <div className="flex items-end justify-center px-3 pt-4 md:px-5 md:pt-5">
-                <div className="w-full max-w-[240px] md:max-w-[260px]">
-                  <AstronautMascot variant="hero" />
-                </div>
+            <div className="relative z-[1] grid h-full min-h-[380px] grid-rows-[1.15fr_auto] md:min-h-[420px]">
+              <div className="relative min-h-[248px] px-2 pt-3 md:min-h-[270px] md:px-3 md:pt-4">
+                <OrbitDeliveryScene />
               </div>
               <div className="relative z-[2] p-5 pt-1 md:p-7 md:pt-2">
                 <span className="inline-flex w-fit rounded-md bg-petal px-2.5 py-1 text-[0.7rem] font-bold uppercase tracking-[0.08em] text-ink">

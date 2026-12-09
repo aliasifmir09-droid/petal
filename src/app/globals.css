@@ -651,6 +651,530 @@ body {
   }
 }
 
+/* Orbit station → customer delivery story */
+.orbit-delivery {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 248px;
+  overflow: hidden;
+  border-radius: 0.75rem;
+}
+
+.orbit-delivery__sky {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 78% 18%, rgba(255, 194, 32, 0.22), transparent 28%),
+    radial-gradient(circle at 18% 72%, rgba(0, 113, 220, 0.14), transparent 36%),
+    linear-gradient(165deg, #eef5fc 0%, #f8fbff 48%, #fff8ea 100%);
+}
+
+.orbit-delivery__star {
+  position: absolute;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: #0071dc;
+  opacity: 0.35;
+  animation: orbit-star 3.6s ease-in-out infinite;
+}
+
+.orbit-delivery__star--a {
+  left: 12%;
+  top: 14%;
+}
+.orbit-delivery__star--b {
+  left: 28%;
+  top: 8%;
+  width: 3px;
+  height: 3px;
+  animation-delay: -0.8s;
+  background: #ffc220;
+}
+.orbit-delivery__star--c {
+  left: 62%;
+  top: 12%;
+  animation-delay: -1.4s;
+}
+.orbit-delivery__star--d {
+  left: 74%;
+  top: 28%;
+  width: 3px;
+  height: 3px;
+  animation-delay: -2s;
+  background: #ff8fab;
+}
+.orbit-delivery__star--e {
+  left: 44%;
+  top: 6%;
+  animation-delay: -2.6s;
+}
+
+.orbit-delivery__earth {
+  position: absolute;
+  left: -10%;
+  right: -10%;
+  bottom: -42%;
+  height: 58%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(102, 168, 240, 0.35), transparent 55%),
+    linear-gradient(180deg, rgba(0, 113, 220, 0.12), rgba(0, 113, 220, 0.02));
+  border-top: 1px solid rgba(0, 113, 220, 0.12);
+}
+
+.orbit-delivery__station {
+  position: absolute;
+  left: 1%;
+  top: 4%;
+  width: 42%;
+  max-width: 168px;
+  z-index: 2;
+}
+
+.orbit-delivery__station-body {
+  width: 100%;
+  height: auto;
+  filter: drop-shadow(0 10px 18px rgba(15, 28, 46, 0.12));
+  animation: orbit-station-bob 7s ease-in-out infinite;
+}
+
+.orbit-delivery__hatch {
+  position: absolute;
+  left: 58%;
+  top: 38%;
+  width: 34%;
+  height: 34%;
+}
+
+.orbit-delivery__hatch-door {
+  position: absolute;
+  inset: 0;
+  border-radius: 0.4rem;
+  background: linear-gradient(135deg, #9fc4ef, #e7f1fb);
+  border: 2px solid #0071dc;
+  transform-origin: left center;
+  animation: orbit-hatch 12s ease-in-out infinite;
+}
+
+.orbit-delivery__hatch-glow {
+  position: absolute;
+  inset: -20%;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 194, 32, 0.55), transparent 70%);
+  opacity: 0;
+  animation: orbit-hatch-glow 12s ease-in-out infinite;
+}
+
+.orbit-delivery__station-label {
+  margin-top: 0.15rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+}
+
+.orbit-delivery__runner {
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+}
+
+.orbit-delivery__astronaut {
+  position: absolute;
+  left: 14%;
+  top: 8%;
+  width: 46%;
+  max-width: 176px;
+  animation: orbit-exit-delivery 12s cubic-bezier(0.45, 0.05, 0.25, 1) infinite;
+  transform-origin: 50% 80%;
+  will-change: transform, opacity;
+}
+
+@media (max-width: 639px) {
+  .orbit-delivery__astronaut {
+    width: 40%;
+    max-width: 132px;
+    animation-name: orbit-exit-delivery-mobile;
+  }
+}
+
+.orbit-delivery__astronaut-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 14px 20px rgba(15, 28, 46, 0.2));
+  animation: orbit-astronaut-sway 12s ease-in-out infinite;
+}
+
+.orbit-delivery__bouquet-glow {
+  position: absolute;
+  left: 48%;
+  top: 42%;
+  width: 34%;
+  height: 22%;
+  border-radius: 999px;
+  background: radial-gradient(circle, rgba(255, 143, 171, 0.55), transparent 70%);
+  filter: blur(6px);
+  animation: orbit-bouquet-pulse 12s ease-in-out infinite;
+}
+
+.orbit-delivery__trail span {
+  position: absolute;
+  left: 20%;
+  top: 55%;
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #ffc220;
+  opacity: 0;
+  animation: orbit-trail 12s linear infinite;
+}
+
+.orbit-delivery__trail span:nth-child(2) {
+  animation-delay: 0.18s;
+  background: #0071dc;
+  width: 6px;
+  height: 6px;
+}
+
+.orbit-delivery__trail span:nth-child(3) {
+  animation-delay: 0.36s;
+  background: #ff8fab;
+  width: 5px;
+  height: 5px;
+}
+
+.orbit-delivery__destination {
+  position: absolute;
+  right: 4%;
+  bottom: 20%;
+  width: 28%;
+  max-width: 112px;
+  z-index: 4;
+  animation: orbit-destination-wait 12s ease-in-out infinite;
+}
+
+.orbit-delivery__city {
+  position: relative;
+  height: 72px;
+  display: flex;
+  align-items: flex-end;
+  gap: 4px;
+  padding-bottom: 8px;
+}
+
+.orbit-delivery__building {
+  display: block;
+  background: #0071dc;
+  border-radius: 3px 3px 0 0;
+  opacity: 0.85;
+}
+
+.orbit-delivery__building--a {
+  width: 18px;
+  height: 36px;
+  background: #4f91d8;
+}
+.orbit-delivery__building--b {
+  width: 24px;
+  height: 52px;
+}
+.orbit-delivery__building--c {
+  width: 16px;
+  height: 28px;
+  background: #66a8f0;
+}
+
+.orbit-delivery__door {
+  position: absolute;
+  left: 26px;
+  bottom: 8px;
+  width: 12px;
+  height: 18px;
+  border-radius: 2px 2px 0 0;
+  background: #ffc220;
+  box-shadow: 0 0 0 0 rgba(255, 194, 32, 0.45);
+  animation: orbit-door-pulse 12s ease-in-out infinite;
+}
+
+.orbit-delivery__customer {
+  margin-bottom: 0.25rem;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+.orbit-delivery__arrive-petal {
+  position: absolute;
+  width: 7px;
+  height: 7px;
+  border-radius: 999px;
+  opacity: 0;
+  animation: orbit-arrive-petal 12s ease-out infinite;
+}
+
+.orbit-delivery__arrive-petal--a {
+  left: 30%;
+  top: 20%;
+  background: #ff8fab;
+}
+.orbit-delivery__arrive-petal--b {
+  left: 55%;
+  top: 8%;
+  background: #ffc220;
+  animation-delay: 0.15s;
+}
+.orbit-delivery__arrive-petal--c {
+  left: 42%;
+  top: 0%;
+  background: #0071dc;
+  animation-delay: 0.28s;
+}
+
+.orbit-delivery__caption {
+  position: absolute;
+  left: 3%;
+  right: 3%;
+  bottom: 1.5%;
+  z-index: 4;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  text-align: center;
+  line-height: 1.35;
+  text-wrap: balance;
+}
+
+@keyframes orbit-star {
+  0%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.85);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes orbit-station-bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-4px);
+  }
+}
+
+@keyframes orbit-hatch {
+  0%,
+  8% {
+    transform: scaleX(1);
+  }
+  16%,
+  72% {
+    transform: scaleX(0.12);
+  }
+  82%,
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes orbit-hatch-glow {
+  0%,
+  10% {
+    opacity: 0;
+  }
+  16%,
+  28% {
+    opacity: 0.9;
+  }
+  40%,
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes orbit-exit-delivery {
+  0%,
+  8% {
+    opacity: 0;
+    transform: translate3d(-4%, 16%, 0) scale(0.38);
+  }
+  16% {
+    opacity: 1;
+    transform: translate3d(8%, 6%, 0) scale(0.58);
+  }
+  32% {
+    opacity: 1;
+    transform: translate3d(40%, -4%, 0) scale(0.84) rotate(3deg);
+  }
+  52% {
+    opacity: 1;
+    transform: translate3d(86%, 0%, 0) scale(0.96) rotate(-2deg);
+  }
+  68% {
+    opacity: 1;
+    transform: translate3d(104%, 4%, 0) scale(0.9) rotate(0deg);
+  }
+  80% {
+    opacity: 0.88;
+    transform: translate3d(106%, 5%, 0) scale(0.88);
+  }
+  90%,
+  100% {
+    opacity: 0;
+    transform: translate3d(-4%, 16%, 0) scale(0.38);
+  }
+}
+
+@keyframes orbit-exit-delivery-mobile {
+  0%,
+  8% {
+    opacity: 0;
+    transform: translate3d(-2%, 14%, 0) scale(0.4);
+  }
+  16% {
+    opacity: 1;
+    transform: translate3d(10%, 6%, 0) scale(0.6);
+  }
+  34% {
+    opacity: 1;
+    transform: translate3d(36%, -2%, 0) scale(0.82) rotate(3deg);
+  }
+  55% {
+    opacity: 1;
+    transform: translate3d(62%, 2%, 0) scale(0.9) rotate(-1deg);
+  }
+  70% {
+    opacity: 1;
+    transform: translate3d(72%, 6%, 0) scale(0.86);
+  }
+  82% {
+    opacity: 0.85;
+    transform: translate3d(74%, 7%, 0) scale(0.84);
+  }
+  92%,
+  100% {
+    opacity: 0;
+    transform: translate3d(-2%, 14%, 0) scale(0.4);
+  }
+}
+
+@keyframes orbit-astronaut-sway {
+  0%,
+  15% {
+    transform: rotate(-6deg);
+  }
+  40% {
+    transform: rotate(3deg);
+  }
+  65% {
+    transform: rotate(-2deg);
+  }
+  80%,
+  100% {
+    transform: rotate(1deg);
+  }
+}
+
+@keyframes orbit-bouquet-pulse {
+  0%,
+  14% {
+    opacity: 0.2;
+    transform: scale(0.7);
+  }
+  30%,
+  70% {
+    opacity: 0.85;
+    transform: scale(1.15);
+  }
+  85%,
+  100% {
+    opacity: 0.25;
+    transform: scale(0.8);
+  }
+}
+
+@keyframes orbit-trail {
+  0%,
+  14% {
+    opacity: 0;
+    transform: translate3d(0, 0, 0) scale(0.5);
+  }
+  22% {
+    opacity: 0.8;
+  }
+  55% {
+    opacity: 0;
+    transform: translate3d(-40px, 18px, 0) scale(0.2);
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+@keyframes orbit-destination-wait {
+  0%,
+  45% {
+    transform: translateY(0);
+    filter: brightness(1);
+  }
+  58%,
+  78% {
+    transform: translateY(-3px);
+    filter: brightness(1.08);
+  }
+  100% {
+    transform: translateY(0);
+    filter: brightness(1);
+  }
+}
+
+@keyframes orbit-door-pulse {
+  0%,
+  55% {
+    box-shadow: 0 0 0 0 rgba(255, 194, 32, 0);
+  }
+  65% {
+    box-shadow: 0 0 0 10px rgba(255, 194, 32, 0.28);
+  }
+  80%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(255, 194, 32, 0);
+  }
+}
+
+@keyframes orbit-arrive-petal {
+  0%,
+  58% {
+    opacity: 0;
+    transform: translate3d(0, 8px, 0) scale(0.4);
+  }
+  68% {
+    opacity: 1;
+    transform: translate3d(0, -10px, 0) scale(1);
+  }
+  82% {
+    opacity: 0;
+    transform: translate3d(6px, -28px, 0) scale(0.4);
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
 /* Precious scroll motion */
 .motion-reveal {
   opacity: 0;
@@ -843,12 +1367,32 @@ a.precious-card:hover {
   .astronaut-mascot__caption,
   .astronaut-hero-glow,
   .astronaut-site-float,
+  .orbit-delivery__star,
+  .orbit-delivery__station-body,
+  .orbit-delivery__hatch-door,
+  .orbit-delivery__hatch-glow,
+  .orbit-delivery__astronaut,
+  .orbit-delivery__astronaut-img,
+  .orbit-delivery__bouquet-glow,
+  .orbit-delivery__trail span,
+  .orbit-delivery__destination,
+  .orbit-delivery__door,
+  .orbit-delivery__arrive-petal,
   .precious-sheen::after,
   .precious-glow-breathe,
   .precious-ambient span,
   .hero-stagger > * {
     animation: none !important;
     transition: none !important;
+  }
+
+  .orbit-delivery__astronaut {
+    opacity: 1 !important;
+    transform: translate3d(100%, 10%, 0) scale(0.9) !important;
+  }
+
+  .orbit-delivery__hatch-door {
+    transform: scaleX(0.12) !important;
   }
 
   .astronaut-mascot-float-link:hover,

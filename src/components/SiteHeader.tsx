@@ -8,22 +8,12 @@ import { useCart } from "@/lib/cart";
 import { site } from "@/lib/site";
 
 const departments = [
-  { href: "/mothers-day", label: "Mother’s Day" },
   { href: "/same-day-flower-delivery-nyc", label: "Same-day NYC" },
-  { href: "/flower-delivery-nyc", label: "Flower delivery NYC" },
-  { href: "/flower-delivery-brooklyn-ny", label: "Brooklyn" },
-  { href: "/flower-delivery-manhattan-ny", label: "Manhattan" },
-  { href: "/florist-queens-ny", label: "Queens florist" },
   { href: "/flower-bouquets", label: "Bouquets" },
-  { href: "/categories", label: "Categories" },
-  { href: "/arrangements", label: "All flowers" },
-  { href: "/flowers/roses", label: "Roses" },
-  { href: "/occasions/birthday", label: "Birthday" },
-  { href: "/occasions/anniversary", label: "Anniversary" },
-  { href: "/los-angeles", label: "LA coming soon" },
-  { href: "/nyc", label: "NYC boroughs" },
-  { href: "/sell", label: "Sell on Petalswift" },
-  { href: "/blog", label: "Blog" },
+  { href: "/mothers-day", label: "Mother’s Day" },
+  { href: "/nyc/manhattan", label: "Manhattan" },
+  { href: "/delivery", label: "Delivery" },
+  { href: "/sell", label: "Sell" },
 ];
 
 export function SiteHeader() {
@@ -154,25 +144,13 @@ export function SiteHeader() {
         </div>
       </div>
 
-      <nav className="border-b border-line bg-porcelain" aria-label="Departments">
-        <div className="site-shell flex items-center gap-2 overflow-x-auto py-2.5 md:gap-3 md:py-3">
-          <Link
-            href="/arrangements"
-            className="shrink-0 rounded-full border border-line px-3.5 py-2 text-sm font-semibold text-ink hover:border-leaf hover:text-leaf"
-          >
-            Departments
-          </Link>
-          <Link
-            href="/order"
-            className="shrink-0 rounded-full border border-line px-3.5 py-2 text-sm font-semibold text-ink hover:border-leaf hover:text-leaf"
-          >
-            Services
-          </Link>
+      <nav className="border-b border-line bg-porcelain" aria-label="Primary">
+        <div className="site-shell flex items-center gap-1 overflow-x-auto py-2.5 md:gap-2 md:py-3">
           {departments.map((item) => (
             <Link
               key={item.href}
               href={item.href}
-              className="shrink-0 rounded-full px-3 py-2 text-sm text-ink-soft hover:bg-canvas hover:text-ink"
+              className="shrink-0 rounded-full px-3.5 py-2 text-sm font-medium text-ink hover:bg-canvas hover:text-leaf"
             >
               {item.label}
             </Link>

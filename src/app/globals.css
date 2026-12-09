@@ -1,7 +1,7 @@
 @import "tailwindcss";
 
 :root {
-  /* Walmart-inspired commerce system: blue brand, yellow CTA, white retail ground */
+  /* Deep blue brand, yellow for offers/urgency, cream/blush for product calm */
   --canvas: #f3f6fa;
   --canvas-deep: #e7edf5;
   --ink: #0f1c2e;
@@ -12,6 +12,9 @@
   --petal: #ffc220;
   --petal-deep: #f2b600;
   --porcelain: #ffffff;
+  --cream: #f7f3ec;
+  --blush: #f6ebe6;
+  --soft-green: #e8efe6;
   --line: rgba(15, 28, 46, 0.1);
   --background: var(--canvas);
   --foreground: var(--ink);
@@ -34,6 +37,9 @@
   --color-petal: var(--petal);
   --color-petal-deep: var(--petal-deep);
   --color-porcelain: var(--porcelain);
+  --color-cream: var(--cream);
+  --color-blush: var(--blush);
+  --color-soft-green: var(--soft-green);
   --color-line: var(--line);
   --font-sans: var(--font-outfit);
   --font-display: var(--font-instrument);

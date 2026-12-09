@@ -7,7 +7,7 @@ export function SizeGuide({ compact = false }: { compact?: boolean }) {
       className={
         compact
           ? "border border-line bg-porcelain p-6 md:p-8"
-          : "section-gap border-y border-line bg-porcelain"
+          : "section-gap border-y border-line bg-soft-green/40"
       }
     >
       <div className={compact ? undefined : "site-shell"}>

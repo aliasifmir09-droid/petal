@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ContactEmail } from "@/components/ContactEmail";
 import { JsonLd } from "@/components/JsonLd";
+import { NeighborhoodOccasionLinks } from "@/components/NeighborhoodOccasionLinks";
 import { products } from "@/lib/catalog";
 import {
   FREE_DELIVERY_THRESHOLD,
@@ -37,9 +38,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { borough: boroughSlug, neighborhood: neighborhoodSlug } = await params;
   const n = getNeighborhood(boroughSlug, neighborhoodSlug);
   if (!n) return {};
-  const title = `${n.name} Delivery Guide — Fees, Buzzers & Windows`;
-  const description =
-    n.blurb.length > 155 ? `${n.blurb.slice(0, 152).trim()}…` : n.blurb;
+  const title = {
+    absolute: `${n.name} Flower Delivery NYC — Same-Day | Petalswift`,
+  };
+  const description = `Same-day flower delivery in ${n.name}, NYC. $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}. ${n.blurb}`.slice(
+    0,
+    160,
+  );
   return {
     title,
     description,
@@ -52,7 +57,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     openGraph: {
-      title,
+      title: `${n.name} Flower Delivery NYC | Petalswift`,
       description,
       url: `${site.url}${neighborhoodPath(n)}`,
     },
@@ -125,7 +130,7 @@ export default async function NeighborhoodPage({ params }: Props) {
 
       <section className="site-shell pb-12">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          {borough.name} · {n.name} · same-day handoffs
+          {borough.name} · {n.name} flower delivery · same-day
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
           {n.headline}
@@ -139,10 +144,15 @@ export default async function NeighborhoodPage({ params }: Props) {
           </p>
         ) : null}
         <p className="mt-4 text-sm text-ink-soft">
-          {site.officialLine}
+          Order by {site.orderCutoff} for hand delivery by {site.deliveryBy}.
+          Express until {site.rushCutoff}. Call{" "}
+          <a href={`tel:${site.phone}`} className="font-semibold text-leaf hover:underline">
+            {site.phoneDisplay}
+          </a>
+          .
         </p>
 
-        <dl className="mt-8 grid gap-3 border border-line bg-porcelain/70 p-5 text-sm sm:grid-cols-3">
+        <dl className="mt-8 grid gap-3 border border-line bg-porcelain/70 p-5 text-sm sm:grid-cols-2 lg:grid-cols-4">
           <div>
             <dt className="text-ink-soft">Delivery</dt>
             <dd className="mt-1 text-lg font-semibold text-ink">
@@ -157,6 +167,12 @@ export default async function NeighborhoodPage({ params }: Props) {
             <dt className="text-ink-soft">Cutoffs</dt>
             <dd className="mt-1 font-semibold text-ink">
               {site.orderCutoff} · Express {site.rushCutoff}
+            </dd>
+          </div>
+          <div>
+            <dt className="text-ink-soft">Coverage ZIPs</dt>
+            <dd className="mt-1 font-semibold text-ink">
+              {n.zips?.length ? n.zips.join(", ") : "Confirm ZIP before pay"}
             </dd>
           </div>
         </dl>
@@ -182,6 +198,8 @@ export default async function NeighborhoodPage({ params }: Props) {
           </a>
         </div>
       </section>
+
+      <NeighborhoodOccasionLinks placeName={n.name} />
 
       {(n.hospitals?.length || n.offices?.length) ? (
         <section className="site-shell grid gap-8 pb-14 md:grid-cols-2">

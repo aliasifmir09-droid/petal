@@ -12,8 +12,8 @@ type Props = {
 };
 
 /**
- * Layered astronaut puppet — body + bouquet arm move separately (CSS/pointer).
- * Lusion-inspired presence without WebGL or a cartoon space station.
+ * Single HD astronaut figure with stronger body motion (Lusion taste, no WebGL).
+ * One bouquet only — no layered arm composite.
  */
 export function AstronautMascot({
   variant = "hero",
@@ -29,21 +29,28 @@ export function AstronautMascot({
     if (!root || isFloat) return;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
 
+    const clamp = (value: number, min: number, max: number) =>
+      Math.min(max, Math.max(min, value));
+
     const onMove = (event: PointerEvent) => {
       const rect = root.getBoundingClientRect();
-      const x = (event.clientX - rect.left) / rect.width - 0.5;
-      const y = (event.clientY - rect.top) / rect.height - 0.5;
-      root.style.setProperty("--look-x", `${(x * 10).toFixed(2)}deg`);
-      root.style.setProperty("--look-y", `${(y * -6).toFixed(2)}deg`);
-      root.style.setProperty("--arm-x", `${(x * 14).toFixed(2)}deg`);
-      root.style.setProperty("--arm-y", `${(y * 8).toFixed(2)}deg`);
+      const x = clamp(
+        (event.clientX - rect.left) / rect.width - 0.5,
+        -0.5,
+        0.5,
+      );
+      const y = clamp(
+        (event.clientY - rect.top) / rect.height - 0.5,
+        -0.5,
+        0.5,
+      );
+      root.style.setProperty("--look-x", `${(x * 8).toFixed(2)}deg`);
+      root.style.setProperty("--look-y", `${(y * -5).toFixed(2)}deg`);
     };
 
     const onLeave = () => {
       root.style.setProperty("--look-x", "0deg");
       root.style.setProperty("--look-y", "0deg");
-      root.style.setProperty("--arm-x", "0deg");
-      root.style.setProperty("--arm-y", "0deg");
     };
 
     window.addEventListener("pointermove", onMove, { passive: true });
@@ -68,8 +75,6 @@ export function AstronautMascot({
         {
           "--look-x": "0deg",
           "--look-y": "0deg",
-          "--arm-x": "0deg",
-          "--arm-y": "0deg",
         } as CSSProperties
       }
     >
@@ -98,7 +103,7 @@ export function AstronautMascot({
         <div className="astronaut-mascot__sway">
           <div className="astronaut-puppet__torso">
             <Image
-              src="/mascots/astronaut-body.png"
+              src="/mascots/astronaut-flower.png"
               alt="Petalswift astronaut delivering a fresh flower bouquet"
               width={864}
               height={1152}
@@ -112,22 +117,7 @@ export function AstronautMascot({
                     : "(max-width: 768px) 70vw, 420px"
               }
             />
-            <div className="astronaut-puppet__arm" aria-hidden>
-              <Image
-                src="/mascots/astronaut-arm.png"
-                alt=""
-                width={1024}
-                height={1024}
-                className="astronaut-puppet__arm-img"
-                sizes={
-                  isFloat
-                    ? "90px"
-                    : isCompanion
-                      ? "140px"
-                      : "(max-width: 768px) 40vw, 220px"
-                }
-              />
-            </div>
+            <span className="astronaut-puppet__hand-glow" aria-hidden />
           </div>
         </div>
       </div>

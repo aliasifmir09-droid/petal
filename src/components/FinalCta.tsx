@@ -45,7 +45,7 @@ export function FinalCta() {
                 </a>
               </div>
             </div>
-            <div className="mx-auto w-[150px] md:mx-0 md:w-[200px]">
+            <div className="mx-auto hidden w-[160px] sm:block md:mx-0 md:w-[200px]">
               <AstronautMascot variant="companion" href="/arrangements" />
             </div>
           </div>

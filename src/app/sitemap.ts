@@ -144,7 +144,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${base}/nyc/${borough.slug}`,
     lastModified,
     changeFrequency: "weekly" as const,
-    priority: 0.85,
+    /** Manhattan is the primary NYC money page. */
+    priority: borough.slug === "manhattan" ? 0.98 : 0.85,
   }));
 
   const neighborhoodRoutes = neighborhoods.map((n) => ({

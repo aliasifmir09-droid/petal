@@ -71,8 +71,14 @@ export default function NycIndexPage() {
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link
-            href="/flower-delivery-nyc"
+            href="/nyc/manhattan"
             className="inline-flex bg-leaf px-7 py-3.5 text-sm text-porcelain transition-colors hover:bg-leaf-deep"
+          >
+            Same-day Manhattan
+          </Link>
+          <Link
+            href="/flower-delivery-nyc"
+            className="inline-flex border border-ink/15 px-7 py-3.5 text-sm text-ink transition-colors hover:border-leaf hover:text-leaf"
           >
             Flower delivery NYC
           </Link>

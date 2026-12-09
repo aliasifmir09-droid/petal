@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { DeliveryChecker } from "@/components/DeliveryChecker";
 import { JsonLd } from "@/components/JsonLd";
+import { ManhattanMoneyPage } from "@/components/ManhattanMoneyPage";
 import { Reviews } from "@/components/Reviews";
 import { postsByBorough } from "@/lib/blog";
 import { products } from "@/lib/catalog";
@@ -33,7 +34,33 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { borough: slug } = await params;
   const borough = getBorough(slug);
   if (!borough) return { title: "NYC Delivery" };
-  const zone = deliveryFeeForBorough(slug);
+
+  if (slug === "manhattan") {
+    const description =
+      `Same-day flower delivery Manhattan. $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}. Orders open ${site.ordersStartDate}.`.slice(
+        0,
+        160,
+      );
+    return {
+      title: {
+        absolute: "Same-Day Flower Delivery Manhattan | Petalswift",
+      },
+      description,
+      alternates: { canonical: "/nyc/manhattan" },
+      openGraph: {
+        title: "Same-Day Flower Delivery Manhattan | Petalswift",
+        description,
+        url: `${site.url}/nyc/manhattan`,
+        images: [
+          {
+            url: borough.heroImage,
+            alt: "Same-day flower delivery Manhattan",
+          },
+        ],
+      },
+    };
+  }
+
   return {
     title: {
       absolute: `${borough.name} Flower Delivery NYC — Same-Day | Petalswift`,
@@ -56,6 +83,11 @@ export default async function BoroughPage({ params }: Props) {
   const { borough: slug } = await params;
   const borough = getBorough(slug);
   if (!borough) notFound();
+
+  if (slug === "manhattan") {
+    return <ManhattanMoneyPage />;
+  }
+
   const zone = deliveryFeeForBorough(slug);
   const featured = products.filter((p) => p.bestseller).slice(0, 4);
   const featuredShops = getFeaturedSellersForBorough(slug);

@@ -661,3 +661,23 @@ export function slugifyNeighborhoodName(name: string) {
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/(^-|-$)/g, "");
 }
+
+/** Product slugs suited to each Manhattan neighborhood (unique intent). */
+const manhattanProductMap: Record<string, string[]> = {
+  midtown: ["midtown-lily-tower", "manhattan-morning", "chelsea-citrus"],
+  "upper-east-side": ["manhattan-morning", "west-village-whisper", "chelsea-tulip-run"],
+  "upper-west-side": ["west-village-whisper", "manhattan-morning", "chelsea-tulip-run"],
+  chelsea: ["chelsea-citrus", "chelsea-tulip-run", "manhattan-morning"],
+  "west-village": ["west-village-whisper", "chelsea-tulip-run", "manhattan-morning"],
+  soho: ["chelsea-citrus", "west-village-whisper", "manhattan-morning"],
+  tribeca: ["manhattan-morning", "chelsea-citrus", "west-village-whisper"],
+  "financial-district": ["midtown-lily-tower", "manhattan-morning", "chelsea-citrus"],
+  harlem: ["manhattan-morning", "west-village-whisper", "chelsea-tulip-run"],
+};
+
+export function productSlugsForNeighborhood(n: NeighborhoodGuide) {
+  if (n.boroughSlug === "manhattan" && manhattanProductMap[n.slug]) {
+    return manhattanProductMap[n.slug];
+  }
+  return [] as string[];
+}

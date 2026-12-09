@@ -4,11 +4,19 @@ import { useState } from "react";
 import { postInquiry } from "@/lib/post-inquiry";
 import { site } from "@/lib/site";
 
-export function OrderRequestForm({ summary }: { summary: string }) {
+type Props = {
+  summary: string;
+  /** Structured Delivery OS block appended to the inquiry. */
+  deliveryPlanSummary?: string;
+};
+
+export function OrderRequestForm({ summary, deliveryPlanSummary = "" }: Props) {
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [note, setNote] = useState("");
-  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+  const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">(
+    "idle",
+  );
   const [error, setError] = useState("");
 
   async function onSubmit(e: React.FormEvent) {
@@ -24,7 +32,13 @@ export function OrderRequestForm({ summary }: { summary: string }) {
       name: name.trim(),
       email: email.trim(),
       subject: `Order request — ${name.trim()}`,
-      message: [summary, note.trim() ? `\nNote:\n${note.trim()}` : ""].join("\n"),
+      message: [
+        summary,
+        deliveryPlanSummary ? `\n${deliveryPlanSummary}` : "",
+        note.trim() ? `\nExtra note:\n${note.trim()}` : "",
+      ]
+        .filter(Boolean)
+        .join("\n"),
     });
     if (!result.ok) {
       setStatus("error");
@@ -37,7 +51,8 @@ export function OrderRequestForm({ summary }: { summary: string }) {
   if (status === "sent") {
     return (
       <p className="mt-6 text-sm text-leaf" role="status">
-        Order request sent. We reply to {email}. You can also call {site.phoneDisplay}.
+        Order request sent with your delivery plan. We reply to {email}. Call{" "}
+        {site.phoneDisplay} anytime.
       </p>
     );
   }
@@ -64,13 +79,13 @@ export function OrderRequestForm({ summary }: { summary: string }) {
         />
       </label>
       <label className="block text-sm text-ink-soft">
-        Note
+        Extra note
         <textarea
-          rows={3}
+          rows={2}
           value={note}
           onChange={(e) => setNote(e.target.value)}
           className="mt-1.5 w-full border border-ink/15 bg-white px-3 py-2.5 text-sm text-ink outline-none focus:border-leaf"
-          placeholder="Delivery date, recipient, or building notes"
+          placeholder="Anything else for the atelier"
         />
       </label>
       {status === "error" ? (

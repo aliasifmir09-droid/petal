@@ -152,7 +152,7 @@ export function SiteFooter() {
             </li>
             <li>
               <Link href="/subscribe" className="hover:text-porcelain">
-                Subscriptions
+                Autoship (no membership)
               </Link>
             </li>
             <li>

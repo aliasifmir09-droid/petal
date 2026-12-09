@@ -48,7 +48,7 @@ export default function DeliveryZipsPage() {
           <div key={group.slug} id={group.slug}>
             <h2 className="font-display text-3xl tracking-[-0.03em] text-ink">{group.borough}</h2>
             <p className="mt-2 text-sm text-ink-soft">
-              Fees from ${group.feeFrom}. {group.note}
+              Citywide ${group.feeFrom} under $100 · FREE at $100+. {group.note}
             </p>
             <ul className="mt-5 flex flex-wrap gap-2">
               {group.zips.map((zip) => (

@@ -93,6 +93,13 @@ export function MarketSeoCopy() {
               {site.freeDeliveryThreshold}+.
             </li>
             <li>
+              <Link href="/subscribe" className="font-semibold text-leaf hover:underline">
+                Autoship without a subscription
+              </Link>{" "}
+              — schedule up to 30 days, same ${site.deliveryFeeFrom} / free $
+              {site.freeDeliveryThreshold}+ rates, skip anytime.
+            </li>
+            <li>
               <Link
                 href="/flower-bouquets"
                 className="font-semibold text-leaf hover:underline"

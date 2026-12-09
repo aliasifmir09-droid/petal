@@ -360,6 +360,15 @@ body {
   will-change: transform;
 }
 
+.astronaut-puppet__tilt {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  animation: astronaut-tilt 5.5s ease-in-out infinite;
+  transform-origin: 55% 68%;
+  will-change: transform;
+}
+
 .astronaut-puppet__body {
   width: 100%;
   height: 100%;
@@ -367,11 +376,45 @@ body {
   object-position: bottom;
   display: block;
   filter: drop-shadow(0 18px 28px rgba(15, 28, 46, 0.18));
-  animation: astronaut-tilt 5.5s ease-in-out infinite;
-  transform-origin: 55% 68%;
+}
+
+.astronaut-puppet__hand {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  z-index: 2;
   will-change: transform;
 }
 
+.astronaut-puppet__hand-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: bottom;
+  display: block;
+}
+
+/* Bouquet-supporting arm — same image, clipped, pivots at shoulder */
+.astronaut-puppet__hand--bouquet {
+  clip-path: polygon(10% 20%, 56% 16%, 60% 46%, 50% 54%, 20% 52%, 8% 36%);
+  transform-origin: 44% 34%;
+  animation: astronaut-hand-offer 3.6s ease-in-out infinite;
+}
+
+/* Free fist — subtle bob */
+.astronaut-puppet__hand--fist {
+  clip-path: polygon(66% 44%, 82% 43%, 88% 55%, 82% 64%, 70% 63%, 62% 52%);
+  transform-origin: 74% 50%;
+  animation: astronaut-fist-bob 3.1s ease-in-out infinite;
+}
+
+.astronaut-mascot--float .astronaut-puppet__hand--bouquet {
+  animation-duration: 3s;
+}
+
+.astronaut-mascot--float .astronaut-puppet__hand--fist {
+  animation-duration: 2.6s;
+}
 
 .astronaut-mascot__stickers {
   pointer-events: none;
@@ -674,6 +717,31 @@ body {
   }
 }
 
+@keyframes astronaut-hand-offer {
+  0%,
+  100% {
+    transform: rotate(calc(var(--hand-x, 0deg) - 3deg))
+      translate3d(0, 0, 0);
+  }
+  45% {
+    transform: rotate(calc(var(--hand-x, 0deg) + 6deg))
+      translate3d(2px, -4px, 0);
+  }
+  70% {
+    transform: rotate(calc(var(--hand-x, 0deg) + 1deg))
+      translate3d(0, -1px, 0);
+  }
+}
+
+@keyframes astronaut-fist-bob {
+  0%,
+  100% {
+    transform: rotate(calc(var(--fist-x, 0deg) + 2deg)) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: rotate(calc(var(--fist-x, 0deg) - 4deg)) translate3d(0, 3px, 0);
+  }
+}
 
 @keyframes astronaut-sticker-drift {
   0%,
@@ -960,7 +1028,10 @@ a.precious-card:hover {
   .astronaut-mascot__sway,
   .astronaut-mascot__sway img,
   .astronaut-puppet__torso,
+  .astronaut-puppet__tilt,
   .astronaut-puppet__body,
+  .astronaut-puppet__hand--bouquet,
+  .astronaut-puppet__hand--fist,
   .astronaut-sticker,
   .astronaut-mascot__petal,
   .astronaut-mascot__spark,

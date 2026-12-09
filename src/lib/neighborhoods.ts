@@ -12,6 +12,11 @@ export type NeighborhoodGuide = {
   keywords: string[];
   /** Hyper-local SEO priority (1 = Phase 1, 2 = Phase 2). */
   seoPhase?: 1 | 2;
+  /**
+   * Core ranking neighborhoods only (real local delivery notes).
+   * Non-core pages stay live but are noindex until content is unique enough.
+   */
+  rankCore?: boolean;
   /** Common delivery ZIPs for this neighborhood (plain HTML for ranking). */
   zips?: string[];
   hospitals?: string[];
@@ -26,7 +31,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "midtown",
     name: "Midtown",
     boroughSlug: "manhattan",
-    seoPhase: 1,
+    rankCore: true,
     headline: "Free same-day flower delivery in Midtown Manhattan ($100+).",
     blurb:
       "Hotel desks, corporate lobbies, and timed Midtown handoffs—Petalswift delivers vase-ready bouquets with clear recipient notes for doormen and concierges. Under $100: flat $15. $100+: FREE same-day. Express until 6:30pm ET.",
@@ -55,7 +60,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "upper-east-side",
     name: "Upper East Side",
     boroughSlug: "manhattan",
-    seoPhase: 1,
+    rankCore: true,
     headline: "Upper East Side same-day florist delivery—free at $100+.",
     blurb:
       "Doorman buildings from Midtown to the park—UES deliveries need accurate buzzers and building notes. Flat $15 under $100, FREE at $100+, Express until 6:30pm ET.",
@@ -83,7 +88,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "soho",
     name: "SoHo",
     boroughSlug: "manhattan",
-    seoPhase: 1,
+    rankCore: true,
     headline: "SoHo same-day flower delivery for lofts and boutiques.",
     blurb:
       "Cast-iron lofts, boutique hotels, and gallery dinners in SoHo—Petalswift delivers garden-style and architectural bouquets with walk-up and freight-elevator notes. $15 under $100 · FREE at $100+ · Express +$20.",
@@ -109,7 +114,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "financial-district",
     name: "Financial District",
     boroughSlug: "manhattan",
-    seoPhase: 1,
+    rankCore: true,
     headline: "Financial District same-day & after-work rush flower delivery.",
     blurb:
       "Office towers and FiDi residences—Petalswift handles timed lobby handoffs for assistants and after-5pm apology or celebration sends. Flat $15 under $100, FREE at $100+, Express until 6:30pm ET.",
@@ -135,6 +140,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "upper-west-side",
     name: "Upper West Side",
     boroughSlug: "manhattan",
+    rankCore: true,
     headline: "Upper West Side flower delivery, same day.",
     blurb:
       "Brownstones and high-rises near the park—Petalswift delivers composed bouquets across the Upper West Side with SMS/email tracking.",
@@ -150,7 +156,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "west-village",
     name: "West Village",
     boroughSlug: "manhattan",
-    seoPhase: 1,
+    rankCore: true,
     headline: "West Village same-day flower delivery—free at $100+.",
     blurb:
       "Townhouses and walk-ups in the West Village need careful handoff notes. Petalswift delivers garden-style and lily-free options same day across downtown Manhattan with $15 / FREE $100+ / Express pricing.",
@@ -176,6 +182,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "chelsea",
     name: "Chelsea",
     boroughSlug: "manhattan",
+    rankCore: true,
     headline: "Chelsea flower delivery for galleries and homes.",
     blurb:
       "Gallery openings, loft dinners, and Chelsea residences—Petalswift delivers architectural and soft pastel arrangements with same-day Midtown-adjacent windows.",
@@ -191,7 +198,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "williamsburg",
     name: "Williamsburg",
     boroughSlug: "brooklyn",
-    seoPhase: 2,
+    rankCore: true,
     headline: "Williamsburg same-day flower delivery—free at $100+.",
     blurb:
       "Lofts, walk-ups, and waterfront buildings—Petalswift delivers same-day flowers across Williamsburg. Citywide: $15 under $100, FREE at $100+, Express +$20 until 6:30pm ET.",
@@ -211,6 +218,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "park-slope",
     name: "Park Slope",
     boroughSlug: "brooklyn",
+    rankCore: true,
     headline: "Park Slope florist delivery, same day.",
     blurb:
       "Stoops and brownstones across Park Slope—Petalswift brings composed bouquets with clear fees and careful handoffs for walk-ups.",
@@ -226,6 +234,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "brooklyn-heights",
     name: "Brooklyn Heights",
     boroughSlug: "brooklyn",
+    rankCore: true,
     headline: "Brooklyn Heights same-day flower delivery.",
     blurb:
       "Historic blocks and waterfront views—Petalswift delivers elegant arrangements to Brooklyn Heights residences and offices same day when ordered by cutoff.",
@@ -241,7 +250,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "dumbo",
     name: "DUMBO",
     boroughSlug: "brooklyn",
-    seoPhase: 2,
+    rankCore: true,
     headline: "DUMBO flower delivery for lofts and offices.",
     blurb:
       "Waterfront lofts and tech offices in DUMBO—Petalswift delivers presentation-ready bouquets with timed handoff notes. $15 under $100 · FREE at $100+.",
@@ -261,7 +270,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "astoria",
     name: "Astoria",
     boroughSlug: "queens",
-    seoPhase: 2,
+    rankCore: true,
     headline: "Astoria same-day flower delivery—free at $100+.",
     blurb:
       "Close to our Queens atelier—Astoria gets some of Petalswift’s fastest same-day windows. Citywide delivery: $15 under $100, FREE at $100+, Express +$20.",
@@ -281,7 +290,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "long-island-city",
     name: "Long Island City",
     boroughSlug: "queens",
-    seoPhase: 2,
+    rankCore: true,
     headline: "Long Island City same-day florist delivery.",
     blurb:
       "High-rises and waterfront towers in LIC—Petalswift delivers same-day bouquets with lobby-friendly packaging and $15 / free $100+ citywide pricing.",
@@ -301,6 +310,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "forest-hills",
     name: "Forest Hills",
     boroughSlug: "queens",
+    rankCore: true,
     headline: "Forest Hills same-day flower delivery.",
     blurb:
       "Homes and co-ops in Forest Hills—Petalswift delivers composed bouquets with Queens fees and clear building notes.",
@@ -316,6 +326,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "flushing",
     name: "Flushing",
     boroughSlug: "queens",
+    rankCore: true,
     headline: "Flushing flower delivery, same day.",
     blurb:
       "Family celebrations and congratulations across Flushing—Petalswift routes same-day Queens deliveries with transparent fees.",
@@ -331,6 +342,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "riverdale",
     name: "Riverdale",
     boroughSlug: "bronx",
+    rankCore: false,
     headline: "Riverdale same-day flower delivery.",
     blurb:
       "Homes and residences in Riverdale—Petalswift delivers composed bouquets across the Bronx with published fees and building-access notes.",
@@ -346,6 +358,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "mott-haven",
     name: "Mott Haven",
     boroughSlug: "bronx",
+    rankCore: false,
     headline: "Mott Haven florist delivery, same day.",
     blurb:
       "Lofts and new residences in Mott Haven—Petalswift delivers same-day flowers with Bronx windows and SMS updates.",
@@ -361,6 +374,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "st-george",
     name: "St. George",
     boroughSlug: "staten-island",
+    rankCore: false,
     headline: "St. George Staten Island flower delivery.",
     blurb:
       "Ferry-adjacent St. George and nearby neighborhoods—Petalswift delivers with Staten Island fees and same-day options when ordered by cutoff.",
@@ -376,6 +390,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "bushwick",
     name: "Bushwick",
     boroughSlug: "brooklyn",
+    rankCore: false,
     headline: "Bushwick same-day flower delivery.",
     blurb:
       "Lofts, walk-ups, and studio buildings in Bushwick—Petalswift delivers composed bouquets with Brooklyn fees and same-day windows when ordered by cutoff.",
@@ -391,7 +406,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "harlem",
     name: "Harlem",
     boroughSlug: "manhattan",
-    seoPhase: 1,
+    rankCore: false,
     headline: "Harlem same-day flower delivery — free at $100+.",
     blurb:
       "Brownstones and residences across Harlem—Petalswift delivers same-day bouquets with Manhattan fees ($15 under $100 · FREE at $100+), doorman notes, and a 2:00pm ET order cutoff most days.",
@@ -425,7 +440,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "tribeca",
     name: "Tribeca",
     boroughSlug: "manhattan",
-    seoPhase: 1,
+    rankCore: true,
     headline: "Tribeca flower delivery — same-day, free at $100+.",
     blurb:
       "Loft buildings and Tribeca hotels—Petalswift delivers same-day bouquets with freight-elevator notes, concierge handoffs, and Manhattan pricing ($15 under $100 · FREE at $100+).",
@@ -452,7 +467,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "greenpoint",
     name: "Greenpoint",
     boroughSlug: "brooklyn",
-    seoPhase: 2,
+    rankCore: false,
     headline: "Greenpoint flower delivery — same-day Brooklyn handoffs.",
     blurb:
       "Walk-ups and waterfront buildings in Greenpoint—Petalswift delivers same-day with buzzer codes, package-room notes, and Brooklyn fees ($15 under $100 · FREE at $100+).",
@@ -476,7 +491,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "fort-greene",
     name: "Fort Greene",
     boroughSlug: "brooklyn",
-    seoPhase: 2,
+    rankCore: false,
     headline: "Fort Greene flower delivery — same-day brownstones.",
     blurb:
       "Brownstones and co-ops around Fort Greene Park—Petalswift delivers same-day bouquets with stoop and vestibule notes. $15 under $100 · FREE at $100+.",
@@ -499,7 +514,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "cobble-hill",
     name: "Cobble Hill",
     boroughSlug: "brooklyn",
-    seoPhase: 2,
+    rankCore: false,
     headline: "Cobble Hill flower delivery — same-day Brooklyn.",
     blurb:
       "Tree-lined Cobble Hill and nearby Carroll Gardens—same-day vase-ready bouquets with stoop notes and Brooklyn pricing.",
@@ -522,7 +537,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "sunnyside",
     name: "Sunnyside",
     boroughSlug: "queens",
-    seoPhase: 2,
+    rankCore: false,
     headline: "Sunnyside flower delivery — same-day Queens.",
     blurb:
       "Sunnyside Gardens and nearby apartments—Petalswift delivers same-day from our Jackson Heights atelier with Queens fees and clear buzzer notes.",
@@ -545,7 +560,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "ridgewood",
     name: "Ridgewood",
     boroughSlug: "queens",
-    seoPhase: 2,
+    rankCore: false,
     headline: "Ridgewood flower delivery — same-day Queens.",
     blurb:
       "Walk-ups and co-ops across Ridgewood—same-day bouquets with buzzer codes, package rooms, and published Queens delivery fees.",
@@ -568,7 +583,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "fordham",
     name: "Fordham",
     boroughSlug: "bronx",
-    seoPhase: 2,
+    rankCore: false,
     headline: "Fordham flower delivery — same-day Bronx.",
     blurb:
       "Campus-area and residential Fordham—Petalswift delivers same-day bouquets with Bronx fees ($15 under $100 · FREE at $100+) and clear lobby notes.",
@@ -591,7 +606,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "todt-hill",
     name: "Todt Hill",
     boroughSlug: "staten-island",
-    seoPhase: 2,
+    rankCore: false,
     headline: "Todt Hill flower delivery — same-day Staten Island.",
     blurb:
       "Homes across Todt Hill—Petalswift delivers same-day with driveway and gate notes, published Staten Island fees, and SMS updates.",
@@ -614,7 +629,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     slug: "new-dorp",
     name: "New Dorp",
     boroughSlug: "staten-island",
-    seoPhase: 2,
+    rankCore: false,
     headline: "New Dorp flower delivery — same-day Staten Island.",
     blurb:
       "New Dorp residences and celebrations—same-day bouquets with clear house numbers, published fees, and order-by 2:00pm ET windows.",

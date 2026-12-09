@@ -62,8 +62,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const page = getMarketLanding(slug);
   if (!page) return {};
   const path = marketLandingPath(page);
+  const title = page.title.includes("| Petalswift")
+    ? { absolute: page.title }
+    : page.title;
   return {
-    title: page.title,
+    title,
     description: page.description,
     alternates: {
       canonical: path,

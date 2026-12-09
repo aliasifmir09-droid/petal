@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const occasion = getOccasion(slug);
   if (!occasion) return { title: "Occasions" };
   return {
-    title: occasion.seoTitle,
-    description: `${occasion.name} flower bouquets with same-day delivery in New York City. Order by ${site.orderCutoff}. Fees shown before you pay. Los Angeles coming soon.`,
+    title: { absolute: `${occasion.seoTitle} | Petalswift` },
+    description: `${occasion.seoTitle}. Same-day delivery in New York City. Order by ${site.orderCutoff}. Fees shown before you pay. Opens ${site.ordersStartDate}.`,
     alternates: { canonical: `/occasions/${occasion.slug}` },
   };
 }

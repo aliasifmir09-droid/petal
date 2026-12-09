@@ -148,12 +148,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: borough.slug === "manhattan" ? 0.98 : 0.85,
   }));
 
-  const neighborhoodRoutes = neighborhoods.map((n) => ({
-    url: `${base}${neighborhoodPath(n)}`,
-    lastModified,
-    changeFrequency: "weekly" as const,
-    priority: n.seoPhase === 1 ? 0.92 : 0.8,
-  }));
+  const neighborhoodRoutes = neighborhoods
+    .filter((n) => n.rankCore !== false)
+    .map((n) => ({
+      url: `${base}${neighborhoodPath(n)}`,
+      lastModified,
+      changeFrequency: "weekly" as const,
+      priority: n.boroughSlug === "manhattan" ? 0.92 : 0.85,
+    }));
 
   const laAreaRoutes = laAreas.map((area) => ({
     url: `${base}/los-angeles/${area.slug}`,

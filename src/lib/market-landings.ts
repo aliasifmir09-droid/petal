@@ -47,11 +47,11 @@ export type MarketLanding = {
 export const marketLandings: MarketLanding[] = [
   {
     slug: "same-day-flower-delivery-nyc",
-    title: "Same-Day Flower Delivery NYC — Free at $100+",
+    title: "Same-Day Flower Delivery NYC | Petalswift",
     description:
-      "Same-day flower delivery NYC across five boroughs. FREE at $100+. $15 under $100. Order by 2:00pm ET for hand delivery by 7:00pm.",
-    h1: "Same-day flower delivery NYC — free at $100+.",
-    kicker: "Exact-match · five boroughs · 2:00pm ET",
+      "Same-day flower delivery NYC across five boroughs. FREE at $100+. $15 under $100. Order by 2:00pm ET for hand delivery by 7:00pm. Opens May 1, 2027.",
+    h1: "Same-Day Flower Delivery NYC",
+    kicker: "Five boroughs · 2:00pm ET · free at $100+",
     match: { sameDay: true },
     lead: `Petalswift composes bouquets to order at ${site.address.streetAddress}, ${site.address.addressLocality}, and delivers them the same day across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island when you order by ${site.orderCutoff}.`,
     details: [
@@ -80,11 +80,11 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-nyc",
-    title: "Flower Delivery NYC — Same-Day, Free at $100+",
+    title: "NYC Flower Delivery | Same-Day Flowers by Petalswift",
     description:
-      "Flower delivery NYC across five boroughs. Same-day handoffs, FREE at $100+, flat $15 under $100. Order by 2:00pm ET. Call (917) 460-5550.",
-    h1: "Flower delivery NYC — same-day across five boroughs.",
-    kicker: "New York City · free delivery $100+",
+      "NYC flower delivery across five boroughs. Same-day handoffs, FREE at $100+, flat $15 under $100. Order by 2:00pm ET. Call (917) 460-5550.",
+    h1: "NYC Flower Delivery",
+    kicker: "Same-day · free delivery $100+",
     match: { sameDay: true },
     lead: `Petalswift handles flower delivery NYC from ${site.address.streetAddress}, ${site.address.addressLocality}. The office is not a walk-in shop. Bouquets are composed to order, then handed off same-day across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island with $15 under $100 or FREE at $100+.`,
     details: [
@@ -147,10 +147,10 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "luxury-bouquets-nyc",
-    title: "Luxury Bouquets NYC",
+    title: "Luxury Bouquets NYC | Petalswift",
     description:
       "Luxury bouquets in New York City: Classic, Signature, and Grand compositions from $72, delivered same-day.",
-    h1: "Luxury bouquets, composed for New York City rooms.",
+    h1: "Luxury Bouquets NYC",
     kicker: "Classic · Signature · Grand",
     lead: "Price follows stem count and presence in the room. Classic is about 15–20 stems, Signature 25–35, and Grand is statement scale for tables, suites, and client gifts.",
     details: [
@@ -161,10 +161,10 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "florist-queens-ny",
-    title: "Queens Florist — Same-Day, Free at $100+",
+    title: "Queens Flower Delivery | Petalswift",
     description:
       "Queens florist near Jackson Heights. Same-day flower delivery FREE at $100+. $15 under $100. Order by 2:00pm ET.",
-    h1: "Queens florist for same-day flower delivery.",
+    h1: "Queens Flower Delivery",
     kicker: "Queens · office in Jackson Heights",
     boroughSlug: "queens",
     lead: "Petalswift’s Queens florist office is at 37-68 74th Street, Jackson Heights. Same-day hand delivery uses citywide pricing ($15 under $100 / FREE at $100+), with a typical window of 4:00–8:00pm ET.",
@@ -176,10 +176,10 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-brooklyn-ny",
-    title: "Brooklyn Flower Delivery — Free at $100+",
+    title: "Brooklyn Flower Delivery | Petalswift",
     description:
       "Same-day flower delivery Brooklyn. FREE at $100+. $15 under $100. Williamsburg, Park Slope, Heights, DUMBO, Bushwick.",
-    h1: "Same-day flower delivery in Brooklyn.",
+    h1: "Brooklyn Flower Delivery",
     kicker: "Brooklyn · free delivery $100+",
     boroughSlug: "brooklyn",
     lead: "Petalswift delivers composed bouquets across Brooklyn the same day when you order by 2:00pm ET. Citywide pricing: $15 under $100, FREE at $100+, with a typical 5:00–9:00pm ET window.",
@@ -191,10 +191,10 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-manhattan-ny",
-    title: "Manhattan Flower Delivery — Free at $100+",
+    title: "Manhattan Flower Delivery | Petalswift",
     description:
       "Same-day flower delivery Manhattan. FREE at $100+. Midtown, UES, West Village, Chelsea, Harlem. Order by 2:00pm ET.",
-    h1: "Same-day flower delivery in Manhattan.",
+    h1: "Manhattan Flower Delivery",
     kicker: "Manhattan · free delivery $100+",
     boroughSlug: "manhattan",
     match: { sameDay: true },
@@ -225,10 +225,10 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-bronx-ny",
-    title: "Bronx Flower Delivery — Free at $100+",
+    title: "Bronx Flower Delivery | Petalswift",
     description:
       "Same-day flower delivery Bronx. FREE at $100+. $15 under $100. Riverdale & Mott Haven. Order by 2:00pm ET.",
-    h1: "Same-day flower delivery in the Bronx.",
+    h1: "Bronx Flower Delivery",
     kicker: "The Bronx · free delivery $100+",
     boroughSlug: "bronx",
     lead: "Petalswift delivers to the Bronx with citywide pricing: $15 under $100 or FREE at $100+. Typical same-day window 5:00–8:30pm ET when you order by 2:00pm ET.",
@@ -240,10 +240,10 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-staten-island-ny",
-    title: "Flower Delivery Staten Island — Free at $100+",
+    title: "Staten Island Flower Delivery | Petalswift",
     description:
       "Same-day flower delivery Staten Island. FREE at $100+. $15 under $100. St. George and nearby. Order by 2:00pm ET.",
-    h1: "Same-day flower delivery on Staten Island.",
+    h1: "Staten Island Flower Delivery",
     kicker: "Staten Island · free delivery $100+",
     boroughSlug: "staten-island",
     lead: "Staten Island is the longest run. Citywide pricing still applies: $15 under $100 or FREE at $100+. Typical same-day window 5:00–8:00pm ET; next-day is often smoother on peak weekends.",
@@ -498,7 +498,7 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "free-same-day-flower-delivery-manhattan",
-    title: "Free Same-Day Flower Delivery Manhattan",
+    title: "Free Same-Day Flower Delivery Manhattan | Petalswift",
     description:
       "Free same-day flower delivery in Manhattan on orders $100+. Under $100: flat $15. Express +$20 until 6:30pm ET.",
     h1: "Free same-day flower delivery in Manhattan ($100+).",

@@ -53,13 +53,13 @@ export const occasions: Occasion[] = [
     slug: "birthday",
     name: "Birthday",
     blurb: "Joyful compositions that arrive same-day in New York City.",
-    seoTitle: "Birthday Flower Bouquet, NYC",
+    seoTitle: "Birthday Flowers NYC",
   },
   {
     slug: "anniversary",
     name: "Anniversary",
     blurb: "Romantic bouquets composed for presence, not cliché.",
-    seoTitle: "Anniversary Flower Bouquet, NYC",
+    seoTitle: "Anniversary Flowers NYC",
   },
   {
     slug: "romance",
@@ -155,7 +155,7 @@ export const occasions: Occasion[] = [
     slug: "sympathy",
     name: "Sympathy",
     blurb: "Calm, respectful compositions delivered with care.",
-    seoTitle: "Sympathy Flowers NYC Delivery",
+    seoTitle: "Sympathy Flowers NYC",
   },
   {
     slug: "funeral",
@@ -173,7 +173,7 @@ export const occasions: Occasion[] = [
     slug: "corporate",
     name: "Corporate",
     blurb: "Architectural florals for offices, hotels, and clients.",
-    seoTitle: "Corporate Flower Delivery NYC",
+    seoTitle: "Corporate Flowers NYC",
   },
   {
     slug: "teachers-day",

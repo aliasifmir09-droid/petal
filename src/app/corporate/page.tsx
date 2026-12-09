@@ -7,9 +7,11 @@ import { site } from "@/lib/site";
 import { breadcrumbSchema } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Corporate & Hotel Flower Delivery NYC",
+  title: {
+    absolute: "Corporate Flowers NYC | Petalswift",
+  },
   description:
-    "Petalswift corporate gifting and hotel arrival florals across New York City—timed handoffs and published fees.",
+    "Corporate flowers NYC for offices and hotel arrivals—timed handoffs, published fees, same-day by 2:00pm ET.",
   alternates: { canonical: "/corporate" },
 };
 
@@ -27,7 +29,7 @@ export default function CorporatePage() {
           Corporate & hotels
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          Client gifts and hotel arrivals, handled quietly.
+          Corporate Flowers NYC
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
           Timed lobby handoffs, office suites, and multi-address holiday lists.

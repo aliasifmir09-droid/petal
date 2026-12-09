@@ -42,10 +42,10 @@ function landing(
 export const bouquetLandings: MarketLanding[] = [
   landing({
     slug: "flower-bouquets",
-    title: "Flower Bouquet Delivery NYC — Free at $100+",
+    title: "NYC Flower Bouquets | Petalswift",
     description:
       "Flower bouquet delivery NYC from $78. FREE same-day at $100+. $15 under $100. Order by 2:00pm ET. Opens May 1, 2027.",
-    h1: "Flower bouquets for same-day NYC delivery",
+    h1: "NYC Flower Bouquets",
     kicker: "Same-day · free delivery $100+",
     serveBoth: true,
     label: "flower bouquet",
@@ -111,10 +111,10 @@ export const bouquetLandings: MarketLanding[] = [
   }),
   landing({
     slug: "rose-bouquet",
-    title: "Rose Bouquet, Same-Day NYC",
+    title: "Rose Bouquets NYC | Petalswift",
     description:
       "Rose bouquets from $78 for New York City. Garden roses, composed to order. Same-day by 2:00pm ET.",
-    h1: "Rose bouquet",
+    h1: "Rose Bouquets NYC",
     kicker: "Roses · from $78",
     serveBoth: true,
     label: "rose bouquet",
@@ -129,10 +129,10 @@ export const bouquetLandings: MarketLanding[] = [
   }),
   landing({
     slug: "birthday-flower-bouquet",
-    title: "Birthday Flower Bouquet, NYC",
+    title: "Birthday Bouquet NYC | Petalswift",
     description:
       "Birthday flower bouquets from $78 with same-day delivery in New York City. Add a note. Order by 2:00pm ET.",
-    h1: "Birthday flower bouquet",
+    h1: "Birthday Bouquet NYC",
     kicker: "Birthday · same-day",
     serveBoth: true,
     label: "birthday flower bouquet",
@@ -147,10 +147,10 @@ export const bouquetLandings: MarketLanding[] = [
   }),
   landing({
     slug: "luxury-flower-bouquet",
-    title: "Luxury Flower Bouquet, NYC",
+    title: "Luxury Bouquets NYC | Petalswift",
     description:
       "Luxury flower bouquets from $98 in New York City. Signature and Grand sizes. Same-day by 2:00pm ET.",
-    h1: "Luxury flower bouquet",
+    h1: "Luxury Bouquets NYC",
     kicker: "Signature and Grand",
     serveBoth: true,
     label: "luxury flower bouquet",
@@ -183,10 +183,10 @@ export const bouquetLandings: MarketLanding[] = [
   }),
   landing({
     slug: "hand-tied-flower-bouquet",
-    title: "Hand-Tied Flower Bouquet, NYC",
+    title: "Hand-Tied Bouquets NYC | Petalswift",
     description:
       "Hand-tied flower bouquets for New York City. Tied in the hand, from $78. Same-day by 2:00pm ET.",
-    h1: "Hand-tied flower bouquet",
+    h1: "Hand-Tied Bouquets NYC",
     kicker: "Hand-tied",
     serveBoth: true,
     label: "hand-tied flower bouquet",
@@ -197,6 +197,24 @@ export const bouquetLandings: MarketLanding[] = [
       "Choose a vase style only if the room needs one.",
       "Prices below are the bouquet, before the delivery fee.",
       "Order by 2:00pm ET for same-day.",
+    ],
+  }),
+  landing({
+    slug: "lily-free-bouquets-nyc",
+    title: "Lily-Free Bouquets NYC | Petalswift",
+    description:
+      "Lily-free bouquets NYC from $78. Same-day by 2:00pm ET. FREE delivery at $100+. Fragrance-friendly options for homes and hospitals.",
+    h1: "Lily-Free Bouquets NYC",
+    kicker: "Lily-free · same-day",
+    serveBoth: true,
+    label: "lily-free bouquet",
+    where: bothCities,
+    match: { styles: ["lily-free"] },
+    lead: "Lily-free bouquets for New York City when fragrance or hospital rules matter. Same-day when you order by 2:00pm ET, with delivery fees shown before you pay.",
+    details: [
+      "Marked lily-free styles stay in the filter on this page.",
+      "Hospital and sympathy sends often need lily-free stems—confirm desk rules first.",
+      "Classic starts at $78; delivery is separate.",
     ],
   }),
   landing({

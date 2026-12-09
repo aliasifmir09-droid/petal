@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!borough) return { title: "NYC Delivery" };
   const zone = deliveryFeeForBorough(slug);
   return {
-    title: `Same-Day Flower Delivery in ${borough.name} — Free at $100+`,
+    title: `${borough.name} Flower Delivery — Free at $100+`,
     description: `${borough.blurb} ${borough.seoExtra} Delivery $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}.`,
     alternates: { canonical: `/nyc/${borough.slug}` },
     openGraph: {

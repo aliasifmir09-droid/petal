@@ -85,9 +85,14 @@ export default async function MarketLandingPage({ params }: Props) {
   const path = marketLandingPath(page);
   const fee = marketLandingFee(page);
   const links = marketLandingLinks(page);
-  const matched = page.match ? productsForBouquet(page) : [];
-  const bouquets =
-    matched.length > 0
+  const isLosAngeles =
+    page.cityName === "Los Angeles" || Boolean(page.areaSlug);
+  const canShowCatalog =
+    page.serveBoth || !isLosAngeles || site.laOrdersLive;
+  const matched = page.match && canShowCatalog ? productsForBouquet(page) : [];
+  const bouquets = !canShowCatalog
+    ? []
+    : matched.length > 0
       ? matched
       : products.filter((product) => product.bestseller).slice(0, 6);
   const faqs = page.faqs ?? defaultMarketFaqs(page);

@@ -103,7 +103,7 @@ export function AstronautMascot({
         <div className="astronaut-mascot__sway">
           <div className="astronaut-puppet__torso">
             <Image
-              src="/mascots/astronaut-flower.png"
+              src="/mascots/astronaut-flower-v2.png"
               alt="Petalswift astronaut delivering a fresh flower bouquet"
               width={864}
               height={1152}
@@ -117,7 +117,6 @@ export function AstronautMascot({
                     : "(max-width: 768px) 70vw, 420px"
               }
             />
-            <span className="astronaut-puppet__hand-glow" aria-hidden />
           </div>
         </div>
       </div>

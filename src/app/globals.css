@@ -372,24 +372,6 @@ body {
   will-change: transform;
 }
 
-.astronaut-puppet__hand-glow {
-  pointer-events: none;
-  position: absolute;
-  left: 52%;
-  top: 38%;
-  width: 28%;
-  height: 18%;
-  border-radius: 999px;
-  background: radial-gradient(
-    circle,
-    rgba(255, 143, 171, 0.55),
-    rgba(255, 194, 32, 0.2) 45%,
-    transparent 72%
-  );
-  filter: blur(8px);
-  animation: astronaut-hand-glow 3.2s ease-in-out infinite;
-  z-index: 2;
-}
 
 .astronaut-mascot__stickers {
   pointer-events: none;
@@ -692,17 +674,6 @@ body {
   }
 }
 
-@keyframes astronaut-hand-glow {
-  0%,
-  100% {
-    opacity: 0.35;
-    transform: scale(0.9) translate3d(0, 0, 0);
-  }
-  50% {
-    opacity: 0.9;
-    transform: scale(1.12) translate3d(2px, -3px, 0);
-  }
-}
 
 @keyframes astronaut-sticker-drift {
   0%,
@@ -990,7 +961,6 @@ a.precious-card:hover {
   .astronaut-mascot__sway img,
   .astronaut-puppet__torso,
   .astronaut-puppet__body,
-  .astronaut-puppet__hand-glow,
   .astronaut-sticker,
   .astronaut-mascot__petal,
   .astronaut-mascot__spark,

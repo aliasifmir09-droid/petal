@@ -18,27 +18,27 @@ export function Hero() {
           sizes="100vw"
         />
         <div
-          className="absolute inset-0 bg-gradient-to-r from-ink/88 via-ink/55 to-ink/25"
+          className="absolute inset-0 bg-gradient-to-r from-ink/90 via-ink/58 to-ink/28"
           aria-hidden
         />
         <div
-          className="absolute inset-0 bg-gradient-to-t from-ink/70 via-transparent to-ink/20"
+          className="absolute inset-0 bg-gradient-to-t from-ink/75 via-transparent to-ink/25"
           aria-hidden
         />
       </div>
 
-      <div className="site-shell relative z-[1] flex min-h-[78vh] flex-col justify-end pb-14 pt-24 md:min-h-[86vh] md:pb-20 md:pt-28">
-        <p className="font-display text-5xl leading-none tracking-[-0.04em] text-porcelain md:text-7xl lg:text-8xl">
+      <div className="site-shell relative z-[1] flex min-h-[calc(100svh-10.5rem)] flex-col justify-end pb-10 pt-16 md:min-h-[calc(100svh-9.5rem)] md:pb-14 md:pt-20">
+        <p className="font-display text-4xl leading-none tracking-[-0.04em] text-porcelain sm:text-5xl md:text-7xl lg:text-8xl">
           {site.name}
         </p>
-        <h1 className="mt-5 max-w-2xl text-3xl font-semibold leading-tight tracking-[-0.02em] text-porcelain md:mt-6 md:text-5xl">
+        <h1 className="mt-4 max-w-2xl text-2xl font-semibold leading-tight tracking-[-0.02em] text-porcelain md:mt-5 md:text-4xl lg:text-5xl">
           Same-day flower delivery NYC
         </h1>
-        <p className="mt-4 max-w-xl text-base leading-relaxed text-porcelain/85 md:text-lg">
+        <p className="mt-3 max-w-xl text-sm leading-relaxed text-porcelain/85 md:mt-4 md:text-lg">
           Local atelier bouquets composed in Jackson Heights. Order by 2:00pm
           ET · $15 under $100 · FREE at $100+.
         </p>
-        <div className="mt-8 flex flex-wrap items-center gap-4">
+        <div className="mt-6 flex flex-wrap items-center gap-4 md:mt-8">
           <Link href="/flower-bouquets" className="btn-brand">
             Shop NYC Bouquets
           </Link>

@@ -39,14 +39,6 @@ export function SiteHeader() {
             onClick={() => setOpen(false)}
           />
 
-          <Link
-            href="/same-day-flower-delivery-nyc"
-            className="hidden min-w-[148px] shrink-0 rounded-full px-3 py-2 text-xs leading-tight text-porcelain/95 hover:bg-white/10 xl:block"
-          >
-            <span className="block font-semibold">Same-day NYC flowers</span>
-            <span className="block text-porcelain/75">FREE delivery at $100+</span>
-          </Link>
-
           <form
             onSubmit={onSearch}
             className="order-last flex w-full min-w-0 flex-1 basis-full lg:order-none lg:basis-auto"
@@ -85,21 +77,9 @@ export function SiteHeader() {
             </a>
             <Link
               href="/order"
-              className="hidden rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 md:inline"
-            >
-              Reorder
-            </Link>
-            <Link
-              href="/sell/account"
-              className="hidden rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 lg:inline"
-            >
-              Seller account
-            </Link>
-            <Link
-              href="/updates"
               className="hidden rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 xl:inline"
             >
-              Order updates
+              How to order
             </Link>
             <Link
               href="/cart"

@@ -155,8 +155,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <CartProvider>
           <Analytics />
           <JsonLd data={[organizationSchema(), websiteSchema()]} />
-          <SiteHeader />
           <HolidayOpsBanner />
+          <SiteHeader />
           <main className="flex-1">{children}</main>
           <MarketIdentity />
           <SiteFooter />

@@ -31,15 +31,15 @@ export function HowItWorks({ compact = false }: { compact?: boolean }) {
         <ul
           className={`mt-6 grid gap-4 ${compact ? "" : "md:grid-cols-3"} text-sm text-ink-soft`}
         >
-          <li className="border-t border-line pt-3">
+          <li className="border-t border-line pt-3 transition-transform duration-500 ease-out hover:-translate-y-0.5">
             <span className="font-semibold text-ink">New York City</span>
             <span className="mt-1 block">{site.marketStatus.nyc}</span>
           </li>
-          <li className="border-t border-line pt-3">
+          <li className="border-t border-line pt-3 transition-transform duration-500 ease-out hover:-translate-y-0.5">
             <span className="font-semibold text-ink">Los Angeles</span>
             <span className="mt-1 block">{site.marketStatus.losAngeles}</span>
           </li>
-          <li className="border-t border-line pt-3">
+          <li className="border-t border-line pt-3 transition-transform duration-500 ease-out hover:-translate-y-0.5">
             <span className="font-semibold text-ink">Nationwide</span>
             <span className="mt-1 block">{site.marketStatus.nationwide}</span>
           </li>

@@ -40,7 +40,7 @@ export function OccasionsStrip() {
             <Link
               key={occasion.slug}
               href={`/occasions/${occasion.slug}`}
-              className="group border border-line bg-canvas/50 px-5 py-8 transition-colors hover:border-leaf hover:bg-porcelain md:px-6 md:py-10"
+              className="precious-card group border border-line bg-canvas/50 px-5 py-8 md:px-6 md:py-10"
             >
               <p className="font-display text-xl tracking-[-0.02em] text-ink md:text-2xl">
                 {occasion.name}

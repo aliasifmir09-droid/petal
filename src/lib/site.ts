@@ -201,7 +201,7 @@ export const boroughs: Borough[] = [
   {
     slug: "brooklyn",
     name: "Brooklyn",
-    headline: "Brooklyn Flower Delivery",
+    headline: "Brooklyn Flower Delivery Guide",
     blurb:
       "Williamsburg lofts to Park Slope brownstones—Petalswift brings atelier-level bouquets across Brooklyn with same-day reliability.",
     seoExtra:
@@ -224,7 +224,7 @@ export const boroughs: Borough[] = [
   {
     slug: "queens",
     name: "Queens",
-    headline: "Queens Flower Delivery",
+    headline: "Queens Flower Delivery Guide",
     blurb:
       "Astoria, Long Island City, Forest Hills, and beyond—same-day Petalswift arrangements composed for Queens rooms and celebrations.",
     seoExtra:
@@ -246,7 +246,7 @@ export const boroughs: Borough[] = [
   {
     slug: "bronx",
     name: "The Bronx",
-    headline: "Bronx Flower Delivery",
+    headline: "Bronx Flower Delivery Guide",
     blurb:
       "Thoughtful, elevated bouquets delivered across the Bronx—fresh composition, clear tracking, and a calm delivery experience.",
     seoExtra:
@@ -271,7 +271,7 @@ export const boroughs: Borough[] = [
   {
     slug: "staten-island",
     name: "Staten Island",
-    headline: "Staten Island Flower Delivery",
+    headline: "Staten Island Flower Delivery Guide",
     blurb:
       "Petalswift delivers composed bouquets across Staten Island with the same freshness and care as our Manhattan atelier work.",
     seoExtra:

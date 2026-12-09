@@ -20,7 +20,11 @@ import { deliveryFeeForBorough } from "@/lib/ops";
 import { qaByBorough } from "@/lib/qa";
 import { getFeaturedSellersForBorough } from "@/lib/sellers";
 import { boroughs, getBorough, site } from "@/lib/site";
-import { breadcrumbSchema } from "@/lib/structured-data";
+import {
+  breadcrumbSchema,
+  faqSchemaFrom,
+  itemListSchema,
+} from "@/lib/structured-data";
 
 type Props = {
   params: Promise<{ borough: string }>;
@@ -35,10 +39,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const borough = getBorough(slug);
   if (!borough) return { title: "NYC Delivery" };
 
+  /** Manhattan money page keeps the commercial title; other boroughs are guides. */
   const boroughTitle =
-    slug === "staten-island"
-      ? "Staten Island Flower Delivery | Petalswift"
-      : `${borough.name} Flower Delivery | Petalswift`;
+    slug === "manhattan"
+      ? "Manhattan Flower Delivery | Petalswift"
+      : slug === "staten-island"
+        ? "Staten Island Flower Delivery Guide | Petalswift"
+        : `${borough.name} Flower Delivery Guide | Petalswift`;
   const description =
     `${borough.name} flower delivery. $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}. Orders open ${site.ordersStartDate}.`.slice(
       0,
@@ -104,6 +111,21 @@ export default async function BoroughPage({ params }: Props) {
               description: `$${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD}; FREE at $${FREE_DELIVERY_THRESHOLD}+. Same-day window ${zone?.sameDayWindow ?? "by 7:00pm"}.`,
             },
           },
+          itemListSchema(featured.map((product) => product.slug)),
+          faqSchemaFrom([
+            {
+              question: `Do you offer same-day flower delivery in ${borough.name}?`,
+              answer: `Yes once orders open ${site.ordersStartDate}. Order by ${site.orderCutoff} for hand delivery by 7:00pm. Express / Evening Rush may run until ${site.rushCutoff} when capacity allows.`,
+            },
+            {
+              question: `How much is ${borough.name} flower delivery?`,
+              answer: `$${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD}. FREE same-day hand delivery at $${FREE_DELIVERY_THRESHOLD}+. Express upgrade +$20. No relay or hidden service fees.`,
+            },
+            {
+              question: `Where are Petalswift flowers composed for ${borough.name}?`,
+              answer: `${site.nycFulfillment} Office: ${site.address.streetAddress}, ${site.address.addressLocality}, ${site.address.addressRegion} ${site.address.postalCode}. Phone ${site.phoneDisplay}.`,
+            },
+          ]),
         ]}
       />
 

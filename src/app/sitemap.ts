@@ -21,26 +21,38 @@ const moneyPathPriority: Record<string, number> = {
   "/mothers-day": 1,
   "/same-day-flower-delivery-nyc": 1,
   "/flower-delivery-nyc": 0.99,
+  "/nyc/manhattan": 0.99,
   "/christmas": 0.98,
   "/flower-delivery-brooklyn-ny": 0.98,
-  "/flower-delivery-manhattan-ny": 0.98,
-  "/flower-delivery-harlem-nyc": 0.97,
   "/florist-queens-ny": 0.97,
-  "/flower-bouquets": 0.97,
-  "/same-day-flower-delivery-los-angeles": 0.96,
-  "/arrangements": 0.95,
+  "/flower-bouquets": 0.98,
+  "/rose-bouquet": 0.97,
+  "/birthday-flower-bouquet": 0.96,
+  "/luxury-bouquets-nyc": 0.96,
+  "/hand-tied-flower-bouquet": 0.95,
+  "/lily-free-bouquets-nyc": 0.94,
+  "/flower-delivery-harlem-nyc": 0.95,
+  "/arrangements": 0.96,
+  "/same-day-flower-delivery-los-angeles": 0.7,
   "/order": 0.94,
   "/delivery": 0.94,
-  "/nyc": 0.93,
+  "/nyc": 0.9,
   "/shop": 0.9,
   "/nyc-edge": 0.9,
-  "/los-angeles": 0.9,
+  "/los-angeles": 0.72,
   "/categories": 0.88,
-  "/facts": 0.98,
-  "/ai": 0.97,
+  "/facts": 0.85,
+  "/ai": 0.85,
   "/faq": 0.9,
   "/press": 0.85,
   "/about": 0.85,
+  /** Synonym / twin URLs — keep crawlable but demoted; canonical points at winners. */
+  "/flower-bouquet": 0.35,
+  "/bouquet-of-flowers": 0.35,
+  "/same-day-flower-bouquet": 0.35,
+  "/flower-bouquet-new-york-city": 0.35,
+  "/luxury-flower-bouquet": 0.35,
+  "/flower-delivery-manhattan-ny": 0.4,
 };
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -173,15 +185,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const marketRoutes = marketLandings.map((page) => {
     const path = marketLandingPath(page);
-    const isKeyword = keywordPriorityUrls.has(path);
+    const isKeyword = keywordPriorityUrls.has(path) && !page.canonicalPath;
     const override = moneyPathPriority[path];
+    const isSynonym = Boolean(page.canonicalPath);
     return {
       url: `${base}${path}`,
       lastModified,
       changeFrequency: (isKeyword ? "daily" : "weekly") as "daily" | "weekly",
       priority:
         override ??
-        (isKeyword ? 0.97 : page.slug.includes("bouquet") ? 0.88 : 0.8),
+        (isSynonym
+          ? 0.35
+          : isKeyword
+            ? 0.97
+            : page.slug.includes("bouquet")
+              ? 0.88
+              : 0.8),
     };
   });
 

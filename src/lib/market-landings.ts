@@ -19,6 +19,11 @@ export type MarketLanding = {
   kicker: string;
   lead: string;
   details: string[];
+  /**
+   * When set, this URL consolidates to a stronger money page
+   * (synonyms / twins keep the page for users but hand ranking to the winner).
+   */
+  canonicalPath?: string;
   /** Schema city. New York City is the default for existing pages. */
   cityName?: "New York City" | "Los Angeles";
   boroughSlug?: string;
@@ -80,7 +85,7 @@ export const marketLandings: MarketLanding[] = [
   },
   {
     slug: "flower-delivery-nyc",
-    title: "NYC Flower Delivery | Same-Day Flowers by Petalswift",
+    title: "NYC Flower Delivery | Same-Day Flowers | Petalswift",
     description:
       "NYC flower delivery across five boroughs. Same-day handoffs, FREE at $100+, flat $15 under $100. Order by 2:00pm ET. Call (917) 460-5550.",
     h1: "NYC Flower Delivery",
@@ -196,6 +201,7 @@ export const marketLandings: MarketLanding[] = [
       "Same-day flower delivery Manhattan. FREE at $100+. Midtown, UES, West Village, Chelsea, Harlem. Order by 2:00pm ET.",
     h1: "Manhattan Flower Delivery",
     kicker: "Manhattan · free delivery $100+",
+    canonicalPath: "/nyc/manhattan",
     boroughSlug: "manhattan",
     match: { sameDay: true },
     lead: "Hotel desks, doorman buildings, Harlem brownstones, and downtown walk-ups. Citywide pricing: $15 under $100 or FREE at $100+. Typical same-day window 5:00–9:00pm ET when ordered by 2:00pm ET.",
@@ -706,11 +712,27 @@ export function marketLandingLinks(page: MarketLanding) {
   }
 
   if (bouquetLandings.some((item) => item.slug === page.slug)) {
-    for (const other of bouquetLandings) {
-      if (other.slug === page.slug) continue;
-      links.push({ href: `/${other.slug}`, label: other.title });
+    const bouquetWinners = [
+      "flower-bouquets",
+      "rose-bouquet",
+      "birthday-flower-bouquet",
+      "luxury-bouquets-nyc",
+      "hand-tied-flower-bouquet",
+      "lily-free-bouquets-nyc",
+      "mixed-flower-bouquet",
+    ];
+    for (const winner of bouquetWinners) {
+      if (winner === page.slug) continue;
+      const other =
+        bouquetLandings.find((item) => item.slug === winner) ??
+        marketLandings.find((item) => item.slug === winner);
+      if (!other) continue;
+      links.push({ href: `/${other.slug}`, label: other.h1 });
       if (links.length >= 8) break;
     }
+    links.push({ href: "/arrangements", label: "All flower arrangements" });
+    links.push({ href: "/occasions/birthday", label: "Birthday flowers" });
+    links.push({ href: "/flowers/roses", label: "Roses in the catalog" });
   }
   return links;
 }

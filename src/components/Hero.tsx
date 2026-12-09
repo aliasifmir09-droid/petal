@@ -27,18 +27,18 @@ export function Hero() {
         />
       </div>
 
-      <div className="site-shell relative z-[1] flex min-h-[calc(100svh-10.5rem)] flex-col justify-end pb-10 pt-16 md:min-h-[calc(100svh-9.5rem)] md:pb-14 md:pt-20">
-        <p className="font-display text-4xl leading-none tracking-[-0.04em] text-porcelain sm:text-5xl md:text-7xl lg:text-8xl">
+      <div className="site-shell relative z-[1] flex min-h-[calc(100svh-9rem)] flex-col justify-end pb-8 pt-12 md:min-h-[calc(100svh-8.25rem)] md:pb-10 md:pt-16">
+        <p className="font-display text-4xl leading-none tracking-[-0.04em] text-porcelain sm:text-5xl md:text-6xl lg:text-7xl">
           {site.name}
         </p>
-        <h1 className="mt-4 max-w-2xl text-2xl font-semibold leading-tight tracking-[-0.02em] text-porcelain md:mt-5 md:text-4xl lg:text-5xl">
+        <h1 className="mt-3 max-w-2xl text-2xl font-semibold leading-tight tracking-[-0.02em] text-porcelain md:mt-4 md:text-4xl">
           Same-day flower delivery NYC
         </h1>
-        <p className="mt-3 max-w-xl text-sm leading-relaxed text-porcelain/85 md:mt-4 md:text-lg">
+        <p className="mt-3 max-w-xl text-sm leading-relaxed text-porcelain/85 md:text-base">
           Local atelier bouquets composed in Jackson Heights. Order by 2:00pm
           ET · $15 under $100 · FREE at $100+.
         </p>
-        <div className="mt-6 flex flex-wrap items-center gap-4 md:mt-8">
+        <div className="mt-5 flex flex-wrap items-center gap-4 md:mt-6">
           <Link href="/flower-bouquets" className="btn-brand">
             Shop NYC Bouquets
           </Link>

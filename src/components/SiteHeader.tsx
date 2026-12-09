@@ -71,13 +71,13 @@ export function SiteHeader() {
           <div className="ml-auto flex items-center gap-1 md:gap-2">
             <a
               href={`tel:${site.phone}`}
-              className="hidden rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 xl:inline"
+              className="hidden whitespace-nowrap rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 xl:inline"
             >
               {site.phoneDisplay}
             </a>
             <Link
               href="/order"
-              className="hidden rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 xl:inline"
+              className="hidden whitespace-nowrap rounded-full px-3 py-2 text-sm text-porcelain hover:bg-white/10 xl:inline"
             >
               How to order
             </Link>

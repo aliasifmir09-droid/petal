@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Instrument_Serif, Outfit } from "next/font/google";
 import { Analytics } from "@/components/Analytics";
+import { AstronautFloat } from "@/components/AstronautFloat";
 import { HolidayOpsBanner } from "@/components/HolidayOpsBanner";
 import { MarketIdentity } from "@/components/MarketIdentity";
 import { JsonLd } from "@/components/JsonLd";
@@ -160,6 +161,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <main className="flex-1">{children}</main>
           <MarketIdentity />
           <SiteFooter />
+          <AstronautFloat />
         </CartProvider>
       </body>
     </html>

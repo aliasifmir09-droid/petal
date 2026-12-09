@@ -135,11 +135,6 @@ export function Hero() {
         </div>
       </div>
 
-      <div className="pointer-events-none absolute bottom-6 right-2 z-20 hidden lg:block xl:right-6">
-        <div className="pointer-events-auto drop-shadow-xl">
-          <AstronautMascot variant="float" href="/arrangements" />
-        </div>
-      </div>
     </section>
   );
 }

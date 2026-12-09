@@ -4,7 +4,10 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import { OrderRequestForm } from "@/components/OrderRequestForm";
-import { DeliveryChecker } from "@/components/DeliveryChecker";
+import {
+  DeliveryOS,
+  deliveryPlanMessageBlock,
+} from "@/components/DeliveryOS";
 import { FreshnessGuarantee } from "@/components/FreshnessGuarantee";
 import { GiftAddons } from "@/components/GiftAddons";
 import { OrderUpdatesForm } from "@/components/OrderUpdatesForm";
@@ -18,36 +21,50 @@ import {
   type DeliveryOptionId,
   deliveryOptionById,
 } from "@/lib/checkout-delivery";
+import {
+  defaultDeliveryPlan,
+  type DeliveryPlan,
+} from "@/lib/delivery-plan";
 import { useCart } from "@/lib/cart";
 import { site } from "@/lib/site";
 
 export default function CartPage() {
   const { lines, subtotal, setQuantity, removeItem, count } = useCart();
   const [deliveryId, setDeliveryId] = useState<DeliveryOptionId>("standard");
+  const [plan, setPlan] = useState<DeliveryPlan>(defaultDeliveryPlan);
 
   useEffect(() => {
     setDeliveryId((current) => syncDeliverySelection(subtotal, current));
   }, [subtotal]);
+
+  useEffect(() => {
+    if (plan.windowPreference === "express") {
+      setDeliveryId("rush");
+    } else {
+      setDeliveryId((current) => syncDeliverySelection(subtotal, current));
+    }
+  }, [plan.windowPreference, subtotal]);
 
   const delivery = useMemo(
     () => deliveryOptionById(subtotal, deliveryId),
     [subtotal, deliveryId],
   );
   const total = subtotal + delivery.price;
+  const planSummary = useMemo(() => deliveryPlanMessageBlock(plan), [plan]);
 
   return (
     <div className="pt-8 md:pt-10">
       <section className="site-shell pb-10">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          Cart
+          Cart · Delivery OS
         </p>
         <h1 className="font-display mt-4 text-5xl tracking-[-0.035em] text-ink md:text-7xl">
           Your order
         </h1>
-        <p className="mt-4 text-ink-soft">
+        <p className="mt-4 max-w-2xl text-ink-soft">
           {count === 0
             ? "Your cart is empty."
-            : `${count} item${count === 1 ? "" : "s"} · Same-day hand delivery by ${site.orderCutoff}; Express until ${site.rushCutoff}`}
+            : `${count} item${count === 1 ? "" : "s"} · Same rates for one-time or autoship — no membership.`}
         </p>
       </section>
 
@@ -59,7 +76,7 @@ export default function CartPage() {
           <GiftAddons />
         </section>
       ) : (
-        <section className="site-shell grid gap-10 pb-28 lg:grid-cols-[1.2fr_0.8fr]">
+        <section className="site-shell grid gap-10 pb-28 lg:grid-cols-[1.15fr_0.85fr]">
           <div className="space-y-6">
             {lines.map((line) => (
               <div
@@ -121,11 +138,14 @@ export default function CartPage() {
                 <p className="text-sm text-ink md:text-right">${line.lineTotal}</p>
               </div>
             ))}
+
+            <DeliveryOS onChange={setPlan} />
+
             <GiftAddons />
             <OrderUpdatesForm />
           </div>
 
-          <aside className="space-y-6">
+          <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
             <div className="border border-line bg-porcelain/80 p-6">
               <p className="text-[0.7rem] uppercase tracking-[0.2em] text-ink-soft/75">
                 Summary
@@ -135,7 +155,13 @@ export default function CartPage() {
                 <ShippingSelector
                   subtotal={subtotal}
                   selectedId={delivery.id}
-                  onChange={setDeliveryId}
+                  onChange={(id) => {
+                    setDeliveryId(id);
+                    setPlan((prev) => ({
+                      ...prev,
+                      windowPreference: id === "rush" ? "express" : "standard",
+                    }));
+                  }}
                 />
               </div>
 
@@ -158,6 +184,17 @@ export default function CartPage() {
                 </div>
               </div>
 
+              <p className="mt-3 rounded-lg bg-leaf/5 px-3 py-2 text-xs leading-relaxed text-ink-soft">
+                {plan.timing === "scheduled"
+                  ? `Scheduled ${plan.date || "date TBD"}`
+                  : "Same-day"}
+                {" · "}
+                {plan.cadence === "once"
+                  ? "One send"
+                  : `${plan.cadence} autoship · same rates`}
+                {plan.zip ? ` · ${plan.zip}` : ""}
+              </p>
+
               <p className="mt-3 text-sm text-ink-soft">
                 Policies:{" "}
                 <Link href="/policies" className="text-leaf hover:underline">
@@ -167,10 +204,15 @@ export default function CartPage() {
                 <a href={`tel:${site.phone}`} className="text-leaf hover:underline">
                   {site.phoneDisplay}
                 </a>{" "}
-                or request below to complete checkout.
+                or request below. Manage repeat plans on{" "}
+                <Link href="/subscribe" className="text-leaf hover:underline">
+                  /subscribe
+                </Link>
+                .
               </p>
 
               <OrderRequestForm
+                deliveryPlanSummary={planSummary}
                 summary={[
                   ...lines.map((l) => `${l.quantity}x ${l.name} ($${l.lineTotal})`),
                   "",
@@ -187,7 +229,6 @@ export default function CartPage() {
             </div>
             <PaymentTrust />
             <FreshnessGuarantee compact />
-            <DeliveryChecker compact />
           </aside>
         </section>
       )}

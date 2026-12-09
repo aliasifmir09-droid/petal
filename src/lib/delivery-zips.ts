@@ -1,7 +1,8 @@
-/** Representative NYC ZIP coverage by borough — confirm fee/window with ZIP checker at checkout. */
+/** Representative NYC ZIP coverage by borough — citywide checkout fee is $15 / FREE $100+. */
 export type ZipBorough = {
   borough: string;
   slug: string;
+  /** Display hint only — checkout uses citywide STANDARD_DELIVERY_FEE. */
   feeFrom: number;
   zips: string[];
   note: string;
@@ -11,7 +12,7 @@ export const deliveryZipGroups: ZipBorough[] = [
   {
     borough: "Queens",
     slug: "queens",
-    feeFrom: 12,
+    feeFrom: 15,
     note: "Includes nearby Queens neighborhoods.",
     zips: [
       "11101", "11102", "11103", "11104", "11105", "11106",
@@ -24,7 +25,7 @@ export const deliveryZipGroups: ZipBorough[] = [
   {
     borough: "Manhattan",
     slug: "manhattan",
-    feeFrom: 18,
+    feeFrom: 15,
     note: "Lobby and doorman handoffs supported with clear recipient notes.",
     zips: [
       "10001", "10002", "10003", "10004", "10005", "10006", "10007",
@@ -37,7 +38,7 @@ export const deliveryZipGroups: ZipBorough[] = [
   {
     borough: "Brooklyn",
     slug: "brooklyn",
-    feeFrom: 16,
+    feeFrom: 15,
     note: "Brownstones, walk-ups, and loft buildings—add buzzer details.",
     zips: [
       "11201", "11205", "11206", "11209", "11211", "11215", "11216",
@@ -48,7 +49,7 @@ export const deliveryZipGroups: ZipBorough[] = [
   {
     borough: "The Bronx",
     slug: "bronx",
-    feeFrom: 18,
+    feeFrom: 15,
     note: "Confirm gate/buzzer access for Riverdale and loft buildings.",
     zips: [
       "10451", "10452", "10453", "10454", "10455", "10456", "10457",
@@ -59,7 +60,7 @@ export const deliveryZipGroups: ZipBorough[] = [
   {
     borough: "Staten Island",
     slug: "staten-island",
-    feeFrom: 24,
+    feeFrom: 15,
     note: "Same-day most weekdays; next-day often smoother on peak weekends.",
     zips: [
       "10301", "10302", "10303", "10304", "10305", "10306", "10307",

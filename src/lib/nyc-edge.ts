@@ -32,7 +32,7 @@ export const nycEdge = {
     },
     {
       slug: "after-work-rush",
-      title: "2-Hour Express / After-Hours Rush — until 6:30pm local",
+      title: "2-Hour Express / After-Hours Rush — until 6:30pm ET",
       problem:
         "Most NYC florists cut online same-day by 1–2pm. Dinner parties, apologies, and forgotten anniversaries happen after work.",
       promise: `Standard same-day: order by ${site.orderCutoff} for hand delivery by 7:00pm. Missed the cutoff? Choose Express / Evening Rush up to ${site.rushCutoff} for same-night delivery (+$20). Published line item—never a hidden service fee.`,

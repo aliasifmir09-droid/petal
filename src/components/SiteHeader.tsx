@@ -20,7 +20,7 @@ const departments = [
   { href: "/flowers/roses", label: "Roses" },
   { href: "/occasions/birthday", label: "Birthday" },
   { href: "/occasions/anniversary", label: "Anniversary" },
-  { href: "/same-day-flower-delivery-los-angeles", label: "Same-day LA" },
+  { href: "/los-angeles", label: "LA coming soon" },
   { href: "/nyc", label: "NYC boroughs" },
   { href: "/sell", label: "Sell on Petalswift" },
   { href: "/blog", label: "Blog" },

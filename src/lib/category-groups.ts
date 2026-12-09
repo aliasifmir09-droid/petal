@@ -53,7 +53,7 @@ export const categoryGroups: CategoryGroup[] = [
       slug: c.slug,
       name: c.name,
       href: `/colors/${c.slug}`,
-      blurb: `${c.name} flowers for NYC and LA delivery.`,
+      blurb: `${c.name} flowers for NYC delivery. Los Angeles coming soon.`,
     })),
   },
   {

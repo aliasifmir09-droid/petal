@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     absolute: "Order Same-Day Flowers NYC — Opens May 1 | Petalswift",
   },
   description:
-    "Order same-day NYC flowers from May 1, 2027. FREE delivery at $100+. Call (917) 460-5550 or shop online. Order by 2:00pm local for hand delivery by 7:00pm.",
+    "Order same-day NYC flowers from May 1, 2027. FREE delivery at $100+. Call (917) 460-5550 or shop online. Order by 2:00pm ET for hand delivery by 7:00pm. Los Angeles not orderable yet.",
   alternates: {
     canonical: "/order",
     languages: {

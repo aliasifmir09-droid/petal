@@ -41,7 +41,7 @@ export default async function RecipientPage({ params }: Props) {
       />
       <ShopMarketplace
         initialRecipient={recipient.slug}
-        heading={`Flowers ${recipient.name.toLowerCase()} in NYC and LA.`}
+        heading={`Flowers ${recipient.name.toLowerCase()} in New York City.`}
         intro={`Bouquets and arrangements chosen for ${recipient.name.replace(/^For\s+/i, "").toLowerCase()} recipients, with same-day delivery across New York City. Orders open ${site.ordersStartDate}.`}
       />
     </div>

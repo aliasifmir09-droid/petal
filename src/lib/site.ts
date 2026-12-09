@@ -18,7 +18,7 @@ export const site = {
   description:
     "Same-day flower delivery NYC. FREE at $100+. $15 under $100. Order by 2:00pm ET. Opens May 1, 2027. Los Angeles coming soon.",
   shortDescription:
-    "Same-day NYC flowers. FREE delivery $100+. Opens May 1, 2027.",
+    "Same-day NYC flowers. FREE delivery $100+. Opens May 1, 2027. LA coming soon.",
   address: {
     /** Keep ASCII hyphen for NAP consistency (GBP, citations, schema). */
     streetAddress: "37-68 74th Street",
@@ -83,11 +83,33 @@ export const site = {
   /** Flip to true only when a verified LA partner is live with shop name, photos, hours. */
   laOrdersLive: false,
   comingSoonLa: "Los Angeles coming soon. Join the launch list.",
+  /**
+   * Canonical trust facts — every page, ad, GBP, and FAQ must match these.
+   * Do not invent alternate launch dates, cutoffs, fees, or cities on page copy.
+   */
+  opsTruth: {
+    activeMarket: "New York City only",
+    activeMarketDetail:
+      "NYC five-borough same-day is the only orderable market. Los Angeles is not orderable until a verified local florist partner and checkout are live.",
+    ordersOpen: "May 1, 2027",
+    cutoff: "2:00pm ET",
+    deliverBy: "7:00pm",
+    expressUntil: "6:30pm ET",
+    feeUnder100: "$15",
+    freeAt: "$100+",
+    expressUpgrade: "+$20",
+    fulfilledBy:
+      "Jackson Heights atelier (37-68 74th Street, Jackson Heights, NY 11372) and NYC partner shops under Petalswift recipes",
+    phone: "(917) 460-5550",
+    hours: "Monday–Sunday 8:00am–9:00pm ET",
+    oneLiner:
+      "NYC only · Orders May 1, 2027 · Order by 2:00pm ET · Deliver by 7:00pm · $15 under $100 · FREE at $100+ · (917) 460-5550",
+  },
   /** Honest market status for trust + SEO (no overclaim). */
   marketStatus: {
-    nyc: "Primary market — five-borough same-day from our Jackson Heights atelier once orders open May 1, 2027.",
+    nyc: "Primary and only orderable market — five-borough same-day from our Jackson Heights atelier once orders open May 1, 2027.",
     losAngeles:
-      "LA service is not yet available. We will launch only after a verified local florist partner meets Petalswift’s quality and delivery standards. Not shipped overnight from Jackson Heights.",
+      "LA service is not yet available. We will launch only after a verified local florist partner meets Petalswift’s quality and delivery standards. Not shipped overnight from Jackson Heights. No LA open date until that partner is live.",
     nationwide:
       "Nationwide delivery is not available. Petalswift is focused on New York City until the LA partner is live.",
   },
@@ -133,7 +155,7 @@ export const site = {
     closes: "9:00pm",
     opens24: "08:00",
     closes24: "21:00",
-    note: "NYC same-day by 2:00pm ET (deliver by 7:00pm); Express / Evening Rush until 6:30pm ET. Christmas Eve composition 11:00am ET.",
+    note: "NYC same-day by 2:00pm ET (deliver by 7:00pm); Express / Evening Rush until 6:30pm ET. Peak holiday Eve cutoffs publish before checkout.",
   },
 } as const;
 
@@ -287,7 +309,7 @@ export const faqs = [
   {
     question: "Do you offer same-day flower delivery in NYC?",
     answer:
-      "Yes across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 2:00 PM local time for standard hand delivery by 7:00 PM. Missed the cutoff? Choose Express / Evening Rush up to 6:30 PM local time.",
+      "Yes across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island. Order by 2:00pm ET for standard hand delivery by 7:00pm. Missed the cutoff? Choose Express / Evening Rush up to 6:30pm ET. Los Angeles is not orderable yet.",
   },
   {
     question: "Does Petalswift send a photo before delivery?",

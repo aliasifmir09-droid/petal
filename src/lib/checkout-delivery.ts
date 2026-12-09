@@ -1,21 +1,28 @@
 /**
  * Checkout shipping step — single source of truth for labels, fees, and FAQs.
+ * Must match site.opsTruth (NYC only until LA partner + checkout are live).
  * Petalswift is custom Next.js (not Shopify/Woo); wire these into /cart.
  */
+
+import { site } from "@/lib/site";
 
 export const FREE_DELIVERY_THRESHOLD = 100;
 export const STANDARD_DELIVERY_FEE = 15;
 export const RUSH_UPGRADE_FEE = 20;
 
-/** Standard same-day order-by time (local market). */
-export const STANDARD_CUTOFF_LOCAL = "2:00 PM local time";
+/** Standard same-day order-by time (NYC — only orderable market). */
+export const STANDARD_CUTOFF = site.opsTruth.cutoff;
+/** @deprecated Use STANDARD_CUTOFF — kept for older imports. */
+export const STANDARD_CUTOFF_LOCAL = STANDARD_CUTOFF;
 /** Standard same-day deliver-by. */
-export const STANDARD_DELIVER_BY = "7:00 PM";
+export const STANDARD_DELIVER_BY = site.opsTruth.deliverBy;
 /** Express / evening rush order-by. */
-export const RUSH_CUTOFF_LOCAL = "6:30 PM local time";
+export const RUSH_CUTOFF = site.opsTruth.expressUntil;
+/** @deprecated Use RUSH_CUTOFF — kept for older imports. */
+export const RUSH_CUTOFF_LOCAL = RUSH_CUTOFF;
 
 export const CHECKOUT_TRUST_LINE =
-  '100% Transparent Pricing: Never any surprise "service," "relay," or holiday surge fees. You’ll receive a photo of your exact arrangement by text before it leaves the flower shop.';
+  '100% Transparent Pricing: Never any surprise "service," "relay," or holiday surge fees. You’ll receive a photo of your exact arrangement by text before it leaves the flower shop. NYC five-borough delivery only until Los Angeles has a verified partner.';
 
 export type DeliveryOptionId = "standard" | "free" | "rush";
 
@@ -50,8 +57,7 @@ export function getCheckoutDeliveryOptions(subtotal: number): DeliveryOption[] {
     {
       id: "standard",
       title: "Standard Same-Day Hand Delivery — $15.00",
-      description:
-        "Order by 2:00 PM local time for guaranteed hand delivery by 7:00 PM. Includes pre-delivery bouquet photo via SMS.",
+      description: `Order by ${STANDARD_CUTOFF} for guaranteed NYC hand delivery by ${STANDARD_DELIVER_BY}. Includes pre-delivery bouquet photo via SMS.`,
       price: STANDARD_DELIVERY_FEE,
       priceLabel: "$15.00",
       available: !free,
@@ -60,8 +66,7 @@ export function getCheckoutDeliveryOptions(subtotal: number): DeliveryOption[] {
     {
       id: "free",
       title: "Free Same-Day Hand Delivery — $0.00 (FREE)",
-      description:
-        "Unlocked automatically on orders $100+. Order by 2:00 PM local time for hand delivery by 7:00 PM. Includes pre-delivery bouquet photo via SMS.",
+      description: `Unlocked automatically on NYC orders $100+. Order by ${STANDARD_CUTOFF} for hand delivery by ${STANDARD_DELIVER_BY}. Includes pre-delivery bouquet photo via SMS.`,
       price: 0,
       priceLabel: "$0.00 (FREE)",
       available: free,
@@ -71,8 +76,7 @@ export function getCheckoutDeliveryOptions(subtotal: number): DeliveryOption[] {
       id: "rush",
       title:
         "2-Hour Express / After-Hours Rush Delivery — +$20.00 (Total $35 under $100, or $20 on orders $100+)",
-      description:
-        "Priority 2-hour courier dispatch or late-evening delivery for orders placed up to 6:30 PM local time.",
+      description: `Priority 2-hour courier dispatch or late-evening NYC delivery for orders placed up to ${RUSH_CUTOFF}.`,
       price: rushDeliveryPrice(subtotal),
       priceLabel: free ? "+$20.00" : "$35.00",
       available: true,
@@ -100,7 +104,7 @@ export const deliveryPricingFaqs = [
   {
     question: "How much does same-day delivery cost?",
     answer:
-      "We offer FREE same-day hand delivery on all orders of $100 or more. For orders under $100, we charge a simple flat $15 delivery fee. Need flowers fast or after work? Upgrade to our 2-Hour Express / Evening Rush window (available until 6:30 PM) for an additional $20.",
+      "In New York City we offer FREE same-day hand delivery on all orders of $100 or more. For orders under $100, we charge a simple flat $15 delivery fee. Need flowers fast or after work? Upgrade to our 2-Hour Express / Evening Rush window (available until 6:30pm ET) for an additional $20. Los Angeles is not orderable yet.",
   },
   {
     question: 'Do you charge extra "service" or "relay" fees at checkout?',
@@ -110,12 +114,12 @@ export const deliveryPricingFaqs = [
   {
     question: "What is your cutoff time for same-day delivery?",
     answer:
-      "Place your order by 2:00 PM local time for standard same-day delivery by 7:00 PM. If you miss the 2:00 PM cutoff, select our Express / Evening Rush option up to 6:30 PM for same-night delivery.",
+      "For New York City, place your order by 2:00pm ET for standard same-day delivery by 7:00pm. If you miss the 2:00pm ET cutoff, select our Express / Evening Rush option up to 6:30pm ET for same-night delivery. Los Angeles has no live cutoff until a partner and checkout are ready.",
   },
   {
     question: "How are my flowers delivered?",
     answer:
-      "Every Petalswift order is freshly arranged in water by an independent local neighborhood florist—never shipped overnight in a dry cardboard box. Before your bouquet leaves the shop, we text you a photo of the finished arrangement, and our courier hands it directly to your recipient or building concierge.",
+      "Every NYC Petalswift order is freshly arranged in water from our Jackson Heights atelier or a partner shop under Petalswift recipes—never shipped overnight in a dry cardboard box. Before your bouquet leaves the shop, we text you a photo of the finished arrangement, and our courier hands it directly to your recipient or building concierge.",
   },
 ] as const;
 

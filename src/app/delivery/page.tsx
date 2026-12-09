@@ -62,17 +62,17 @@ export default function DeliveryPage() {
           {
             title: "Standard Same-Day Hand Delivery",
             price: `$${STANDARD_DELIVERY_FEE}.00`,
-            body: "Orders under $100. Order by 2:00 PM local time for hand delivery by 7:00 PM. Includes pre-delivery bouquet photo via SMS.",
+            body: `NYC orders under $100. Order by ${site.opsTruth.cutoff} for hand delivery by ${site.opsTruth.deliverBy}. Includes pre-delivery bouquet photo via SMS.`,
           },
           {
             title: "Free Same-Day Hand Delivery",
             price: "$0.00 (FREE)",
-            body: `Unlocked automatically on orders $${FREE_DELIVERY_THRESHOLD}+. Same 2:00 PM → 7:00 PM window and pre-delivery photo.`,
+            body: `Unlocked automatically on NYC orders $${FREE_DELIVERY_THRESHOLD}+. Same ${site.opsTruth.cutoff} → ${site.opsTruth.deliverBy} window and pre-delivery photo.`,
           },
           {
             title: "2-Hour Express / After-Hours Rush",
             price: `+$${RUSH_UPGRADE_FEE}.00`,
-            body: `Priority 2-hour or late-evening delivery for orders placed up to 6:30 PM local time. Total $${STANDARD_DELIVERY_FEE + RUSH_UPGRADE_FEE} under $100, or $${RUSH_UPGRADE_FEE} on orders $100+.`,
+            body: `Priority 2-hour or late-evening NYC delivery for orders placed up to ${site.opsTruth.expressUntil}. Total $${STANDARD_DELIVERY_FEE + RUSH_UPGRADE_FEE} under $100, or $${RUSH_UPGRADE_FEE} on orders $100+.`,
           },
         ].map((card) => (
           <article key={card.title} className="border border-line bg-porcelain/70 p-5">

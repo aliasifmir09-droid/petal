@@ -53,19 +53,19 @@ export const occasions: Occasion[] = [
     slug: "birthday",
     name: "Birthday",
     blurb: "Joyful compositions that arrive same-day in New York City.",
-    seoTitle: "Birthday Flower Bouquet, NYC and LA",
+    seoTitle: "Birthday Flower Bouquet, NYC",
   },
   {
     slug: "anniversary",
     name: "Anniversary",
     blurb: "Romantic bouquets composed for presence, not cliché.",
-    seoTitle: "Anniversary Flower Bouquet, NYC and LA",
+    seoTitle: "Anniversary Flower Bouquet, NYC",
   },
   {
     slug: "romance",
     name: "Love & Romance",
     blurb: "Soft, intentional blooms for evenings that linger.",
-    seoTitle: "Romantic Flower Bouquet, NYC and LA",
+    seoTitle: "Romantic Flower Bouquet, NYC",
   },
   {
     slug: "valentines-day",
@@ -76,13 +76,13 @@ export const occasions: Occasion[] = [
   {
     slug: "mothers-day",
     name: "Mother’s Day",
-    blurb: "Soft, intentional blooms for Mother’s Day brunches and doorsteps in NYC and LA.",
+    blurb: "Soft, intentional blooms for Mother’s Day brunches and doorsteps in NYC.",
     seoTitle: "Mother’s Day Flower Delivery NYC Same-Day",
   },
   {
     slug: "fathers-day",
     name: "Father’s Day",
-    blurb: "Fresh, understated arrangements for Father’s Day gifts across NYC and LA.",
+    blurb: "Fresh, understated arrangements for Father’s Day gifts across NYC.",
     seoTitle: "Father’s Day Flowers NYC",
   },
   {
@@ -113,7 +113,7 @@ export const occasions: Occasion[] = [
     slug: "thank-you",
     name: "Thank You",
     blurb: "Quiet luxury that says gratitude without overstatement.",
-    seoTitle: "Thank You Flower Bouquet, NYC and LA",
+    seoTitle: "Thank You Flower Bouquet, NYC",
   },
   {
     slug: "congratulations",
@@ -215,12 +215,12 @@ export const occasions: Occasion[] = [
     slug: "just-because",
     name: "Just Because",
     blurb: "Everyday luxury for New York City rooms and tables.",
-    seoTitle: "Just Because Flower Bouquet, NYC and LA",
+    seoTitle: "Just Because Flower Bouquet, NYC",
   },
   {
     slug: "easter",
     name: "Easter",
-    blurb: "Spring pastels and seasonal stems for Easter tables in NYC and LA.",
+    blurb: "Spring pastels and seasonal stems for Easter tables in NYC.",
     seoTitle: "Easter Flowers NYC",
   },
   {
@@ -876,7 +876,7 @@ export const products: Product[] = [
   {
     slug: "chelsea-tulip-run",
     name: "Chelsea Tulip Run",
-    blurb: "Seasonal tulips in a clean hand-tied wrap for same-day NYC and LA sends.",
+    blurb: "Seasonal tulips in a clean hand-tied wrap for same-day NYC sends.",
     price: 88,
     image: "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1600&q=80",
     imageAlt: "Tulip bouquet for New York City delivery",

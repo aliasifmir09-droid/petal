@@ -28,11 +28,11 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         heading: "One marketplace, five boroughs",
-        body: "People in New York City search for same-day flower delivery when they need reliable handoffs—not a generic catalog. Petalswift delivers across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island with $15 under $100, FREE at $100+, and Express +$20 until 6:30pm local.",
+        body: "People in New York City search for same-day flower delivery when they need reliable handoffs—not a generic catalog. Petalswift delivers across Manhattan, Brooklyn, Queens, the Bronx, and Staten Island with $15 under $100, FREE at $100+, and Express +$20 until 6:30pm ET.",
       },
       {
         heading: "What “same-day” means here",
-        body: "Same-day is available when you order by 2:00pm local for hand delivery by 7:00pm. Missed the cutoff? Choose Express / Evening Rush until 6:30pm local. Christmas Eve uses an 11:00am ET cutoff. Taking orders from May 1, 2027 for holiday volume.",
+        body: "Same-day is available when you order by 2:00pm ET for hand delivery by 7:00pm. Missed the cutoff? Choose Express / Evening Rush until 6:30pm ET. Christmas Eve uses an 11:00am ET cutoff. Taking orders from May 1, 2027 for holiday volume.",
       },
       {
         heading: "How to order fast",
@@ -59,7 +59,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Cutoff and fees",
-        body: "Order by 2:00pm local for same-day Manhattan delivery (Express until 6:30pm local). Delivery is $15 under $100 or FREE at $100+. Corporate and hotel lists can email the atelier for multi-address sends starting May 1, 2027.",
+        body: "Order by 2:00pm ET for same-day Manhattan delivery (Express until 6:30pm ET). Delivery is $15 under $100 or FREE at $100+. Corporate and hotel lists can email the atelier for multi-address sends starting May 1, 2027.",
       },
       {
         heading: "What to send",
@@ -82,7 +82,7 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         heading: "Brooklyn same-day, without guesswork",
-        body: "From Williamsburg to Park Slope and Brooklyn Heights, Petalswift delivers same-day when ordered by 2:00pm local. Fees and windows are published before checkout so walk-ups and brownstones are planned correctly.",
+        body: "From Williamsburg to Park Slope and Brooklyn Heights, Petalswift delivers same-day when ordered by 2:00pm ET. Fees and windows are published before checkout so walk-ups and brownstones are planned correctly.",
       },
       {
         heading: "Styles that fit Brooklyn",
@@ -136,7 +136,7 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         heading: "Coverage across the Bronx",
-        body: "Petalswift delivers same-day flowers in the Bronx when you order by 2:00pm local. Confirm ZIP for fee and window before payment—transparent borough pricing from $12 citywide starting points.",
+        body: "Petalswift delivers same-day flowers in the Bronx when you order by 2:00pm ET. Confirm ZIP for fee and window before payment—transparent borough pricing from $12 citywide starting points.",
       },
       {
         heading: "Popular occasions",
@@ -163,7 +163,7 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         heading: "Island-wide delivery",
-        body: "Petalswift serves Staten Island with same-day options when ordered by 2:00pm local (ZIP-dependent). Peak holidays may need earlier ordering—especially Christmas Eve (11:00am ET cutoff).",
+        body: "Petalswift serves Staten Island with same-day options when ordered by 2:00pm ET (ZIP-dependent). Peak holidays may need earlier ordering—especially Christmas Eve (11:00am ET cutoff).",
       },
       {
         heading: "Planning a send",
@@ -221,7 +221,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Step 2 — Confirm ZIP and size",
-        body: "Choose Classic, Signature, or Grand. Enter the delivery ZIP to see borough fee and window before you pay. Same-day needs order by 2:00pm local.",
+        body: "Choose Classic, Signature, or Grand. Enter the delivery ZIP to see borough fee and window before you pay. Same-day needs order by 2:00pm ET.",
       },
       {
         heading: "Step 3 — Checkout or call",

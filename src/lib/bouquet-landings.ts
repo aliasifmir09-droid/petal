@@ -160,7 +160,7 @@ export const bouquetLandings: MarketLanding[] = [
     details: [
       "Grand is the statement bouquet for tables, suites, and clients.",
       "Classic everyday bouquets start at $78 on the main flower bouquets page.",
-      "Same-day still ends at 2:00pm local in each city.",
+      "NYC same-day ends at 2:00pm ET. Los Angeles is not orderable until a partner is live.",
     ],
   }),
   landing({
@@ -205,7 +205,7 @@ export const bouquetLandings: MarketLanding[] = [
     description:
       "Flower bouquet delivery in New York City. All five boroughs, from $78. Order by 2:00pm ET. Delivery $15 under $100 · FREE at $100+.",
     h1: "Flower bouquet delivery in New York City",
-    kicker: "Five boroughs · 2:00pm local",
+    kicker: "Five boroughs · 2:00pm ET",
     cityName: "New York City",
     label: "flower bouquet in New York City",
     where: newYorkCity,

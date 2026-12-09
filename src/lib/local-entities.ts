@@ -33,9 +33,15 @@ export const gbpChecklist = [
   },
   {
     id: "service-area",
-    title: "Set service areas",
+    title: "Set service areas (NYC only for now)",
     detail:
-      "New York City (all five boroughs) and City of Los Angeles. Do not add Beverly Hills or Santa Monica. Do not claim nationwide yet.",
+      "New York City — all five boroughs only. Do not add City of Los Angeles, Beverly Hills, Santa Monica, or nationwide until a verified LA florist partner and checkout are live. Premature multi-city service areas create the same trust conflict as mismatched launch dates.",
+    owner: "Ops",
+  },
+  {
+    id: "directories",
+    title: "Verify directory NAP matches the site",
+    detail: `Yelp, Apple Maps, Bing Places, and any florist directories must show identical name “${site.name}”, address ${site.address.streetAddress}, ${site.address.addressLocality}, ${site.address.addressRegion} ${site.address.postalCode}, phone ${site.phoneDisplay}, and website ${site.url}. Suspend or correct any listing that shows LA as live or invents a different open date.`,
     owner: "Ops",
   },
   {

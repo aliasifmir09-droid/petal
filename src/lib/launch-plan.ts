@@ -271,7 +271,7 @@ export const opsChecklist = [
     due: "Dec 2026",
   },
   {
-    item: "Official ops line locked sitewide (May 1, 2027 · 2:00pm local / Express 6:30pm) — see /readiness",
+    item: "Official ops line locked sitewide (May 1, 2027 · NYC 2:00pm ET / Express 6:30pm ET) — see /readiness",
     owner: "Web",
     due: "Dec 2026",
   },
@@ -321,7 +321,7 @@ export const opsChecklist = [
     due: "Apr 15, 2027",
   },
   {
-    item: "Payment + same-day courier run-through in NYC and LA",
+    item: "Payment + same-day courier run-through in NYC (LA only after partner)",
     owner: "Ops",
     due: "Apr 20, 2027",
   },

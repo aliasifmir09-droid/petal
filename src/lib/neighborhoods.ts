@@ -27,12 +27,12 @@ export const neighborhoods: NeighborhoodGuide[] = [
     seoPhase: 1,
     headline: "Free same-day flower delivery in Midtown Manhattan ($100+).",
     blurb:
-      "Hotel desks, corporate lobbies, and timed Midtown handoffs—Petalswift delivers vase-ready bouquets with clear recipient notes for doormen and concierges. Under $100: flat $15. $100+: FREE same-day. Express until 6:30pm local.",
+      "Hotel desks, corporate lobbies, and timed Midtown handoffs—Petalswift delivers vase-ready bouquets with clear recipient notes for doormen and concierges. Under $100: flat $15. $100+: FREE same-day. Express until 6:30pm ET.",
     localDetail:
       "Midtown buyers are often executive assistants ordering for client meetings near Grand Central, Rockefeller Center, or Times Square hotels. We text a pre-delivery bouquet photo before the courier leaves so you can approve the look before it hits the desk.",
     tips: [
       "Add lobby, suite, and recipient mobile number for faster Midtown handoffs.",
-      "Order by 2:00pm local for hand delivery by 7:00pm; Express / Evening Rush until 6:30pm local.",
+      "Order by 2:00pm ET for hand delivery by 7:00pm; Express / Evening Rush until 6:30pm ET.",
       "Corporate and hotel amenity sends are common—ask for note cards at checkout.",
       "For after-5pm arrivals, select 2-Hour Express / After-Hours Rush (+$20).",
     ],
@@ -53,14 +53,14 @@ export const neighborhoods: NeighborhoodGuide[] = [
     seoPhase: 1,
     headline: "Upper East Side same-day florist delivery—free at $100+.",
     blurb:
-      "Doorman buildings from Midtown to the park—UES deliveries need accurate buzzers and building notes. Flat $15 under $100, FREE at $100+, Express until 6:30pm local.",
+      "Doorman buildings from Midtown to the park—UES deliveries need accurate buzzers and building notes. Flat $15 under $100, FREE at $100+, Express until 6:30pm ET.",
     localDetail:
       "Upper East Side orders skew anniversary, sympathy, and hospital-adjacent gifts near Museum Mile. Couriers log concierge handoffs in water—never a dry box left on a freezing stoop.",
     tips: [
       "Include doorman desk instructions and apartment number.",
       "Anniversary and sympathy sends are frequent—lily-free options available.",
       "Hospital desks (e.g. Mount Sinai): confirm unit flower policy before ordering.",
-      "Order by 2:00pm local for standard same-day; Express until 6:30pm local.",
+      "Order by 2:00pm ET for standard same-day; Express until 6:30pm ET.",
     ],
     landmarks: ["Museum Mile", "Doorman residences", "Park Avenue apartments"],
     hospitals: ["Mount Sinai Hospital", "Lenox Hill Hospital"],
@@ -85,7 +85,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Lofts: add floor, freight elevator hours, and buzzer code.",
       "Boutique hotels: guest name as registered + “hold at front desk.”",
-      "Order by 2:00pm local for standard; Express until 6:30pm for late evenings.",
+      "Order by 2:00pm ET for standard; Express until 6:30pm for late evenings.",
       "Hand-tied and hatbox styles photograph well for SoHo entertaining.",
     ],
     landmarks: ["Broadway loft buildings", "Prince Street boutiques", "Cast-iron district"],
@@ -105,13 +105,13 @@ export const neighborhoods: NeighborhoodGuide[] = [
     seoPhase: 1,
     headline: "Financial District same-day & after-work rush flower delivery.",
     blurb:
-      "Office towers and FiDi residences—Petalswift handles timed lobby handoffs for assistants and after-5pm apology or celebration sends. Flat $15 under $100, FREE at $100+, Express until 6:30pm local.",
+      "Office towers and FiDi residences—Petalswift handles timed lobby handoffs for assistants and after-5pm apology or celebration sends. Flat $15 under $100, FREE at $100+, Express until 6:30pm ET.",
     localDetail:
       "Financial District buyers often need 2-hour rush when a meeting runs late. Security desks want recipient company name and photo ID notes—add both in delivery instructions.",
     tips: [
       "Name the lobby security desk and company / suite.",
       "For after-5pm Manhattan arrivals, choose Express / Evening Rush.",
-      "Order by 2:00pm local for standard hand delivery by 7:00pm.",
+      "Order by 2:00pm ET for standard hand delivery by 7:00pm.",
       "Compact Signature sizes clear turnstiles and elevator lobbies cleanly.",
     ],
     landmarks: ["Wall Street offices", "Battery Park residences", "Water Street towers"],
@@ -134,7 +134,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Walk-ups: add floor and buzzer code in delivery notes.",
       "Weekend host gifts and birthday sends are popular—Signature size fits most UWS tables.",
-      "Same-day cutoff is 2:00pm local most days.",
+      "Same-day cutoff is 2:00pm ET most days.",
     ],
     landmarks: ["Amsterdam Ave residences", "Lincoln Center area", "Central Park West"],
     keywords: ["Upper West Side flower delivery", "UWS same-day florist"],
@@ -152,7 +152,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Add stoop vs. doorman preference and intercom details.",
       "Romance and thank-you bouquets are frequent—hand-tied styles travel well.",
-      "Order by 2:00pm local for standard; Express until 6:30pm local for late evenings.",
+      "Order by 2:00pm ET for standard; Express until 6:30pm ET for late evenings.",
       "Pair with SoHo loft deliveries when sending to nearby dinner parties.",
     ],
     landmarks: ["Bleecker Street", "Hudson Street townhouses", "Washington Square vicinity"],
@@ -187,11 +187,11 @@ export const neighborhoods: NeighborhoodGuide[] = [
     seoPhase: 2,
     headline: "Williamsburg same-day flower delivery—free at $100+.",
     blurb:
-      "Lofts, walk-ups, and waterfront buildings—Petalswift delivers same-day flowers across Williamsburg. Citywide: $15 under $100, FREE at $100+, Express +$20 until 6:30pm local.",
+      "Lofts, walk-ups, and waterfront buildings—Petalswift delivers same-day flowers across Williamsburg. Citywide: $15 under $100, FREE at $100+, Express +$20 until 6:30pm ET.",
     tips: [
       "Many buildings need courier codes—add them in notes.",
       "Garden-style and lily-free bouquets are popular for weekend hosts.",
-      "Order by 2:00pm local for standard; Express until 6:30pm local.",
+      "Order by 2:00pm ET for standard; Express until 6:30pm ET.",
     ],
     landmarks: ["Bedford Ave", "Waterfront towers", "McCarren vicinity"],
     keywords: [
@@ -241,7 +241,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Office floors need suite numbers and reception contacts.",
       "Architectural arrangements photograph well for loft entertaining.",
-      "Order by 2:00pm local for standard; Express until 6:30pm local.",
+      "Order by 2:00pm ET for standard; Express until 6:30pm ET.",
     ],
     landmarks: ["Waterfront towers", "Bridge views apartments", "Jay Street offices"],
     keywords: [
@@ -260,7 +260,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
       "Close to our Queens atelier—Astoria gets some of Petalswift’s fastest same-day windows. Citywide delivery: $15 under $100, FREE at $100+, Express +$20.",
     tips: [
       "Walk-ups: add buzzer and floor details.",
-      "Order by 2:00pm local for hand delivery by 7:00pm.",
+      "Order by 2:00pm ET for hand delivery by 7:00pm.",
       "Taking orders from May 1, 2027.",
     ],
     landmarks: ["Ditmars residences", "Steinway corridor", "Astoria Park area"],
@@ -281,7 +281,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Tower lobbies: include building name and package room instructions.",
       "Corporate studio gifts are common—Signature size recommended.",
-      "Order by 2:00pm local; Express until 6:30pm local.",
+      "Order by 2:00pm ET; Express until 6:30pm ET.",
     ],
     landmarks: ["Waterfront towers", "Court Square offices", "Vernon Blvd residences"],
     keywords: [
@@ -300,7 +300,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Co-op desks: list resident name exactly as on file.",
       "Holiday centerpieces and sympathy sprays available—order early for Christmas.",
-      "Same-day cutoff 2:00pm local most days.",
+      "Same-day cutoff 2:00pm ET most days.",
     ],
     landmarks: ["Austin Street area", "Forest Hills Gardens vicinity", "Queens Blvd residences"],
     keywords: ["Forest Hills flower delivery", "Queens florist Forest Hills"],
@@ -330,7 +330,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Gate and buzzer details help couriers on first attempt.",
       "Sympathy and congratulations are common—lily-free on request.",
-      "Bronx same-day when ordered by 2:00pm local.",
+      "Bronx same-day when ordered by 2:00pm ET.",
     ],
     landmarks: ["Riverdale residences", "Family homes", "Campus-area gifts"],
     keywords: ["Riverdale flower delivery", "Bronx florist Riverdale"],
@@ -345,7 +345,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "New buildings often need package-room instructions.",
       "Architectural styles suit loft entertaining.",
-      "Order by 2:00pm local for same-day Bronx delivery.",
+      "Order by 2:00pm ET for same-day Bronx delivery.",
     ],
     landmarks: ["Waterfront lofts", "Residential developments", "Local studios"],
     keywords: ["Mott Haven flower delivery", "South Bronx florist same-day"],
@@ -375,7 +375,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     tips: [
       "Many Bushwick buildings need a buzzer code—add it in delivery notes.",
       "Garden-style and lily-free bouquets travel well for weekend hosts.",
-      "Order by 2:00pm local for same-day Bushwick delivery.",
+      "Order by 2:00pm ET for same-day Bushwick delivery.",
     ],
     landmarks: ["Myrtle-Broadway area", "Warehouse lofts", "Residential walk-ups"],
     keywords: ["Bushwick flower delivery", "same-day florist Bushwick Brooklyn"],
@@ -387,7 +387,7 @@ export const neighborhoods: NeighborhoodGuide[] = [
     seoPhase: 1,
     headline: "Harlem same-day flower delivery — free at $100+.",
     blurb:
-      "Brownstones and residences across Harlem—Petalswift delivers same-day bouquets with Manhattan fees ($15 under $100 · FREE at $100+), doorman notes, and a 2:00pm local order cutoff most days.",
+      "Brownstones and residences across Harlem—Petalswift delivers same-day bouquets with Manhattan fees ($15 under $100 · FREE at $100+), doorman notes, and a 2:00pm ET order cutoff most days.",
     localDetail:
       "Harlem orders often land on brownstone stoops near 125th Street, residential avenues, and campus-adjacent buildings. Couriers need a clear buzzer or doorman note—walk-ups without a code stall the first attempt. Celebrations, housewarmings, and sympathy sends are all common; lily-free options are available when fragrance matters indoors.",
     tips: [

@@ -27,7 +27,7 @@ export function Hero() {
         />
       </div>
 
-      <div className="site-shell relative z-[1] flex min-h-[calc(100svh-9rem)] flex-col justify-end pb-8 pt-12 md:min-h-[calc(100svh-8.25rem)] md:pb-10 md:pt-16">
+      <div className="site-shell relative z-[1] flex h-[calc(100svh-12.75rem)] min-h-[28rem] flex-col justify-end pb-8 pt-10 md:h-[calc(100svh-11.5rem)] md:pb-10 md:pt-12">
         <p className="font-display text-4xl leading-none tracking-[-0.04em] text-porcelain sm:text-5xl md:text-6xl lg:text-7xl">
           {site.name}
         </p>

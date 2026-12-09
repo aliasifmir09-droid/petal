@@ -94,7 +94,7 @@ export function ManhattanMoneyPage() {
           {
             "@context": "https://schema.org",
             "@type": "Service",
-            name: "Same-Day Flower Delivery Manhattan",
+            name: "Manhattan Flower Delivery",
             serviceType: "Same-day flower delivery",
             provider: { "@id": `${site.url}/#organization` },
             areaServed: {
@@ -105,7 +105,7 @@ export function ManhattanMoneyPage() {
                 name: "New York",
               },
             },
-            description: `Same-day flower delivery across Manhattan. $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD}, FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}. Orders open ${site.ordersStartDate}.`,
+            description: `Manhattan flower delivery. $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD}, FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}. Orders open ${site.ordersStartDate}.`,
             url: `${site.url}/nyc/manhattan`,
             offers: {
               "@type": "Offer",
@@ -124,10 +124,10 @@ export function ManhattanMoneyPage() {
 
       <section className="site-shell pb-10">
         <p className="text-[0.7rem] uppercase tracking-[0.22em] text-ink-soft/75">
-          Manhattan · New York City · orders open {site.ordersStartDate}
+          Manhattan flower delivery · orders open {site.ordersStartDate}
         </p>
         <h1 className="font-display mt-4 max-w-4xl text-5xl tracking-[-0.035em] text-ink md:text-7xl">
-          Same-Day Flower Delivery Manhattan
+          Manhattan Flower Delivery
         </h1>
         <p className="mt-6 max-w-2xl text-base leading-relaxed text-ink-soft md:text-lg">
           Hand-delivered bouquets across Midtown, the Upper East and West Sides,

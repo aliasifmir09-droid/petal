@@ -35,46 +35,29 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const borough = getBorough(slug);
   if (!borough) return { title: "NYC Delivery" };
 
-  if (slug === "manhattan") {
-    const description =
-      `Same-day flower delivery Manhattan. $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}. Orders open ${site.ordersStartDate}.`.slice(
-        0,
-        160,
-      );
-    return {
-      title: {
-        absolute: "Same-Day Flower Delivery Manhattan | Petalswift",
-      },
-      description,
-      alternates: { canonical: "/nyc/manhattan" },
-      openGraph: {
-        title: "Same-Day Flower Delivery Manhattan | Petalswift",
-        description,
-        url: `${site.url}/nyc/manhattan`,
-        images: [
-          {
-            url: borough.heroImage,
-            alt: "Same-day flower delivery Manhattan",
-          },
-        ],
-      },
-    };
-  }
-
-  return {
-    title: {
-      absolute: `${borough.name} Flower Delivery NYC — Same-Day | Petalswift`,
-    },
-    description: `${borough.name} same-day flower delivery. $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}. ${borough.blurb}`.slice(
+  const boroughTitle =
+    slug === "staten-island"
+      ? "Staten Island Flower Delivery | Petalswift"
+      : `${borough.name} Flower Delivery | Petalswift`;
+  const description =
+    `${borough.name} flower delivery. $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}. Orders open ${site.ordersStartDate}.`.slice(
       0,
       160,
-    ),
+    );
+  return {
+    title: { absolute: boroughTitle },
+    description,
     alternates: { canonical: `/nyc/${borough.slug}` },
     openGraph: {
-      title: `Same-Day Flower Delivery in ${borough.name} | Petalswift`,
-      description: borough.blurb,
-      url: `/nyc/${borough.slug}`,
-      images: [{ url: borough.heroImage, alt: `${borough.name} flower delivery` }],
+      title: boroughTitle,
+      description,
+      url: `${site.url}/nyc/${borough.slug}`,
+      images: [
+        {
+          url: borough.heroImage,
+          alt: `${borough.name} flower delivery`,
+        },
+      ],
     },
   };
 }
@@ -196,7 +179,9 @@ export default async function BoroughPage({ params }: Props) {
             <ul className="mt-8 grid gap-3 sm:grid-cols-2">
               {borough.neighborhoods.map((neighborhood) => {
                 const guide = neighborhoodsInBorough(borough.slug).find(
-                  (n) => n.name.toLowerCase() === neighborhood.toLowerCase(),
+                  (n) =>
+                    n.name.toLowerCase() === neighborhood.toLowerCase() &&
+                    n.rankCore !== false,
                 );
                 return (
                   <li

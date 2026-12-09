@@ -17,9 +17,15 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const style = getStyle(slug);
   if (!style) return { title: "Styles" };
+  const title =
+    style.slug === "hand-tied"
+      ? "Hand-Tied Bouquets NYC | Petalswift"
+      : style.slug === "lily-free"
+        ? "Lily-Free Bouquets NYC | Petalswift"
+        : `${style.name} Bouquets NYC | Petalswift`;
   return {
-    title: `${style.name} NYC | Petalswift`,
-    description: `${style.blurb} Same-day New York City delivery from Petalswift.`,
+    title: { absolute: title },
+    description: `${style.blurb} Same-day New York City delivery from Petalswift. Order by 2:00pm ET.`,
     alternates: { canonical: `/styles/${style.slug}` },
   };
 }
@@ -40,7 +46,13 @@ export default async function StylePage({ params }: Props) {
       />
       <ShopMarketplace
         initialStyle={style.slug}
-        heading={`${style.name} arrangements`}
+        heading={
+          style.slug === "hand-tied"
+            ? "Hand-Tied Bouquets NYC"
+            : style.slug === "lily-free"
+              ? "Lily-Free Bouquets NYC"
+              : `${style.name} Bouquets NYC`
+        }
         intro={style.blurb}
       />
     </div>

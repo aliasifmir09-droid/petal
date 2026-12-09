@@ -174,11 +174,11 @@ export const boroughs: Borough[] = [
   {
     slug: "manhattan",
     name: "Manhattan",
-    headline: "Same-Day Flower Delivery Manhattan",
+    headline: "Manhattan Flower Delivery",
     blurb:
       "From Midtown boardrooms to West Village stoops, Petalswift delivers composed bouquets across Manhattan the same day—fresh stems, careful handoff.",
     seoExtra:
-      "Same-day flower delivery Manhattan with published fees, ZIP confirmation before pay, SMS tracking, and lobby-ready presentation. Orders open May 1, 2027.",
+      "Manhattan flower delivery with published fees, ZIP confirmation before pay, SMS tracking, and lobby-ready presentation. Orders open May 1, 2027.",
     heroImage:
       "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=1600&q=80",
     neighborhoods: [
@@ -188,7 +188,6 @@ export const boroughs: Borough[] = [
       "Chelsea",
       "West Village",
       "SoHo",
-      "Harlem",
       "Tribeca",
       "Financial District",
     ],
@@ -202,7 +201,7 @@ export const boroughs: Borough[] = [
   {
     slug: "brooklyn",
     name: "Brooklyn",
-    headline: "Brooklyn flower delivery, same day.",
+    headline: "Brooklyn Flower Delivery",
     blurb:
       "Williamsburg lofts to Park Slope brownstones—Petalswift brings atelier-level bouquets across Brooklyn with same-day reliability.",
     seoExtra:
@@ -211,13 +210,9 @@ export const boroughs: Borough[] = [
       "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?auto=format&fit=crop&w=1600&q=80",
     neighborhoods: [
       "Williamsburg",
-      "Greenpoint",
       "Park Slope",
       "Brooklyn Heights",
       "DUMBO",
-      "Fort Greene",
-      "Cobble Hill",
-      "Bushwick",
     ],
     landmarks: [
       "Park Slope stoops",
@@ -229,7 +224,7 @@ export const boroughs: Borough[] = [
   {
     slug: "queens",
     name: "Queens",
-    headline: "Luxury bouquets delivered in Queens.",
+    headline: "Queens Flower Delivery",
     blurb:
       "Astoria, Long Island City, Forest Hills, and beyond—same-day Petalswift arrangements composed for Queens rooms and celebrations.",
     seoExtra:
@@ -239,10 +234,8 @@ export const boroughs: Borough[] = [
     neighborhoods: [
       "Long Island City",
       "Astoria",
-      "Sunnyside",
       "Forest Hills",
       "Flushing",
-      "Ridgewood",
     ],
     landmarks: [
       "LIC high-rises",
@@ -253,7 +246,7 @@ export const boroughs: Borough[] = [
   {
     slug: "bronx",
     name: "The Bronx",
-    headline: "Same-day florist delivery in the Bronx.",
+    headline: "Bronx Flower Delivery",
     blurb:
       "Thoughtful, elevated bouquets delivered across the Bronx—fresh composition, clear tracking, and a calm delivery experience.",
     seoExtra:
@@ -278,7 +271,7 @@ export const boroughs: Borough[] = [
   {
     slug: "staten-island",
     name: "Staten Island",
-    headline: "Staten Island same-day flower delivery.",
+    headline: "Staten Island Flower Delivery",
     blurb:
       "Petalswift delivers composed bouquets across Staten Island with the same freshness and care as our Manhattan atelier work.",
     seoExtra:

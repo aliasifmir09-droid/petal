@@ -8,14 +8,16 @@ import { blooms, colors, occasions, recipients, styles } from "@/lib/catalog";
 import { breadcrumbSchema, itemListSchema } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Flower Bouquets for New York City",
+  title: {
+    absolute: "Flower Arrangements NYC | Petalswift",
+  },
   description:
-    "Flower bouquets for New York City: hand-tied, vase, hatbox, lily-free, by occasion, color, bloom, and recipient. Same-day by 2:00pm ET. Orders open May 1, 2027. Los Angeles coming soon.",
+    "Flower arrangements NYC: hand-tied, vase, hatbox, lily-free, by occasion, color, and bloom. Same-day by 2:00pm ET. Orders open May 1, 2027.",
   alternates: { canonical: "/arrangements" },
   openGraph: {
-    title: "All Floral Arrangements | Petalswift NYC",
+    title: "Flower Arrangements NYC | Petalswift",
     description:
-      "A bigger, cleaner arrangements marketplace than generic flower networks—filter by style, color, bloom, recipient, and occasion.",
+      "Flower arrangements NYC with prices, filters, and same-day delivery when ordered by 2:00pm ET.",
     url: "/arrangements",
   },
 };

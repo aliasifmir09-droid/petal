@@ -45,9 +45,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const n = getNeighborhood(boroughSlug, neighborhoodSlug);
   if (!n) return {};
   const title = {
-    absolute: `${n.name} Flower Delivery NYC — Same-Day | Petalswift`,
+    absolute: `${n.name} Flower Delivery | Petalswift`,
   };
-  const description = `Same-day flower delivery in ${n.name}, NYC. $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}. ${n.blurb}`.slice(
+  const description = `Flower delivery in ${n.name}. $${STANDARD_DELIVERY_FEE} under $${FREE_DELIVERY_THRESHOLD} · FREE at $${FREE_DELIVERY_THRESHOLD}+. Order by ${site.orderCutoff}. ${n.blurb}`.slice(
     0,
     160,
   );
@@ -55,6 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     title,
     description,
     keywords: n.keywords,
+    robots: n.rankCore === false ? { index: false, follow: true } : undefined,
     alternates: {
       canonical: neighborhoodPath(n),
       languages: {
@@ -63,7 +64,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     },
     openGraph: {
-      title: `${n.name} Flower Delivery NYC | Petalswift`,
+      title: `${n.name} Flower Delivery | Petalswift`,
       description,
       url: `${site.url}${neighborhoodPath(n)}`,
     },
@@ -204,7 +205,7 @@ export default async function NeighborhoodPage({ params }: Props) {
         <div className="mt-8 flex flex-wrap gap-3">
           {n.boroughSlug === "manhattan" ? (
             <Link href="/nyc/manhattan" className="btn-brand">
-              Order Manhattan same-day
+              Order Manhattan flowers
             </Link>
           ) : (
             <Link href="/arrangements" className="btn-brand">
@@ -217,7 +218,7 @@ export default async function NeighborhoodPage({ params }: Props) {
             </Link>
           ) : (
             <Link href="/cart" className="btn-spark">
-              Checkout / cart
+              Open cart
             </Link>
           )}
           <a
@@ -234,7 +235,7 @@ export default async function NeighborhoodPage({ params }: Props) {
               href="/nyc/manhattan"
               className="font-semibold text-leaf hover:underline"
             >
-              Same-Day Flower Delivery Manhattan
+              Manhattan Flower Delivery
             </Link>
             — fees, ZIP checker, and checkout.
           </p>

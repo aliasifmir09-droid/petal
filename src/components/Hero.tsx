@@ -54,11 +54,12 @@ export function Hero() {
         </div>
 
         <div className="hero-stagger grid gap-4 md:grid-cols-12 md:gap-5 lg:gap-6">
-          <div className="precious-sheen relative overflow-hidden rounded-xl bg-gradient-to-br from-porcelain via-canvas to-mist/40 md:col-span-5 md:min-h-[420px]">
+          <div className="astronaut-portal precious-sheen relative overflow-hidden rounded-xl md:col-span-5 md:min-h-[420px]">
             <div className="astronaut-hero-glow" aria-hidden />
+            <div className="astronaut-portal__haze" aria-hidden />
             <div className="relative z-[1] grid h-full min-h-[360px] grid-rows-[1fr_auto] md:min-h-[420px]">
               <div className="flex items-end justify-center px-3 pt-4 md:px-5 md:pt-5">
-                <div className="w-full max-w-[240px] md:max-w-[260px]">
+                <div className="w-full max-w-[260px] md:max-w-[290px]">
                   <AstronautMascot variant="hero" />
                 </div>
               </div>

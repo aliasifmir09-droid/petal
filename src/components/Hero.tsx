@@ -1,21 +1,9 @@
 import Image from "next/image";
 import Link from "next/link";
+import { AstronautMascot } from "@/components/AstronautMascot";
 import { site } from "@/lib/site";
 
 const promos = [
-  {
-    href: "/same-day-flower-delivery-nyc",
-    badge: "Free delivery $100+",
-    title: "Same-day flower delivery NYC",
-    support:
-      "Order by 2:00pm ET for delivery by 7:00pm. Flat $15 under $100 · FREE at $100+. Express until 6:30pm ET when capacity remains.",
-    cta: "Shop same-day NYC",
-    tone: "light" as const,
-    image:
-      "https://images.unsplash.com/photo-1487530811176-3780de880c2d?auto=format&fit=crop&w=1200&q=80",
-    imageAlt: "Petalswift same-day flower delivery bouquet in New York City",
-    featured: true,
-  },
   {
     href: "/mothers-day",
     badge: `Mother’s Day ${site.mothersDayShort}`,
@@ -49,11 +37,8 @@ const promos = [
 ];
 
 export function Hero() {
-  const featured = promos.find((p) => p.featured)!;
-  const rest = promos.filter((p) => !p.featured);
-
   return (
-    <section className="bg-canvas pb-6 pt-4 md:pb-8 md:pt-5">
+    <section className="relative overflow-hidden bg-canvas pb-6 pt-4 md:pb-8 md:pt-5">
       <div className="site-shell">
         <div className="mb-4 flex flex-wrap items-center justify-between gap-3 md:mb-5">
           <p className="text-sm text-ink-soft">
@@ -69,46 +54,49 @@ export function Hero() {
         </div>
 
         <div className="grid gap-4 md:grid-cols-12 md:gap-5 lg:gap-6">
-          <Link
-            href={featured.href}
-            className="group relative overflow-hidden rounded-xl bg-porcelain md:col-span-5 md:min-h-[420px]"
-          >
-            <div className="absolute inset-0">
-              <Image
-                src={featured.image}
-                alt={featured.imageAlt}
-                fill
-                priority
-                className="object-cover transition-transform duration-700 group-hover:scale-[1.03]"
-                sizes="(max-width: 768px) 100vw, 42vw"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent" />
-            </div>
-            <div className="relative flex h-full min-h-[320px] flex-col justify-end p-6 md:min-h-[420px] md:p-8">
-              <span className="inline-flex w-fit rounded-md bg-petal px-2.5 py-1 text-[0.7rem] font-bold uppercase tracking-[0.08em] text-ink">
-                {featured.badge}
-              </span>
-              <h1 className="mt-4 max-w-sm text-3xl font-bold leading-tight tracking-[-0.02em] text-porcelain md:text-4xl">
-                {featured.title}
-              </h1>
-              {featured.support ? (
-                <p className="mt-3 max-w-sm text-sm text-porcelain/85">
-                  {featured.support}
+          <div className="relative overflow-hidden rounded-xl bg-gradient-to-br from-porcelain via-canvas to-mist/40 md:col-span-5 md:min-h-[420px]">
+            <div className="astronaut-hero-glow" aria-hidden />
+            <div className="relative z-[1] grid h-full min-h-[360px] grid-rows-[1fr_auto] md:min-h-[420px]">
+              <div className="flex items-end justify-center px-3 pt-4 md:px-5 md:pt-5">
+                <div className="w-full max-w-[240px] md:max-w-[260px]">
+                  <AstronautMascot variant="hero" />
+                </div>
+              </div>
+              <div className="relative z-[2] p-5 pt-1 md:p-7 md:pt-2">
+                <span className="inline-flex w-fit rounded-md bg-petal px-2.5 py-1 text-[0.7rem] font-bold uppercase tracking-[0.08em] text-ink">
+                  Free delivery $100+
+                </span>
+                <h1 className="mt-2 max-w-sm text-3xl font-bold leading-tight tracking-[-0.02em] text-ink md:text-4xl">
+                  Same-day flower delivery NYC
+                </h1>
+                <p className="mt-2 max-w-sm text-sm text-ink-soft">
+                  Order by 2:00pm ET · $15 under $100 · FREE at $100+. Bouquet
+                  in hand — every time.
                 </p>
-              ) : null}
-              <span className="mt-4 text-sm font-semibold text-porcelain underline underline-offset-4">
-                {featured.cta}
-              </span>
+                <div className="mt-3 flex flex-wrap gap-3">
+                  <Link href="/same-day-flower-delivery-nyc" className="btn-spark">
+                    Shop same-day NYC
+                  </Link>
+                  <Link
+                    href="/subscribe"
+                    className="inline-flex items-center text-sm font-semibold text-leaf underline-offset-2 hover:underline"
+                  >
+                    Autoship without a subscription →
+                  </Link>
+                </div>
+              </div>
             </div>
-          </Link>
+          </div>
 
           <div className="grid gap-4 sm:grid-cols-3 md:col-span-7 md:grid-cols-3 md:gap-5 lg:gap-6">
-            {rest.map((promo) => (
+            {promos.map((promo) => (
               <Link
                 key={promo.href}
                 href={promo.href}
                 className={`group flex min-h-[280px] flex-col overflow-hidden rounded-xl md:min-h-[420px] ${
-                  promo.tone === "blue" ? "bg-leaf-deep text-porcelain" : "bg-porcelain text-ink"
+                  promo.tone === "blue"
+                    ? "bg-leaf-deep text-porcelain"
+                    : "bg-porcelain text-ink"
                 }`}
               >
                 <div className="flex flex-1 flex-col p-5 md:p-6">
@@ -144,6 +132,12 @@ export function Hero() {
               </Link>
             ))}
           </div>
+        </div>
+      </div>
+
+      <div className="pointer-events-none absolute bottom-6 right-2 z-20 hidden lg:block xl:right-6">
+        <div className="pointer-events-auto drop-shadow-xl">
+          <AstronautMascot variant="float" href="/arrangements" />
         </div>
       </div>
     </section>
